@@ -1,0 +1,1300 @@
+--------- beginning of main
+12-02 21:20:40.759  3876  3876 W ProcessState: Thread pool configuration of size 8 requested, but startThreadPool was not called.
+12-02 21:20:40.759  3876  3876 I AidlLazyServiceRegistrar: Process has 1 (of 1 available) client(s) in use after notification android.hardware.drm.IDrmFactory/clearkey has clients: 1
+12-02 21:20:40.760  3049  3632 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/clearkey]
+12-02 21:20:40.761  3049  3632 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/widevine]
+12-02 21:20:40.770   536   536 I WVCdm   : [cdm_engine.cpp(1132):IsSecurityLevelSupported] level = L1
+12-02 21:20:40.779   536   536 I WVCdm   : [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.780   536  3881 I WVCdm   : [(0):] Level3 Library 33100 May 14 2024 19:04:42
+12-02 21:20:40.780   536   536 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(836):Initialize] Level 3 Build Info (v18): {
+12-02 21:20:40.780   536   536 I WVCdm   : "soc_vendor": "Widevine",
+12-02 21:20:40.780   536   536 I WVCdm   : "soc_model": "Software",
+12-02 21:20:40.780   536   536 I WVCdm   : "ta_ver": "N/A",
+12-02 21:20:40.780   536   536 I WVCdm   : "uses_opk": false,
+12-02 21:20:40.780   536   536 I WVCdm   : "tee_os": "N/A",
+12-02 21:20:40.780   536   536 I WVCdm   : "tee_os_ver": "N/A",
+12-02 21:20:40.780   536   536 I WVCdm   : "is_debug": false,
+12-02 21:20:40.780   536   536 I WVCdm   : "git_commit": "",
+12-02 21:20:40.780   536   536 I WVCdm   : "build_timestamp": "Feb 25 2025 00:18:07",
+12-02 21:20:40.780   536   536 I WVCdm   : "mode": "HAYSTACK_ONLY",
+12-02 21:20:40.780   536   536 I WVCdm   : "rikers": {},
+12-02 21:20:40.780   536   536 I WVCdm   : "haystack": {"soc_vendor":"L3_33100","soc_model":"X86 64 bit","ta_ver":"18.1.0+May 14 2024_19:04:42_","uses_opk":false,"tee_os":"none","tee_os_ver":"0.0.0","form_factor":"L3","implementer":"Widevine","fused":false}
+12-02 21:20:40.780   536   536 I WVCdm   : }
+12-02 21:20:40.785   536   536 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(851):Initialize] L3 Initialized. Trying L1.
+12-02 21:20:40.786   536   536 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(864):Initialize] Could not load oemcrypto from path liboemcrypto.so.  dlopen failed: library "liboemcrypto.so" not found
+12-02 21:20:40.786   536   536 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(868):Initialize] Could not load oemcrypto. Falling back to L3.
+12-02 21:20:40.786   536   536 E WVCdm   : [oemcrypto_adapter_dynamic.cpp(1352):ValidateOrInstallL1KeyboxOrCert] L1 not initialized. Falling back to L3
+12-02 21:20:40.786   536   536 I WVCdm   : [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.786   536   536 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(1557):OEMCrypto_InitializeAndCheckKeybox] Keybox error: 25. Falling back to L3.
+12-02 21:20:40.786   536   536 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(901):Level1Terminate] L1 Terminate not needed
+12-02 21:20:40.787   536   536 D WVCdm   : [crypto_session.cpp(434):CacheVersion] OEMCrypto version (default security level): 18.3
+12-02 21:20:40.787   536   536 D WVCdm   : [crypto_session.cpp(443):CacheVersion] OEMCrypto version (L3 security level): 18.3
+12-02 21:20:40.787  3049  3632 I DrmHalHidl: No hidl drm factories found
+12-02 21:20:40.787   233   233 I hwservicemanager: getTransport: Cannot find entry android.hardware.drm@1.0::IDrmFactory/default in either framework or device VINTF manifest.
+12-02 21:20:40.787  3049  3632 W DrmHalHidl: Failed to find passthrough drm factories
+12-02 21:20:40.788  3049  3632 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/clearkey]
+12-02 21:20:40.788  3049  3632 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/widevine]
+12-02 21:20:40.788   536   536 I WVCdm   : [cdm_engine.cpp(1132):IsSecurityLevelSupported] level = L1
+12-02 21:20:40.788   536   536 I WVCdm-DrmFactory: [app][com.android.chrome] calling virtual ::ndk::ScopedAStatus wvdrm::hardware::drm::widevine::WVDrmFactory::createDrmPlugin(const Uuid &, const string &, std::shared_ptr< ::aidl::android::hardware::drm::IDrmPlugin> *)
+12-02 21:20:40.788   536   536 D WVCdm   : Instantiating CDM.
+12-02 21:20:40.789   536   536 D WVCdm   : [cdm_engine.cpp(583):QueryStatus] security_level = Default, query_token = WidevineCdmVersion
+12-02 21:20:40.791   536   536 D WVCdm   : [cdm_engine.cpp(583):QueryStatus] security_level = Default, query_token = SecurityLevel
+12-02 21:20:40.792   536   536 I WVCdm   : [(0):] L3 Terminate.
+12-02 21:20:40.793   536   536 D WVCdm   : [cdm_engine.cpp(583):QueryStatus] security_level = Default, query_token = DeviceID
+12-02 21:20:40.793   536   536 I WVCdm   : [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.793   536   536 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(836):Initialize] Level 3 Build Info (v18): {
+12-02 21:20:40.793   536   536 I WVCdm   : "soc_vendor": "Widevine",
+12-02 21:20:40.793   536   536 I WVCdm   : "soc_model": "Software",
+12-02 21:20:40.793   536   536 I WVCdm   : "ta_ver": "N/A",
+12-02 21:20:40.793   536   536 I WVCdm   : "uses_opk": false,
+12-02 21:20:40.793   536   536 I WVCdm   : "tee_os": "N/A",
+12-02 21:20:40.793   536   536 I WVCdm   : "tee_os_ver": "N/A",
+12-02 21:20:40.793   536   536 I WVCdm   : "is_debug": false,
+12-02 21:20:40.793   536   536 I WVCdm   : "git_commit": "",
+12-02 21:20:40.793   536   536 I WVCdm   : "build_timestamp": "Feb 25 2025 00:18:07",
+12-02 21:20:40.793   536   536 I WVCdm   : "mode": "HAYSTACK_ONLY",
+12-02 21:20:40.793   536   536 I WVCdm   : "rikers": {},
+12-02 21:20:40.793   536   536 I WVCdm   : "haystack": {"soc_vendor":"L3_33100","soc_model":"X86 64 bit","ta_ver":"18.1.0+May 14 2024_19:04:42_","uses_opk":false,"tee_os":"none","tee_os_ver":"0.0.0","form_factor":"L3","implementer":"Widevine","fused":false}
+12-02 21:20:40.793   536   536 I WVCdm   : }
+12-02 21:20:40.793   536  3883 I WVCdm   : [(0):] Level3 Library 33100 May 14 2024 19:04:42
+12-02 21:20:40.794   536   536 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(851):Initialize] L3 Initialized. Trying L1.
+12-02 21:20:40.794   536   536 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(864):Initialize] Could not load oemcrypto from path liboemcrypto.so.  dlopen failed: library "liboemcrypto.so" not found
+12-02 21:20:40.794   536   536 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(868):Initialize] Could not load oemcrypto. Falling back to L3.
+12-02 21:20:40.794   536   536 E WVCdm   : [oemcrypto_adapter_dynamic.cpp(1352):ValidateOrInstallL1KeyboxOrCert] L1 not initialized. Falling back to L3
+12-02 21:20:40.794   536   536 I WVCdm   : [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.794   536   536 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(1557):OEMCrypto_InitializeAndCheckKeybox] Keybox error: 25. Falling back to L3.
+12-02 21:20:40.794   536   536 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(901):Level1Terminate] L1 Terminate not needed
+12-02 21:20:40.794   536   536 D WVCdm   : [crypto_session.cpp(434):CacheVersion] OEMCrypto version (default security level): 18.3
+12-02 21:20:40.794   536   536 D WVCdm   : [crypto_session.cpp(443):CacheVersion] OEMCrypto version (L3 security level): 18.3
+12-02 21:20:40.794   536   536 D WVCdm   : [crypto_session.cpp(927):Open] Opening crypto session: requested_security_level = Default
+12-02 21:20:40.794   536   536 D WVCdm   : [cdm_usage_table.cpp(162):Init] security_level = L3
+12-02 21:20:40.794   536   536 D WVCdm   : [cdm_usage_table.cpp(509):DetermineTableCapacity] capacity = unlimited, security_level = L3
+12-02 21:20:40.798   536   536 I WVCdm   : [cdm_usage_table.cpp(203):RestoreTable] Found usage table to restore: entry_count = 0
+12-02 21:20:40.800   536   536 D WVCdm   : [level3_adapter.cpp(674):_lcc62] Load usage header: num_entries=0
+12-02 21:20:40.800   536   536 I WVCdm   : [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.800   536   536 D WVCdm   : [crypto_session.cpp(927):Open] Opening crypto session: requested_security_level = Default
+12-02 21:20:40.800   536   536 I WVCdm   : [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.800   536   536 I WVCdm   : [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.801  3049  3049 I MediaDrm: Drm event (1,0)
+12-02 21:20:40.802  3049  3632 D DrmHalAidl: framework logs size 4; plugin logs size 62
+12-02 21:20:40.804   536   536 I WVCdm   : [cdm_engine.cpp(1158):GetProvisioningRequest] cert_type = Widevine
+12-02 21:20:40.806   536   536 D WVCdm   : [crypto_session.cpp(927):Open] Opening crypto session: requested_security_level = Default
+12-02 21:20:40.831  3049  3632 I cr_media: Provisioning origin ID 01C901A2E41AE7FB8D92C6B726DA49C3
+12-02 21:20:40.838   471  3884 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10160 0}
+12-02 21:20:40.839   471  3884 I resolv  : GetAddrInfoHandler::run: network access blocked
+12-02 21:20:40.840   471  3885 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10160 0}
+12-02 21:20:40.840   471  3885 I resolv  : GetAddrInfoHandler::run: network access blocked
+12-02 21:20:40.842   471  3886 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10160 0}
+12-02 21:20:40.842   471  3886 I resolv  : GetAddrInfoHandler::run: network access blocked
+12-02 21:20:40.844   471  3887 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10160 0}
+12-02 21:20:40.844   471  3887 I resolv  : GetAddrInfoHandler::run: network access blocked
+12-02 21:20:40.845  3049  3632 I cr_media: Destroying MediaDrmBridge for origin 01C901A2E41AE7FB8D92C6B726DA49C3
+12-02 21:20:40.845  3049  3632 I cr_media: Create MediaDrmBridge with level L1 and origin 01C901A2E41AE7FB8D92C6B726DA49C3 for L1 provisioning
+12-02 21:20:40.845  3049  3632 I DrmHalHidl: No hidl drm factories found
+12-02 21:20:40.845   233   233 I hwservicemanager: getTransport: Cannot find entry android.hardware.drm@1.0::IDrmFactory/default in either framework or device VINTF manifest.
+12-02 21:20:40.845  3049  3632 W DrmHalHidl: Failed to find passthrough drm factories
+12-02 21:20:40.846   536   536 I WVCdm   : [(0):] L3 Terminate.
+12-02 21:20:40.846  3049  3632 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/clearkey]
+12-02 21:20:40.846  3049  3632 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/widevine]
+12-02 21:20:40.846   536   536 I WVCdm   : [cdm_engine.cpp(1132):IsSecurityLevelSupported] level = L1
+12-02 21:20:40.846   536   536 I WVCdm   : [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.846   536   536 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(836):Initialize] Level 3 Build Info (v18): {
+12-02 21:20:40.846   536   536 I WVCdm   : "soc_vendor": "Widevine",
+12-02 21:20:40.846   536   536 I WVCdm   : "soc_model": "Software",
+12-02 21:20:40.846   536   536 I WVCdm   : "ta_ver": "N/A",
+12-02 21:20:40.846   536   536 I WVCdm   : "uses_opk": false,
+12-02 21:20:40.846   536   536 I WVCdm   : "tee_os": "N/A",
+12-02 21:20:40.846   536   536 I WVCdm   : "tee_os_ver": "N/A",
+12-02 21:20:40.846   536   536 I WVCdm   : "is_debug": false,
+12-02 21:20:40.846   536   536 I WVCdm   : "git_commit": "",
+12-02 21:20:40.846   536   536 I WVCdm   : "build_timestamp": "Feb 25 2025 00:18:07",
+12-02 21:20:40.846   536   536 I WVCdm   : "mode": "HAYSTACK_ONLY",
+12-02 21:20:40.846   536   536 I WVCdm   : "rikers": {},
+12-02 21:20:40.846   536   536 I WVCdm   : "haystack": {"soc_vendor":"L3_33100","soc_model":"X86 64 bit","ta_ver":"18.1.0+May 14 2024_19:04:42_","uses_opk":false,"tee_os":"none","tee_os_ver":"0.0.0","form_factor":"L3","implementer":"Widevine","fused":false}
+12-02 21:20:40.846   536   536 I WVCdm   : }
+12-02 21:20:40.846   536  3888 I WVCdm   : [(0):] Level3 Library 33100 May 14 2024 19:04:42
+12-02 21:20:40.847   536   536 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(851):Initialize] L3 Initialized. Trying L1.
+12-02 21:20:40.847   536   536 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(864):Initialize] Could not load oemcrypto from path liboemcrypto.so.  dlopen failed: library "liboemcrypto.so" not found
+12-02 21:20:40.847   536   536 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(868):Initialize] Could not load oemcrypto. Falling back to L3.
+12-02 21:20:40.847   536   536 E WVCdm   : [oemcrypto_adapter_dynamic.cpp(1352):ValidateOrInstallL1KeyboxOrCert] L1 not initialized. Falling back to L3
+12-02 21:20:40.847   536   536 I WVCdm   : [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.847   536   536 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(1557):OEMCrypto_InitializeAndCheckKeybox] Keybox error: 25. Falling back to L3.
+12-02 21:20:40.847   536   536 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(901):Level1Terminate] L1 Terminate not needed
+12-02 21:20:40.847   536   536 D WVCdm   : [crypto_session.cpp(434):CacheVersion] OEMCrypto version (default security level): 18.3
+12-02 21:20:40.847   536   536 D WVCdm   : [crypto_session.cpp(443):CacheVersion] OEMCrypto version (L3 security level): 18.3
+12-02 21:20:40.847   471  3889 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10160 0}
+12-02 21:20:40.847   471  3889 I resolv  : GetAddrInfoHandler::run: network access blocked
+12-02 21:20:40.847  3049  3632 I DrmHalHidl: No hidl drm factories found
+12-02 21:20:40.847   233   233 I hwservicemanager: getTransport: Cannot find entry android.hardware.drm@1.0::IDrmFactory/default in either framework or device VINTF manifest.
+12-02 21:20:40.847  3049  3632 W DrmHalHidl: Failed to find passthrough drm factories
+12-02 21:20:40.848  3049  3632 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/clearkey]
+12-02 21:20:40.848  3049  3632 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/widevine]
+12-02 21:20:40.848   536   536 I WVCdm   : [cdm_engine.cpp(1132):IsSecurityLevelSupported] level = L1
+12-02 21:20:40.848   536   536 I WVCdm-DrmFactory: [app][com.android.chrome] calling virtual ::ndk::ScopedAStatus wvdrm::hardware::drm::widevine::WVDrmFactory::createDrmPlugin(const Uuid &, const string &, std::shared_ptr< ::aidl::android::hardware::drm::IDrmPlugin> *)
+12-02 21:20:40.848   536   536 D WVCdm   : Instantiating CDM.
+12-02 21:20:40.848   536   536 D WVCdm   : [cdm_engine.cpp(583):QueryStatus] security_level = Default, query_token = WidevineCdmVersion
+12-02 21:20:40.849   536   536 D WVCdm   : [cdm_engine.cpp(583):QueryStatus] security_level = Default, query_token = SecurityLevel
+12-02 21:20:40.850   536   536 I WVCdm   : [(0):] L3 Terminate.
+12-02 21:20:40.851   536   536 D WVCdm   : [cdm_engine.cpp(583):QueryStatus] security_level = Default, query_token = SecurityLevel
+12-02 21:20:40.851   536   536 I WVCdm   : [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.851   536   536 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(836):Initialize] Level 3 Build Info (v18): {
+12-02 21:20:40.851   536   536 I WVCdm   : "soc_vendor": "Widevine",
+12-02 21:20:40.851   536   536 I WVCdm   : "soc_model": "Software",
+12-02 21:20:40.851   536   536 I WVCdm   : "ta_ver": "N/A",
+12-02 21:20:40.851   536   536 I WVCdm   : "uses_opk": false,
+12-02 21:20:40.851   536   536 I WVCdm   : "tee_os": "N/A",
+12-02 21:20:40.851   536   536 I WVCdm   : "tee_os_ver": "N/A",
+12-02 21:20:40.851   536   536 I WVCdm   : "is_debug": false,
+12-02 21:20:40.851   536   536 I WVCdm   : "git_commit": "",
+12-02 21:20:40.851   536   536 I WVCdm   : "build_timestamp": "Feb 25 2025 00:18:07",
+12-02 21:20:40.851   536   536 I WVCdm   : "mode": "HAYSTACK_ONLY",
+12-02 21:20:40.851   536   536 I WVCdm   : "rikers": {},
+12-02 21:20:40.851   536   536 I WVCdm   : "haystack": {"soc_vendor":"L3_33100","soc_model":"X86 64 bit","ta_ver":"18.1.0+May 14 2024_19:04:42_","uses_opk":false,"tee_os":"none","tee_os_ver":"0.0.0","form_factor":"L3","implementer":"Widevine","fused":false}
+12-02 21:20:40.851   536   536 I WVCdm   : }
+12-02 21:20:40.851   536  3891 I WVCdm   : [(0):] Level3 Library 33100 May 14 2024 19:04:42
+12-02 21:20:40.852   536   536 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(851):Initialize] L3 Initialized. Trying L1.
+12-02 21:20:40.852   536   536 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(864):Initialize] Could not load oemcrypto from path liboemcrypto.so.  dlopen failed: library "liboemcrypto.so" not found
+12-02 21:20:40.852   536   536 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(868):Initialize] Could not load oemcrypto. Falling back to L3.
+12-02 21:20:40.852   536   536 E WVCdm   : [oemcrypto_adapter_dynamic.cpp(1352):ValidateOrInstallL1KeyboxOrCert] L1 not initialized. Falling back to L3
+12-02 21:20:40.852   536   536 I WVCdm   : [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.852   536   536 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(1557):OEMCrypto_InitializeAndCheckKeybox] Keybox error: 25. Falling back to L3.
+12-02 21:20:40.852   536   536 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(901):Level1Terminate] L1 Terminate not needed
+12-02 21:20:40.852   536   536 D WVCdm   : [crypto_session.cpp(434):CacheVersion] OEMCrypto version (default security level): 18.3
+12-02 21:20:40.852   536   536 D WVCdm   : [crypto_session.cpp(443):CacheVersion] OEMCrypto version (L3 security level): 18.3
+12-02 21:20:40.852   536   536 E WVCdm   : App requested L1 security on a non-L1 device.
+12-02 21:20:40.853  3049  3632 D DrmHalAidl: framework logs size 8; plugin logs size 87
+12-02 21:20:40.853  3049  3632 E cr_media: Failed to set security level L1
+12-02 21:20:40.853  3049  3632 E cr_media: java.lang.IllegalArgumentException: {}: BAD_VALUE
+12-02 21:20:40.853  3049  3632 E cr_media: cdm err: 0, oem err: 0, ctx: 0
+12-02 21:20:40.853  3049  3632 E cr_media: ============================== Beginning of DRM Plugin Log ==============================
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:39.938 I [cdm_engine.cpp(1132):IsSecurityLevelSupported] level = L1
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:39.998 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.003 I [(0):] Level3 Library 33100 May 14 2024 19:04:42
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.004 I [oemcrypto_adapter_dynamic.cpp(836):Initialize] Level 3 Build Info (v18): {
+12-02 21:20:40.853  3049  3632 E cr_media: "soc_vendor": "Widevine",
+12-02 21:20:40.853  3049  3632 E cr_media: "soc_model": "Software",
+12-02 21:20:40.853  3049  3632 E cr_media: "ta_ver": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "uses_opk": false,
+12-02 21:20:40.853  3049  3632 E cr_media: "tee_os": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "tee_os_ver": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "is_debug": false,
+12-02 21:20:40.853  3049  3632 E cr_media: "git_commit": "",
+12-02 21:20:40.853  3049  3632 E cr_media: "build_timestamp": "Feb 25 2025 00:18:07",
+12-02 21:20:40.853  3049  3632 E cr_media: "mode": "HAYSTACK_ONLY",
+12-02 21:20:40.853  3049  3632 E cr_media: "rikers": {},
+12-02 21:20:40.853  3049  3632 E cr_media: "haystack": {"soc_vendor":"L3_33100","soc_model":"X86 64 bit","ta_ver":"18.1.0+May 14 2024_19:04:42_","uses_opk":false,"tee_os":"none","tee_os_ver":"0.0.0","form_factor":"L3","implementer":"Widevine","fused":false}
+12-02 21:20:40.853  3049  3632 E cr_media: }
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.067 I [oemcrypto_adapter_dynamic.cpp(851):Initialize] L3 Initialized. Trying L1.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.069 E [oemcrypto_adapter_dynamic.cpp(1352):ValidateOrInstallL1KeyboxOrCert] L1 not initialized. Falling back to L3
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.069 I [oemcrypto_adapter_dynamic.cpp(901):Level1Terminate] L1 Terminate not needed
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.069 W [oemcrypto_adapter_dynamic.cpp(1557):OEMCrypto_InitializeAndCheckKeybox] Keybox error: 25. Falling back to L3.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.069 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.069 W [oemcrypto_adapter_dynamic.cpp(864):Initialize] Could not load oemcrypto from path liboemcrypto.so.  dlopen failed: library "liboemcrypto.so" not found
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.069 W [oemcrypto_adapter_dynamic.cpp(868):Initialize] Could not load oemcrypto. Falling back to L3.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.084 I [(0):] L3 Terminate.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.106 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.107 I [oemcrypto_adapter_dynamic.cpp(836):Initialize] Level 3 Build Info (v18): {
+12-02 21:20:40.853  3049  3632 E cr_media: "soc_vendor": "Widevine",
+12-02 21:20:40.853  3049  3632 E cr_media: "soc_model": "Software",
+12-02 21:20:40.853  3049  3632 E cr_media: "ta_ver": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "uses_opk": false,
+12-02 21:20:40.853  3049  3632 E cr_media: "tee_os": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "tee_os_ver": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "is_debug": false,
+12-02 21:20:40.853  3049  3632 E cr_media: "git_commit": "",
+12-02 21:20:40.853  3049  3632 E cr_media: "build_timestamp": "Feb 25 2025 00:18:07",
+12-02 21:20:40.853  3049  3632 E cr_media: "mode": "HAYSTACK_ONLY",
+12-02 21:20:40.853  3049  3632 E cr_media: "rikers": {},
+12-02 21:20:40.853  3049  3632 E cr_media: "haystack": {"soc_vendor":"L3_33100","soc_model":"X86 64 bit","ta_ver":"18.1.0+May 14 2024_19:04:42_","uses_opk":false,"tee_os":"none","tee_os_ver":"0.0.0","form_factor":"L3","implementer":"Widevine","fused":false}
+12-02 21:20:40.853  3049  3632 E cr_media: }
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.129 I [(0):] Level3 Library 33100 May 14 2024 19:04:42
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.134 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.134 W [oemcrypto_adapter_dynamic.cpp(1557):OEMCrypto_InitializeAndCheckKeybox] Keybox error: 25. Falling back to L3.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.134 I [oemcrypto_adapter_dynamic.cpp(901):Level1Terminate] L1 Terminate not needed
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.134 I [oemcrypto_adapter_dynamic.cpp(851):Initialize] L3 Initialized. Trying L1.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.134 W [oemcrypto_adapter_dynamic.cpp(864):Initialize] Could not load oemcrypto from path liboemcrypto.so.  dlopen failed: library "liboemcrypto.so" not found
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.134 W [oemcrypto_adapter_dynamic.cpp(868):Initialize] Could not load oemcrypto. Falling back to L3.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.134 E [oemcrypto_adapter_dynamic.cpp(1352):ValidateOrInstallL1KeyboxOrCert] L1 not initialized. Falling back to L3
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.223 I [(0):] L3 Terminate.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.223 I [cdm_engine.cpp(1132):IsSecurityLevelSupported] level = L1
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.223 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.223 I [oemcrypto_adapter_dynamic.cpp(836):Initialize] Level 3 Build Info (v18): {
+12-02 21:20:40.853  3049  3632 E cr_media: "soc_vendor": "Widevine",
+12-02 21:20:40.853  3049  3632 E cr_media: "soc_model": "Software",
+12-02 21:20:40.853  3049  3632 E cr_media: "ta_ver": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "uses_opk": false,
+12-02 21:20:40.853  3049  3632 E cr_media: "tee_os": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "tee_os_ver": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "is_debug": false,
+12-02 21:20:40.853  3049  3632 E cr_media: "git_commit": "",
+12-02 21:20:40.853  3049  3632 E cr_media: "build_timestamp": "Feb 25 2025 00:18:07",
+12-02 21:20:40.853  3049  3632 E cr_media: "mode": "HAYSTACK_ONLY",
+12-02 21:20:40.853  3049  3632 E cr_media: "rikers": {},
+12-02 21:20:40.853  3049  3632 E cr_media: "haystack": {"soc_vendor":"L3_33100","soc_model":"X86 64 bit","ta_ver":"18.1.0+May 14 2024_19:04:42_","uses_opk":false,"tee_os":"none","tee_os_ver":"0.0.0","form_factor":"L3","implementer":"Widevine","fused":false}
+12-02 21:20:40.853  3049  3632 E cr_media: }
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.223 I [(0):] Level3 Library 33100 May 14 2024 19:04:42
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.225 I [oemcrypto_adapter_dynamic.cpp(901):Level1Terminate] L1 Terminate not needed
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.225 I [oemcrypto_adapter_dynamic.cpp(851):Initialize] L3 Initialized. Trying L1.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.225 W [oemcrypto_adapter_dynamic.cpp(864):Initialize] Could not load oemcrypto from path liboemcrypto.so.  dlopen failed: library "liboemcrypto.so" not found
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.225 W [oemcrypto_adapter_dynamic.cpp(868):Initialize] Could not load oemcrypto. Falling back to L3.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.225 E [oemcrypto_adapter_dynamic.cpp(1352):ValidateOrInstallL1KeyboxOrCert] L1 not initialized. Falling back to L3
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.225 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.225 W [oemcrypto_adapter_dynamic.cpp(1557):OEMCrypto_InitializeAndCheckKeybox] Keybox error: 25. Falling back to L3.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:18:40.235 I [(0):] L3 Terminate.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.705 I No hidl drm factories found
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.705 W Failed to find passthrough drm factories
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.770 I [cdm_engine.cpp(1132):IsSecurityLevelSupported] level = L1
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.779 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.780 I [(0):] Level3 Library 33100 May 14 2024 19:04:42
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.780 I [oemcrypto_adapter_dynamic.cpp(836):Initialize] Level 3 Build Info (v18): {
+12-02 21:20:40.853  3049  3632 E cr_media: "soc_vendor": "Widevine",
+12-02 21:20:40.853  3049  3632 E cr_media: "soc_model": "Software",
+12-02 21:20:40.853  3049  3632 E cr_media: "ta_ver": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "uses_opk": false,
+12-02 21:20:40.853  3049  3632 E cr_media: "tee_os": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "tee_os_ver": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "is_debug": false,
+12-02 21:20:40.853  3049  3632 E cr_media: "git_commit": "",
+12-02 21:20:40.853  3049  3632 E cr_media: "build_timestamp": "Feb 25 2025 00:18:07",
+12-02 21:20:40.853  3049  3632 E cr_media: "mode": "HAYSTACK_ONLY",
+12-02 21:20:40.853  3049  3632 E cr_media: "rikers": {},
+12-02 21:20:40.853  3049  3632 E cr_media: "haystack": {"soc_vendor":"L3_33100","soc_model":"X86 64 bit","ta_ver":"18.1.0+May 14 2024_19:04:42_","uses_opk":false,"tee_os":"none","tee_os_ver":"0.0.0","form_factor":"L3","implementer":"Widevine","fused":false}
+12-02 21:20:40.853  3049  3632 E cr_media: }
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.785 I [oemcrypto_adapter_dynamic.cpp(851):Initialize] L3 Initialized. Trying L1.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.786 W [oemcrypto_adapter_dynamic.cpp(864):Initialize] Could not load oemcrypto from path liboemcrypto.so.  dlopen failed: library "liboemcrypto.so" not found
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.786 W [oemcrypto_adapter_dynamic.cpp(868):Initialize] Could not load oemcrypto. Falling back to L3.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.786 E [oemcrypto_adapter_dynamic.cpp(1352):ValidateOrInstallL1KeyboxOrCert] L1 not initialized. Falling back to L3
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.786 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.786 W [oemcrypto_adapter_dynamic.cpp(1557):OEMCrypto_InitializeAndCheckKeybox] Keybox error: 25. Falling back to L3.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.786 I [oemcrypto_adapter_dynamic.cpp(901):Level1Terminate] L1 Terminate not needed
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.787 W Failed to find passthrough drm factories
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.787 I No hidl drm factories found
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.788 I [cdm_engine.cpp(1132):IsSecurityLevelSupported] level = L1
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.792 I [(0):] L3 Terminate.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.793 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.793 I [oemcrypto_adapter_dynamic.cpp(836):Initialize] Level 3 Build Info (v18): {
+12-02 21:20:40.853  3049  3632 E cr_media: "soc_vendor": "Widevine",
+12-02 21:20:40.853  3049  3632 E cr_media: "soc_model": "Software",
+12-02 21:20:40.853  3049  3632 E cr_media: "ta_ver": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "uses_opk": false,
+12-02 21:20:40.853  3049  3632 E cr_media: "tee_os": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "tee_os_ver": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "is_debug": false,
+12-02 21:20:40.853  3049  3632 E cr_media: "git_commit": "",
+12-02 21:20:40.853  3049  3632 E cr_media: "build_timestamp": "Feb 25 2025 00:18:07",
+12-02 21:20:40.853  3049  3632 E cr_media: "mode": "HAYSTACK_ONLY",
+12-02 21:20:40.853  3049  3632 E cr_media: "rikers": {},
+12-02 21:20:40.853  3049  3632 E cr_media: "haystack": {"soc_vendor":"L3_33100","soc_model":"X86 64 bit","ta_ver":"18.1.0+May 14 2024_19:04:42_","uses_opk":false,"tee_os":"none","tee_os_ver":"0.0.0","form_factor":"L3","implementer":"Widevine","fused":false}
+12-02 21:20:40.853  3049  3632 E cr_media: }
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.793 I [(0):] Level3 Library 33100 May 14 2024 19:04:42
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.794 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.794 I [oemcrypto_adapter_dynamic.cpp(901):Level1Terminate] L1 Terminate not needed
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.794 W [oemcrypto_adapter_dynamic.cpp(1557):OEMCrypto_InitializeAndCheckKeybox] Keybox error: 25. Falling back to L3.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.794 I [oemcrypto_adapter_dynamic.cpp(851):Initialize] L3 Initialized. Trying L1.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.794 W [oemcrypto_adapter_dynamic.cpp(864):Initialize] Could not load oemcrypto from path liboemcrypto.so.  dlopen failed: library "liboemcrypto.so" not found
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.794 W [oemcrypto_adapter_dynamic.cpp(868):Initialize] Could not load oemcrypto. Falling back to L3.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.794 E [oemcrypto_adapter_dynamic.cpp(1352):ValidateOrInstallL1KeyboxOrCert] L1 not initialized. Falling back to L3
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.798 I [cdm_usage_table.cpp(203):RestoreTable] Found usage table to restore: entry_count = 0
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.800 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.800 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.800 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.804 I [cdm_engine.cpp(1158):GetProvisioningRequest] cert_type = Widevine
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.845 I No hidl drm factories found
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.845 W Failed to find passthrough drm factories
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.846 I [oemcrypto_adapter_dynamic.cpp(836):Initialize] Level 3 Build Info (v18): {
+12-02 21:20:40.853  3049  3632 E cr_media: "soc_vendor": "Widevine",
+12-02 21:20:40.853  3049  3632 E cr_media: "soc_model": "Software",
+12-02 21:20:40.853  3049  3632 E cr_media: "ta_ver": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "uses_opk": false,
+12-02 21:20:40.853  3049  3632 E cr_media: "tee_os": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "tee_os_ver": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "is_debug": false,
+12-02 21:20:40.853  3049  3632 E cr_media: "git_commit": "",
+12-02 21:20:40.853  3049  3632 E cr_media: "build_timestamp": "Feb 25 2025 00:18:07",
+12-02 21:20:40.853  3049  3632 E cr_media: "mode": "HAYSTACK_ONLY",
+12-02 21:20:40.853  3049  3632 E cr_media: "rikers": {},
+12-02 21:20:40.853  3049  3632 E cr_media: "haystack": {"soc_vendor":"L3_33100","soc_model":"X86 64 bit","ta_ver":"18.1.0+May 14 2024_19:04:42_","uses_opk":false,"tee_os":"none","tee_os_ver":"0.0.0","form_factor":"L3","implementer":"Widevine","fused":false}
+12-02 21:20:40.853  3049  3632 E cr_media: }
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.846 I [(0):] Level3 Library 33100 May 14 2024 19:04:42
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.846 I [(0):] L3 Terminate.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.846 I [cdm_engine.cpp(1132):IsSecurityLevelSupported] level = L1
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.846 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.847 W Failed to find passthrough drm factories
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.847 I No hidl drm factories found
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.847 I [oemcrypto_adapter_dynamic.cpp(851):Initialize] L3 Initialized. Trying L1.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.847 W [oemcrypto_adapter_dynamic.cpp(864):Initialize] Could not load oemcrypto from path liboemcrypto.so.  dlopen failed: library "liboemcrypto.so" not found
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.847 W [oemcrypto_adapter_dynamic.cpp(868):Initialize] Could not load oemcrypto. Falling back to L3.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.847 E [oemcrypto_adapter_dynamic.cpp(1352):ValidateOrInstallL1KeyboxOrCert] L1 not initialized. Falling back to L3
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.847 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.847 W [oemcrypto_adapter_dynamic.cpp(1557):OEMCrypto_InitializeAndCheckKeybox] Keybox error: 25. Falling back to L3.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.847 I [oemcrypto_adapter_dynamic.cpp(901):Level1Terminate] L1 Terminate not needed
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.848 I [cdm_engine.cpp(1132):IsSecurityLevelSupported] level = L1
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.850 I [(0):] L3 Terminate.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.851 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.851 I [oemcrypto_adapter_dynamic.cpp(836):Initialize] Level 3 Build Info (v18): {
+12-02 21:20:40.853  3049  3632 E cr_media: "soc_vendor": "Widevine",
+12-02 21:20:40.853  3049  3632 E cr_media: "soc_model": "Software",
+12-02 21:20:40.853  3049  3632 E cr_media: "ta_ver": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "uses_opk": false,
+12-02 21:20:40.853  3049  3632 E cr_media: "tee_os": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "tee_os_ver": "N/A",
+12-02 21:20:40.853  3049  3632 E cr_media: "is_debug": false,
+12-02 21:20:40.853  3049  3632 E cr_media: "git_commit": "",
+12-02 21:20:40.853  3049  3632 E cr_media: "build_timestamp": "Feb 25 2025 00:18:07",
+12-02 21:20:40.853  3049  3632 E cr_media: "mode": "HAYSTACK_ONLY",
+12-02 21:20:40.853  3049  3632 E cr_media: "rikers": {},
+12-02 21:20:40.853  3049  3632 E cr_media: "haystack": {"soc_vendor":"L3_33100","soc_model":"X86 64 bit","ta_ver":"18.1.0+May 14 2024_19:04:42_","uses_opk":false,"tee_os":"none","tee_os_ver":"0.0.0","form_factor":"L3","implementer":"Widevine","fused":false}
+12-02 21:20:40.853  3049  3632 E cr_media: }
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.851 I [(0):] Level3 Library 33100 May 14 2024 19:04:42
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.852 I [oemcrypto_adapter_dynamic.cpp(851):Initialize] L3 Initialized. Trying L1.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.852 W [oemcrypto_adapter_dynamic.cpp(864):Initialize] Could not load oemcrypto from path liboemcrypto.so.  dlopen failed: library "liboemcrypto.so" not found
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.852 W [oemcrypto_adapter_dynamic.cpp(868):Initialize] Could not load oemcrypto. Falling back to L3.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.852 E [oemcrypto_adapter_dynamic.cpp(1352):ValidateOrInstallL1KeyboxOrCert] L1 not initialized. Falling back to L3
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.852 I [file_utils.cpp(38):Exists] stat failed: ENOENT
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.852 W [oemcrypto_adapter_dynamic.cpp(1557):OEMCrypto_InitializeAndCheckKeybox] Keybox error: 25. Falling back to L3.
+12-02 21:20:40.853  3049  3632 E cr_media:   12-02 21:20:40.852 I [oemcrypto_adapter_dynamic.cpp(901):Level1Terminate] L1 Terminate not needed
+12-02 21:20:40.853  3049  3632 E cr_media: ============================== End of DRM Plugin Log ==============================
+12-02 21:20:40.853  3049  3632 E cr_media: 	at android.media.MediaDrm.setPropertyString(Native Method)
+12-02 21:20:40.853  3049  3632 E cr_media: 	at org.chromium.media.MediaDrmBridge.create(chromium-TrichromeChromeGoogle6432.aab-stable-694313738:118)
+12-02 21:20:40.853  3049  3632 E cr_media: Security level L1 not supported!
+12-02 21:20:40.854   621   637 D statsd_drm: statsd_mediadrm skipping empty entry
+12-02 21:20:40.854  1538  2591 W MediaProvider: isAppCloneUserPair for user 0: false
+12-02 21:20:40.854  3049  3632 W chromium: [WARNING:media_drm_origin_id_manager.cc(338)] Failed to provision origin ID
+12-02 21:20:40.856   536   536 I WVCdm   : [(0):] L3 Terminate.
+12-02 21:20:40.861   547  1127 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=2000 => granted (150 us)
+12-02 21:20:40.865  3879  3879 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-02 21:20:40.877  3879  3898 D CCodec  : allocate(c2.android.avc.encoder)
+12-02 21:20:40.877  3879  3898 I ApexCodecsLazy: Failed to load libcom.android.media.swcodec.apexcodecs.so: dlopen failed: library "libcom.android.media.swcodec.apexcodecs.so" not found
+12-02 21:20:40.877  3879  3898 I Codec2Client: Available Codec2 services: "default" "software"
+12-02 21:20:40.886  3879  3898 I CCodec  : setting up 'default' as default (vendor) store
+--------- beginning of system
+12-02 21:20:40.917   685   894 D OomAdjuster: Not killing cached processes
+12-02 21:20:40.926  1182  2025 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 166 [CONTEXT service_id=218 ]
+12-02 21:20:40.927  1182  3429 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 166 [CONTEXT service_id=218 ]
+12-02 21:20:40.931  1182  2025 I TapAndPay: deviceSupportsHce has detected emulator [CONTEXT service_id=79 ]
+12-02 21:20:40.932  1182  2025 I .gms.persistent: AssetManager2(0x71a18b9c48d8) locale list changing from [] to [en-US]
+12-02 21:20:40.936  1182  3429 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 29 uptime_millis: 29 exec_start_elapsed_seconds: 166 [CONTEXT service_id=218 ]
+12-02 21:20:40.945   629   661 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-02 21:20:40.946   629   661 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-02 21:20:40.946   629   661 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-02 21:20:40.946   629   661 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-02 21:20:40.955  1182  2025 I TapAndPay: NfcAdapter is null while obtaining CardEmulation instance. [CONTEXT service_id=79 ]
+12-02 21:20:40.959  3879  3898 I CCodec  : Created component [c2.android.avc.encoder] for [c2.android.avc.encoder]
+12-02 21:20:40.960  3879  3898 D CCodecConfig: read media type: video/avc
+12-02 21:20:40.961  3879  3898 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-02 21:20:40.961  3879  3898 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-02 21:20:40.961  3879  3898 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-02 21:20:40.961  3879  3898 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-02 21:20:40.961  3879  3898 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-02 21:20:40.961  3879  3898 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-02 21:20:40.961  3879  3898 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-02 21:20:40.965  1182  2025 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:9 result: 3 elapsed_millis: 55 uptime_millis: 55 exec_start_elapsed_seconds: 166 [CONTEXT service_id=218 ]
+12-02 21:20:40.965  3879  3898 D ReflectedParamUpdater: ignored struct field coding.gop.values
+12-02 21:20:40.965  3879  3898 D ReflectedParamUpdater: ignored struct field coding.qp.values
+12-02 21:20:40.965  3879  3898 D CCodecConfig: ignoring local param raw.color (0xc2001809) as it is already supported
+12-02 21:20:40.969  3879  3898 I CCodecConfig: query failed after returning 13 values (BAD_INDEX)
+12-02 21:20:40.969  3879  3898 D CCodecConfig: c2 config diff is Dict {
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 algo.bitrate-mode.value = 3
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::i32 coded.average-qp.value = 0
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::float coded.frame-rate.value = 1
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 coded.picture-type.value = 0
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 coded.pl.level = 20492
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 coded.pl.profile = 20481
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 coded.vui.color.range = 0
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 coding.intra-refresh.mode = 0
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::float coding.intra-refresh.period = 0
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 coding.request-sync-frame.value = 0
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 1000000
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   string input.media-type.value = "video/raw"
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   string output.media-type.value = "video/avc"
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 raw.color.range = 0
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 raw.size.height = 16
+12-02 21:20:40.969  3879  3898 D CCodecConfig:   c2::u32 raw.size.width = 16
+12-02 21:20:40.969  3879  3898 D CCodecConfig: }
+12-02 21:20:40.969  3879  3898 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-02 21:20:40.975  3879  3879 E MediaCodec: Media Quality Service not found.
+--------- beginning of kernel
+12-02 21:20:41.016     0     0 E servicemanager: VINTF HALs require names in the format type/instance (e.g. some.package.foo.IFoo/default) but got: media_quality
+12-02 21:20:40.984  3513  3513 I flutter : 2026-12-03T03:20:40.984466Z [INFO] [Dio] →[556d9b] GET /api/auth/oidc/config
+12-02 21:20:40.984  3513  3513 I flutter : headers: {X-Anchor-Protocol: 4}
+12-02 21:20:41.010  3513  3513 I flutter : 2026-12-03T03:20:41.008962Z [INFO] [Dio] ←[556d9b] GET /api/auth/oidc/config 200 (24ms, 132B)
+12-02 21:20:41.010  3513  3513 I flutter : body: {"enabled":true,"providerName":"Mock","issuerUrl":"https://192.168.1.215:8443","clientId":"mock-client","disableInternalAuth":false}
+12-02 21:20:41.017  3879  3879 D CodecSeeding: Seed: codec c2.android.avc.encoder, mediatype video/avc, overrideable 1
+12-02 21:20:41.017  3879  3879 D CodecProperties: setTuningValue(vq-target-bpp,0)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setTuningValue(vq-target-bpp-1080p,1.90)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setTuningValue(vq-target-bpp-720p,2.25)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setTuningValue(vq-target-bpp-540p,2.65)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setTuningValue(vq-target-bpp-480p,3.00)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setTuningValue(vq-target-bpp-320x240,0)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setTuningValue(vq-target-qpmax,-1)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setTuningValue(vq-target-qpmax-1080p,45)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setTuningValue(vq-target-qpmax-720p,43)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setTuningValue(vq-target-qpmax-540p,42)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setTuningValue(vq-target-qpmax-480p,38)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setTuningValue(vq-bitrate-phaseout,1.75)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setTuningValue(vq-boost-missing-qp,0.20)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setFeatureValue(intra-refresh,0)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setFeatureValue(qp-bounds,0)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setFeatureValue(_vq_eligible.device,1)
+12-02 21:20:41.017  3879  3879 D CodecProperties: setFeatureValue(_quality.target,1)
+12-02 21:20:41.017  3879  3879 D CodecSeeding: Seed: codec c2.android.avc.encoder, mediatype video/avc, overrideable 0
+12-02 21:20:41.018  3879  3879 D VQApply : minquality: 1080x2400 outside of shaping range
+12-02 21:20:41.018  3879  3879 D MediaCodec: shapeMediaFormat: deltas(1): AMessage(what = 0x00000000) = {
+12-02 21:20:41.018  3879  3879 D MediaCodec:     int32_t android._encoding-quality-level = 0
+12-02 21:20:41.018  3879  3879 D MediaCodec:   }
+12-02 21:20:41.018  3879  3898 D CCodec  : [c2.android.avc.encoder] buffers are bound to CCodec for this session
+12-02 21:20:41.018  3879  3898 D CCodecConfig: no c2 equivalents for color-format
+12-02 21:20:41.018  3879  3898 D CCodecConfig: no c2 equivalents for max-bframes
+12-02 21:20:41.018  3879  3898 D CCodecConfig: no c2 equivalents for flags
+12-02 21:20:41.018  3879  3898 D CCodecConfig: no c2 equivalents for encoder
+12-02 21:20:41.019  3879  3898 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 20000000
+12-02 21:20:41.019  3879  3898 D CCodecConfig:   c2::float coded.frame-rate.value = 60
+12-02 21:20:41.019  3879  3898 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 10000000
+12-02 21:20:41.019  3879  3898 D CCodecConfig:   c2::u32 raw.size.height = 2400
+12-02 21:20:41.019  3879  3898 D CCodecConfig:   c2::u32 raw.size.width = 1080
+12-02 21:20:41.019  3879  3898 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-02 21:20:41.019  3879  3898 D CCodec  : encoding statistics level = 0
+12-02 21:20:41.019  3879  3898 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-02 21:20:41.019  3879  3898 D CCodec  :   Rect crop(0, 0, 1079, 2399)
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t color-standard = 0
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t color-range = 0
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t color-transfer = 0
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t frame-rate = 60
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t height = 2400
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t intra-refresh-period = 0
+12-02 21:20:41.019  3879  3898 D CCodec  :   string mime = "video/raw"
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t video-qp-average = 0
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t width = 1080
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t android._dataspace = 0
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t using-sw-read-often = 1
+12-02 21:20:41.019  3879  3898 D CCodec  :   int64_t android._C2MemoryUsage = 1
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t color-format = 2130708361
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t android._color-format = 2130708361
+12-02 21:20:41.019  3879  3898 D CCodec  : }
+12-02 21:20:41.019  3879  3898 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t bitrate = 20000000
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t bitrate-mode = 1
+12-02 21:20:41.019  3879  3898 D CCodec  :   Rect crop(0, 0, 1079, 2399)
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t color-standard = 0
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t color-range = 0
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t color-transfer = 0
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t frame-rate = 60
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t height = 2400
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t intra-refresh-period = 0
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t level = 4096
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t max-bitrate = 20000000
+12-02 21:20:41.019  3879  3898 D CCodec  :   string mime = "video/avc"
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t profile = 65536
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t video-qp-average = 0
+12-02 21:20:41.019  3879  3898 D CCodec  :   int32_t width = 1080
+12-02 21:20:41.019  3879  3898 D CCodec  : }
+12-02 21:20:41.019  3879  3898 I CCodecConfig: query failed after returning 14 values (BAD_INDEX)
+12-02 21:20:41.020  3879  3898 D CCodecConfig: c2 config diff is   c2::u32 coded.pl.level = 20494
+12-02 21:20:41.020  3879  3898 W ColorUtils: expected specified color aspects (0:0:0:0)
+12-02 21:20:41.020  3879  3898 E screenrecord: Failed to query component interface for required system resources: 6
+12-02 21:20:41.022  3879  3898 D CCodec  : hidl based PersistentSurface created
+12-02 21:20:41.023  3879  3898 D CCodec  : input format changed to AMessage(what = 0x00000000) = {
+12-02 21:20:41.023  3879  3898 D CCodec  :   Rect crop(0, 0, 1079, 2399)
+12-02 21:20:41.023  3879  3898 D CCodec  :   int32_t color-standard = 1
+12-02 21:20:41.023  3879  3898 D CCodec  :   int32_t color-range = 2
+12-02 21:20:41.023  3879  3898 D CCodec  :   int32_t color-transfer = 3
+12-02 21:20:41.023  3879  3898 D CCodec  :   int32_t frame-rate = 60
+12-02 21:20:41.023  3879  3898 D CCodec  :   int32_t height = 2400
+12-02 21:20:41.023  3879  3898 D CCodec  :   int32_t intra-refresh-period = 0
+12-02 21:20:41.023  3879  3898 D CCodec  :   string mime = "video/raw"
+12-02 21:20:41.023  3879  3898 D CCodec  :   int32_t video-qp-average = 0
+12-02 21:20:41.023  3879  3898 D CCodec  :   int32_t width = 1080
+12-02 21:20:41.023  3879  3898 D CCodec  :   int32_t android._dataspace = 260
+12-02 21:20:41.023  3879  3898 D CCodec  :   int32_t using-sw-read-often = 1
+12-02 21:20:41.023  3879  3898 D CCodec  :   int64_t android._C2MemoryUsage = 1
+12-02 21:20:41.023  3879  3898 D CCodec  :   int32_t color-format = 2130708361
+12-02 21:20:41.023  3879  3898 D CCodec  :   int32_t android._color-format = 2130708361
+12-02 21:20:41.023  3879  3898 D CCodec  : }
+12-02 21:20:41.023  3879  3898 D GraphicBufferSource: setting dataspace: 0x104, acquired=0
+12-02 21:20:41.023  3879  3898 D CCodec  : ISConfig not changed
+12-02 21:20:41.024  3879  3898 W Codec2Client: query -- param skipped: index = 1342179345.
+12-02 21:20:41.024  3879  3898 W Codec2Client: query -- param skipped: index = 2415921170.
+12-02 21:20:41.024  3879  3898 D CCodecBufferChannel: [c2.android.avc.encoder#374] Using basic input block pool with poolID 1 => got 1 - OK (0)
+12-02 21:20:41.024  3879  3898 D C2Store : Using DMABUF Heaps
+12-02 21:20:41.057   922  1749 D BufferPoolAccessor2.0: bufferpool2 0x71a23b9be298 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 6/36 (fetch/transfer)
+12-02 21:20:41.057   922  1749 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x71a23b9be298 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 36, 83% unfetched
+12-02 21:20:41.057   922  1749 D BufferPoolAccessor2.0: bufferpool2 0x71a23b9bd958 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/38 (fetch/transfer)
+12-02 21:20:41.057   922  1749 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x71a23b9bd958 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 38, 87% unfetched
+12-02 21:20:41.058   922  1749 D BufferPoolAccessor2.0: bufferpool2 0x71a23b9be988 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/18 (fetch/transfer)
+12-02 21:20:41.058   922  1749 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x71a23b9be988 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 18, 67% unfetched
+12-02 21:20:41.059  3879  3898 I CCodecBufferChannel: [c2.android.avc.encoder#374] Created output block pool with allocatorID 16 => poolID 35 - OK
+12-02 21:20:41.059  3879  3898 D CCodecBufferChannel: [c2.android.avc.encoder#374] Configured output block pool ids 35 => OK
+12-02 21:20:41.059   625  2178 W ResourceManagerServiceUtils: Ignoring request to add new resource entry with value <= 0
+12-02 21:20:41.060   547   574 D SurfaceFlinger: Creating virtual display: ScreenRecorder
+12-02 21:20:41.061   547  1127 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=2000 pid=3879
+12-02 21:20:41.061   547  1127 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=2000 => denied (221 us)
+12-02 21:20:41.061   547  1127 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=2000 => granted (54 us)
+12-02 21:20:41.062  1538  2591 W MediaProvider: Ignoring param:deletedata post U for external apps
+12-02 21:20:41.070  1538  2591 I MediaProvider: Deleted 0 0 0 1 0 0 0 items on external_primary due to com.android.shell
+12-02 21:20:41.073  1538  1736 W MediaProvider: isAppCloneUserPair for user 0: false
+12-02 21:20:41.079   547   547 D SurfaceFlinger: processDisplayAdded: Optimizing thread scheduling: optimizeForPerformance
+12-02 21:20:41.094  1182  2890 I UriTaskContentObserver: Throttling content uri change event for content://media/external/file/23 [CONTEXT service_id=218 ]
+12-02 21:20:41.097  3879  3879 D MPEG4Writer: PreAllocation enabled
+12-02 21:20:41.136     0     0 I servicemanager: Caller(pid=3879,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 21:20:41.140     0     0 I servicemanager: Caller(pid=3879,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 21:20:41.150     0     0 I servicemanager: Caller(pid=3879,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+12-02 21:20:41.188  3879  3894 D GraphicBufferSource: got buffer with new dataSpace 0x104
+12-02 21:20:41.188  3879  3894 D C2NodeImpl: dataspace changed to 0x104 pixel format: 0x1
+12-02 21:20:41.189  3879  3894 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=103: unexpected standardMetadataType=21
+12-02 21:20:41.196   629  3905 D SimpleC2Component: Using output block pool with poolID 35 => got 35 - 0
+12-02 21:20:41.202   629  3905 D SimpleC2Component: applied 2 configUpdates => BAD_INDEX (6)
+12-02 21:20:41.203   629  3905 D C2SoftAvcEnc: Params width 1080 height 2400 level 50 colorFormat 0 bframes 0
+12-02 21:20:41.242  3513  3910 E AppAuth : Network error when retrieving discovery document
+12-02 21:20:41.242  3513  3910 E AppAuth : javax.net.ssl.SSLHandshakeException: java.security.cert.CertPathValidatorException: Trust anchor for certification path not found.
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:358)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1131)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:1086)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:873)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:744)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:709)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:907)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(Unknown Source:0)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:242)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:224)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.connect(HttpURLConnectionImpl.java:131)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.connect(DelegatingHttpsURLConnection.java:90)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.connect(HttpsURLConnectionImpl.java:30)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at net.openid.appauth.AuthorizationServiceConfiguration$ConfigurationRetrievalAsyncTask.doInBackground(AuthorizationServiceConfiguration.java:383)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at net.openid.appauth.AuthorizationServiceConfiguration$ConfigurationRetrievalAsyncTask.doInBackground(AuthorizationServiceConfiguration.java:358)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at android.os.AsyncTask$SerialExecutor$1.run(AsyncTask.java:305)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:20:41.242  3513  3910 E AppAuth : Caused by: java.security.cert.CertificateException: java.security.cert.CertPathValidatorException: Trust anchor for certification path not found.
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.TrustManagerImpl.verifyChain(TrustManagerImpl.java:665)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:542)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:498)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:418)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.TrustManagerImpl.getTrustedChainForServer(TrustManagerImpl.java:346)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:95)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:90)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.ConscryptEngineSocket$2.checkServerTrusted(ConscryptEngineSocket.java:169)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:286)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1635)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:574)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:1092)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:1076)
+12-02 21:20:41.242  3513  3910 E AppAuth : 	... 27 more
+12-02 21:20:41.242  3513  3910 E AppAuth : Caused by: java.security.cert.CertPathValidatorException: Trust anchor for certification path not found.
+12-02 21:20:41.242  3513  3910 E AppAuth : 	... 41 more
+12-02 21:20:41.257  3513  3513 I flutter : 2026-12-03T03:20:41.256828Z [WARN] [Auth] Provider sign-in failed | error: PlatformException(discovery_failed, Error retrieving discovery document: [error: null, description: Network error], java.security.cert.CertPathValidatorException: Trust anchor for certification path not found., null)
+12-02 21:20:41.305     0     0 I servicemanager: Caller(pid=629,uid=1046,sid=u:r:mediaswcodec:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 21:20:41.317     0     0 I servicemanager: Caller(pid=629,uid=1046,sid=u:r:mediaswcodec:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 21:20:41.318     0     0 I servicemanager: Caller(pid=629,uid=1046,sid=u:r:mediaswcodec:s0) Found mapper/ranchu in device VINTF manifest.
+12-02 21:20:41.311  1538  1664 D WM-SystemJobScheduler: Scheduling work ID 980ab5b1-aab8-4420-85f5-2c924b818475Job ID 9
+12-02 21:20:41.313  1538  1664 D WM-GreedyScheduler: Ignoring {WorkSpec: 442520f5-5aff-4259-97f4-a5fee2a0c074}. Requires device idle.
+12-02 21:20:41.313  1538  1664 D WM-GreedyScheduler: Ignoring {WorkSpec: bf5b88a4-3dc5-4a77-b23b-d0dbd5e9cecb}. Requires device idle.
+12-02 21:20:41.401  3879  3911 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=104: unexpected standardMetadataType=21
+12-02 21:20:41.488  3879  3898 D CCodecConfig: c2 config diff is   Buffer coded.init-data.value = {
+12-02 21:20:41.488  3879  3898 D CCodecConfig:     00000000:  00 00 00 01 67 42 c0 32  8d 68 04 40 12 de 5e 42  ....gB.2.h.@..^B
+12-02 21:20:41.488  3879  3898 D CCodecConfig:     00000010:  02 02 02 0f 08 84 6a 00  00 00 01 68 ce 01 a8 35  ......j....h...5
+12-02 21:20:41.488  3879  3898 D CCodecConfig:     00000020:  c8                                                .
+12-02 21:20:41.488  3879  3898 D CCodecConfig:   }
+12-02 21:20:41.493  3879  3879 D MPEG4Writer: fpathconf _PC_FILESIZEBITS:64
+12-02 21:20:41.493  3879  3879 D MPEG4Writer: File size limit set to 4503599627370495 bytes implicitly
+12-02 21:20:41.493  3879  3879 D MPEG4Writer: MP4WtrCtrlHlpLooper Started
+12-02 21:20:41.493  3879  3879 I MPEG4Writer: limits: 4503599627370495/0 bytes/us, bit rate: -1 bps and the estimated moov size 3192 bytes
+12-02 21:20:41.494  3879  3894 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=105: unexpected standardMetadataType=21
+12-02 21:20:41.525  3879  3921 I MPEG4Writer: setStartTimestampUs: 166386226
+12-02 21:20:41.525  3879  3921 I MPEG4Writer: Earliest track starting time: 166386226
+12-02 21:20:41.726  3879  3894 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=103: unexpected standardMetadataType=21
+12-02 21:20:41.819  3879  3894 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=104: unexpected standardMetadataType=21
+12-02 21:20:41.857  3879  3894 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=105: unexpected standardMetadataType=21
+12-02 21:20:41.976  3879  3894 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=103: unexpected standardMetadataType=21
+12-02 21:20:42.057  3879  3911 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=106: unexpected standardMetadataType=21
+12-02 21:20:42.621   685   819 D WifiClientModeImpl[11327:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2447 RxLinkSpeed=2
+12-02 21:20:42.622   685   819 D WifiDataStall: tx tput in kbps: 11000
+12-02 21:20:42.622   685   819 D WifiDataStall: rx tput in kbps: 11000
+12-02 21:20:42.622   685   819 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 21:20:42.622   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:42.623   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:42.623   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:42.623   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:42.623   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:42.623   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:42.623   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:42.623   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:42.625   685   819 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 21:20:42.625   685   819 D WifiScoreCard: txRate: 15 txSpeed: 2
+12-02 21:20:42.625   685   819 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed 2
+12-02 21:20:42.626   685   819 D WifiClientModeImpl[11327:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=2 tx=14.8, 0.0, 0.0 rx=1.9 bcn=0 [on:0 tx:0 rx:0 period:3012] from screen [on:0 period:971712897] score=60
+12-02 21:20:42.732  1538  1538 D WM-DelayedWorkTracker: Scheduling work 980ab5b1-aab8-4420-85f5-2c924b818475
+12-02 21:20:42.732  1538  1538 D WM-GreedyScheduler: Starting tracking for 980ab5b1-aab8-4420-85f5-2c924b818475
+12-02 21:20:42.736  1538  1664 D WM-ConstraintTracker: BatteryNotLowTracker: initial state = true
+12-02 21:20:42.736  1538  1664 D WM-BrdcstRcvrCnstrntTrc: BatteryNotLowTracker: registering receiver
+12-02 21:20:42.737  1538  1664 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=980ab5b1-aab8-4420-85f5-2c924b818475, generation=0)
+12-02 21:20:42.739  1538  1664 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=980ab5b1-aab8-4420-85f5-2c924b818475, generation=0)
+12-02 21:20:42.741  1538  1538 D WM-WorkerWrapper: Starting work for com.android.providers.media.photopicker.sync.ProactiveSyncWorker
+12-02 21:20:42.741  1538  3947 I PSyncWorker: Starting proactive picker sync from sync source: 1
+12-02 21:20:42.742  1538  3947 I PickerSyncTracker: Created new sync future java.util.concurrent.CompletableFuture@9734d4d[Not completed, 1 dependents]. Future map: {980ab5b1-aab8-4420-85f5-2c924b818475=java.util.concurrent.CompletableFuture@9734d4d[Not completed, 1 dependents]}
+12-02 21:20:42.743  1538  3947 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+12-02 21:20:42.743  1538  3947 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+12-02 21:20:42.745   685  1003 D CompatChangeReporter: Compat change id reported: 343977174; UID 10190; state: ENABLED
+12-02 21:20:42.746  1538  3947 D PickerSyncController:    Latest ID/Gen=d42b09cca9e1f392:external_primary/81
+12-02 21:20:42.746  1538  3947 D PickerSyncController:    Cached ID/Gen=d42b09cca9e1f392:external_primary/52
+12-02 21:20:42.746  1538  3947 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=52, latest=Bundle[{last_media_sync_generation=81, media_collection_id=d42b09cca9e1f392:external_primary}], pageSize=1000}
+12-02 21:20:42.746  1538  3947 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+12-02 21:20:42.746  1538  3947 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@784f221[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = [] with timeout.
+12-02 21:20:42.746  1538  3947 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@784f221[Locked by thread pool-4-thread-1]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-02 21:20:42.746  1538  3947 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@784f221[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-02 21:20:42.747  1538  3947 D ExternalDbFacade: Token received for queryMedia = null
+12-02 21:20:42.751  1538  3947 V PickerDatabaseHelper: onConfigure() for picker.db
+12-02 21:20:42.752  1538  3947 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@784f221[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = [] with timeout.
+12-02 21:20:42.752  1538  3947 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@784f221[Locked by thread pool-4-thread-1]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-02 21:20:42.752  1538  3947 D PickerSyncController: Clearing next page token for key: local_provider:media_add:resume
+12-02 21:20:42.752  1538  3947 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@784f221[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-02 21:20:42.752  1538  3947 D PickerNotificationSender: Sending a notification for media update
+12-02 21:20:42.753  1538  3947 D PickerNotificationSender: Sending a notification for merged album media update Videos
+12-02 21:20:42.753  1538  3947 D PickerNotificationSender: Sending a notification for album media update Videos
+12-02 21:20:42.753  1538  3947 D PickerNotificationSender: Sending a notification for merged album media update Favorites
+12-02 21:20:42.753  1538  3947 D PickerNotificationSender: Sending a notification for album media update Favorites
+12-02 21:20:42.754  1538  3947 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=52, android.provider.extra.PAGE_SIZE=1000}] Total Rows: 0
+12-02 21:20:42.754  1538  3947 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+12-02 21:20:42.754  1538  3947 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@784f221[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = [] with timeout.
+12-02 21:20:42.754  1538  3947 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@784f221[Locked by thread pool-4-thread-1]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-02 21:20:42.754  1538  3947 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@784f221[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-02 21:20:42.755  1538  3947 E PickerDbFacade: Could not get first date taken millis for media id: 23
+12-02 21:20:42.755  1538  3947 W PickerDbFacade: Unable to promote cloud media with localId: 23
+12-02 21:20:42.755  1538  3947 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@784f221[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = [] with timeout.
+12-02 21:20:42.755  1538  3947 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@784f221[Locked by thread pool-4-thread-1]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-02 21:20:42.755  1538  3947 D PickerSyncController: Clearing next page token for key: local_provider:media_remove:resume
+12-02 21:20:42.755  1538  3947 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@784f221[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-02 21:20:42.755  1538  3947 D PickerNotificationSender: Sending a notification for media update
+12-02 21:20:42.756  1538  3947 D PickerNotificationSender: Sending a notification for merged album media update Videos
+12-02 21:20:42.756  1538  3947 D PickerNotificationSender: Sending a notification for album media update Videos
+12-02 21:20:42.756  1538  3947 D PickerNotificationSender: Sending a notification for merged album media update Favorites
+12-02 21:20:42.756  1538  3947 D PickerNotificationSender: Sending a notification for album media update Favorites
+12-02 21:20:42.756  1538  3947 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=52, android.provider.extra.PAGE_SIZE=1000}] Total Rows: 0
+12-02 21:20:42.756  1538  3947 I PickerSyncTracker: Marked sync future complete for work id: 980ab5b1-aab8-4420-85f5-2c924b818475. Future map: {}
+12-02 21:20:42.756  1538  3947 I PSyncWorker: Completed picker proactive sync complete from local provider.
+12-02 21:20:42.757  1538  1716 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=980ab5b1-aab8-4420-85f5-2c924b818475, tags={ com.android.providers.media.photopicker.sync.ProactiveSyncWorker } ]
+12-02 21:20:42.758  1538  1538 D WM-Processor: Processor 980ab5b1-aab8-4420-85f5-2c924b818475 executed; reschedule = false
+12-02 21:20:42.758  1538  1538 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=980ab5b1-aab8-4420-85f5-2c924b818475, generation=0)
+12-02 21:20:42.760  1538  1716 D WM-GreedyScheduler: Cancelling work ID 980ab5b1-aab8-4420-85f5-2c924b818475
+12-02 21:20:42.760  1538  1716 D WM-GreedyScheduler: Ignoring {WorkSpec: 442520f5-5aff-4259-97f4-a5fee2a0c074}. Requires device idle.
+12-02 21:20:42.760  1538  1716 D WM-GreedyScheduler: Ignoring {WorkSpec: bf5b88a4-3dc5-4a77-b23b-d0dbd5e9cecb}. Requires device idle.
+12-02 21:20:42.760  1538  1716 D WM-BrdcstRcvrCnstrntTrc: BatteryNotLowTracker: unregistering receiver
+12-02 21:20:42.778   685   766 D ActivityManager: sync unfroze 1347 com.google.android.dialer for 6
+12-02 21:20:42.783   685   766 D ActivityManager: sync unfroze 1675 com.google.android.googlequicksearchbox:search for 6
+12-02 21:20:42.787  1347  1819 D WM-DelayedWorkTracker: Scheduling work ef985f54-d7b3-4e0c-8ba3-136ac5e332ea
+12-02 21:20:42.790   685   766 W JobServiceContext: Sending onNetworkChanged for a job that isn't started. JobStatus{f833446 androidx.work.systemjobscheduler:u0a135/51 @androidx.work.systemjobscheduler@com.google.android.dialer/androidx.work.impl.background.systemjob.SystemJobService u=0 s=10135 TIME=-17s692ms:none NET READY}
+12-02 21:20:42.790   685   894 W ProcessStats: Tracking association SourceState{b492fdc system/1000 ImpBg #1982} whose proc state 6 is better than process ProcessState{4bb9075 com.google.android.dialer/10135 pkg=com.google.android.dialer} proc state 14 (0 skipped)
+12-02 21:20:42.790  1347  1819 D WM-GreedyScheduler: Starting tracking for ef985f54-d7b3-4e0c-8ba3-136ac5e332ea
+12-02 21:20:42.791  1347  1347 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=ef985f54-d7b3-4e0c-8ba3-136ac5e332ea, generation=0)
+12-02 21:20:42.793   685   829 D ConnectivityService: releasing NetworkRequest [ REQUEST id=134, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10147 RequestorUid: 10147 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ] (release request)
+12-02 21:20:42.794   685   829 I ConnectivityService: Update capabilities for net 100 : -FOREGROUND
+12-02 21:20:42.796  1347  1376 D WM-Processor: fgy: processing WorkGenerationalId(workSpecId=ef985f54-d7b3-4e0c-8ba3-136ac5e332ea, generation=0)
+12-02 21:20:42.802   471   530 I netd    : networkSetPermissionForNetwork(100, 1) <6.60ms>
+12-02 21:20:42.803  1347  1347 D WM-WorkerWrapper: Starting work for com.google.apps.tiktok.contrib.work.TikTokListenableWorker
+12-02 21:20:42.805  1347  1368 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TIKTOK_WORK_EXECUTION_MONITOR_ON_WORK_STARTED, function parameters: [ef985f54-d7b3-4e0c-8ba3-136ac5e332ea,com.android.dialer.voicemail.service.impl.VvmTaskWorker], return value: <empty>
+12-02 21:20:42.805   685   829 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:42.805  1347  1368 I DialerVvmTaskWorkerDelegate: com.android.dialer.voicemail.service.impl.scheduler.VvmTaskWorker$VvmTaskWorkerDelegate.executeVvmJob:191 Beginning execution of job ID: 2
+12-02 21:20:42.806  1347  1368 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:66 event: VVM_TASK_WORKER_EXECUTE_VVM_JOB, function parameters: [2], return value: <empty> [CONTEXT enable_persistent_logger=true ]
+12-02 21:20:42.808   471   530 I netd    : tetherGetStats() -> {[]} <0.67ms>
+12-02 21:20:42.809  1347  1376 D WM-ConstraintTracker: fkd: initial state = NetworkState(isConnected=true, isValidated=true, isMetered=false, isNotRoaming=true)
+12-02 21:20:42.809  1347  1376 D WM-NetworkStateTracker: Registering network callback
+12-02 21:20:42.809   685  1003 D ConnectivityService: requestNetwork for uid/pid:10135/1347 activeRequest: null callbackRequest: 150 [NetworkRequest [ REQUEST id=151, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10135 RequestorUid: 10135 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
+12-02 21:20:42.810  1347  1376 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=ef985f54-d7b3-4e0c-8ba3-136ac5e332ea, generation=0)
+12-02 21:20:42.813   685   819 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=151, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10135 RequestorUid: 10135 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-02 21:20:42.813  1347  2116 D WM-NetworkStateTracker: Network capabilities changed: [ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&VALIDATED&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SUSPENDED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED LinkUpBandwidth>=12000Kbps LinkDnBandwidth>=30000Kbps TransportInfo: <SSID: <unknown ssid>, BSSID: 02:00:00:00:00:00, MAC: 02:00:00:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: -1Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: -1, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: -1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none><none>MLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>> SignalStrength: -50 UnderlyingNetworks: Null]
+12-02 21:20:42.817   685   819 V WifiNetworkFactory: Accepted network request NetworkRequest [ REQUEST id=151, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10135 RequestorUid: 10135 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-02 21:20:42.817   685   819 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=151, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10135 RequestorUid: 10135 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-02 21:20:42.817   685   819 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=151, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10135 RequestorUid: 10135 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-02 21:20:42.817   685   819 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=151, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10135 RequestorUid: 10135 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-02 21:20:42.817   685   829 D ConnectivityService: NetReassign [151 : null → 101] [c 1] [a 1] [i 2]
+12-02 21:20:42.817   685   894 D ConnectivityService: Returning BLOCKED NetworkInfo to uid=10160
+12-02 21:20:42.822  1347  1376 D WM-Processor: Work WorkGenerationalId(workSpecId=ef985f54-d7b3-4e0c-8ba3-136ac5e332ea, generation=0) is already enqueued for processing
+12-02 21:20:42.825  1675  1957 I alhi    : NGA disabled due to not being eligible.
+12-02 21:20:42.827  1675  1957 I alhi    : NGA disabled due to not being eligible.
+12-02 21:20:42.827  1675  1957 I alhi    : NGA disabled due to not being eligible.
+12-02 21:20:42.827  1675  1957 I alhi    : NGA disabled due to not being eligible.
+12-02 21:20:42.827  1675  1957 I alhi    : NGA disabled due to not being eligible.
+12-02 21:20:42.827  1675  1957 I alhi    : NGA disabled due to not being eligible.
+12-02 21:20:42.829  1675  1675 I avrd    : (REDACTED) Starting %s background task %s.
+12-02 21:20:42.833  1347  1368 I DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.execute:229 Beginning VVM action: SYNC with retryCount: 3 for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} [CONTEXT enable_persistent_logger=true ]
+12-02 21:20:42.845  1347  1367 E DialerRestVvmCarrierService: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVvmCarrierService.getMsisdn:420 Retrieved phone number in an unexpected format: +15551234567 [CONTEXT disable_client_error_logging=true ]
+12-02 21:20:42.845  1347  1367 E DialerRestVvmCarrierService: zxo: MEDIUM
+12-02 21:20:42.845  1347  1367 E DialerRestVvmCarrierService: 	at a.cN(PG:15)
+12-02 21:20:42.845  1347  1367 E DialerRestVvmCarrierService: 	at pxq.apply(PG:489)
+12-02 21:20:42.845  1347  1367 E DialerRestVvmCarrierService: 	at zcp.apply(PG:13)
+12-02 21:20:42.845  1347  1367 E DialerRestVvmCarrierService: 	at aaka.d(PG:3)
+12-02 21:20:42.845  1347  1367 E DialerRestVvmCarrierService: 	at aakb.run(PG:38)
+12-02 21:20:42.845  1347  1367 E DialerRestVvmCarrierService: 	at umz.run(PG:7)
+12-02 21:20:42.845  1347  1367 E DialerRestVvmCarrierService: 	at aadu.run(PG:44)
+12-02 21:20:42.845  1347  1367 E DialerRestVvmCarrierService: 	at tdt.run(PG:78)
+12-02 21:20:42.845  1347  1367 E DialerRestVvmCarrierService: 	at cp.run(PG:143)
+12-02 21:20:42.845  1347  1367 E DialerRestVvmCarrierService: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:20:42.845  1347  1367 E DialerRestVvmCarrierService: 	at uoe.run(PG:61)
+12-02 21:20:42.848  1347  1367 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:54 Impression: ANDROID_API_UNEXPECTED_PHONE_NUMBER_FORMAT
+12-02 21:20:42.849  1347  1367 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:47 Impression: VVM_SYNC_STARTED
+12-02 21:20:42.851  1347  1367 W DialerGbaCredentialProvider: com.android.dialer.voicemail.service.impl.vvmclients.rest.GbaCredentialProvider$1.onAuthenticationFailure:93 GBA failed with reason: 1 [CONTEXT disable_client_error_logging=true ]
+12-02 21:20:42.851  1347  1368 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TELEPHONY_BOOTSTRAP_AUTHENTICATION_REQUEST, function parameters: [], return value: Default
+12-02 21:20:42.852  1347  1368 W DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.executeWorkOnCarrierService:444 Could not complete vvm work with action: SYNC. Error: [GeneralFailureReason: UNSPECIFIED, RestFailureReason: GBA_AUTHENTICATION_FAILURE_FEATURE_NOT_SUPPORTED, OmtpFailureReason: OMTP_UNSPECIFIED] for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} [CONTEXT disable_client_error_logging=true enable_persistent_logger=true ]
+12-02 21:20:42.853  1347  1368 I DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.executeWork:194 VvmResult is: # pug@1db0ddb for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}
+12-02 21:20:42.860   685  2211 D ActivityManager: sync unfroze 1382 android.process.acore for 7
+12-02 21:20:42.863  1347  1368 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-02 21:20:42.864  1382  1382 D ActivityThread: Package [com.zhfahim.anchor.debug] reported as REPLACED, but missing application info. Assuming REMOVED.
+12-02 21:20:42.867  1347  1368 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-02 21:20:42.868  1347  1368 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-02 21:20:42.877   685  1003 I WifiService: getWifiEnabledState uid=10147 state=3
+12-02 21:20:42.877  1347  1367 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TIKTOK_WORK_EXECUTION_MONITOR_ON_WORK_FINISHED, function parameters: [ef985f54-d7b3-4e0c-8ba3-136ac5e332ea,com.android.dialer.voicemail.service.impl.VvmTaskWorker], return value: Failure
+12-02 21:20:42.878  1347  1372 I WM-WorkerWrapper: Worker result FAILURE for Work [ id=ef985f54-d7b3-4e0c-8ba3-136ac5e332ea, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker,1,SYNC,TikTokWorker#com.android.dialer.voicemail.service.impl.VvmTaskWorker } ]
+12-02 21:20:42.879  1347  1347 D WM-Processor: fgy ef985f54-d7b3-4e0c-8ba3-136ac5e332ea executed; reschedule = false
+12-02 21:20:42.879  1347  1347 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=ef985f54-d7b3-4e0c-8ba3-136ac5e332ea, generation=0)
+12-02 21:20:42.879  1347  1347 D WM-SystemJobService: ef985f54-d7b3-4e0c-8ba3-136ac5e332ea executed on JobScheduler
+12-02 21:20:42.880  1347  1368 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-02 21:20:42.886  1347  1372 D WM-GreedyScheduler: Cancelling work ID ef985f54-d7b3-4e0c-8ba3-136ac5e332ea
+12-02 21:20:42.888  1675  1920 W acte    : Account id is not cached
+12-02 21:20:42.888  1498  1498 D BoundBrokerSvc: onUnbind: Intent { act=com.google.firebase.dynamiclinks.service.START xflg=0x4 pkg=com.google.android.gms }
+12-02 21:20:42.889  1347  1372 D WM-SystemJobScheduler: Scheduling work ID b1eb8bc1-c8ab-459a-963f-a63dde804aecJob ID 61
+12-02 21:20:42.892  1675  3952 I aukg    : Using pair HTTP connection
+12-02 21:20:42.892  1347  1372 D WM-GreedyScheduler: Ignoring {WorkSpec: 86e32bc6-9078-417d-a921-35fbd1cb0008}. Requires device idle.
+12-02 21:20:42.892  1347  1372 D WM-GreedyScheduler: Ignoring {WorkSpec: 219f635f-425e-4fb0-95b0-4a52a870e6df}. Requires device idle.
+12-02 21:20:42.892  1347  1372 D WM-GreedyScheduler: Ignoring {WorkSpec: 21bee7bf-5775-4698-9fd0-761901a8acb8}. Requires device idle.
+12-02 21:20:42.892  1347  1372 D WM-GreedyScheduler: Ignoring {WorkSpec: 2fd866c1-839a-4b4a-8eca-d2f332b49931}. Requires device idle.
+12-02 21:20:42.892  1347  1372 D WM-GreedyScheduler: Ignoring {WorkSpec: 706c3391-491d-4b24-bfdd-a7261fe2d85a}. Requires device idle.
+12-02 21:20:42.892  1347  1372 D WM-GreedyScheduler: Ignoring {WorkSpec: 986cb9bc-7ed2-491a-ab8d-1fe5e0c8e54e}. Requires device idle.
+12-02 21:20:42.892  1347  1372 D WM-GreedyScheduler: Ignoring {WorkSpec: 3e68fe07-c4a1-4d67-b408-8f26a7bf9182}. Requires device idle.
+12-02 21:20:42.892  1347  1372 D WM-NetworkStateTracker: Unregistering network callback
+12-02 21:20:42.895  1675  2640 I abhp    : [Upload] Connected
+12-02 21:20:42.903  1675  1675 E rdv     : onError
+12-02 21:20:42.903  1675  1675 E rdv     : afvv: errorCode: 65561, engine: 2
+12-02 21:20:42.903  1675  1675 E rdv     : 	at auki.a(PG:23)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at abhl.hv(PG:13)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at fyqd.e(PG:9)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at ahbi.d(PG:154)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at ahbi.iW(PG:26)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at abhm.c(PG:102)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at abhn.run(PG:1)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at aggv.run(PG:20)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at aght.run(PG:3)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at aght.run(PG:3)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at aggj.run(PG:42)
+12-02 21:20:42.903  1675  1675 E rdv     : Caused by: afvx: errorCode: 65586, engine: 2
+12-02 21:20:42.903  1675  1675 E rdv     : 	at abhl.hv(PG:6)
+12-02 21:20:42.903  1675  1675 E rdv     : 	... 14 more
+12-02 21:20:42.903  1675  1675 E rdv     : Caused by: afvt: errorCode: 401, engine: 2
+12-02 21:20:42.903  1675  1675 E rdv     : 	at rds.b(PG:30)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at abii.hJ(PG:11)
+12-02 21:20:42.903  1675  1675 E rdv     : 	at ahbi.d(PG:129)
+12-02 21:20:42.903  1675  1675 E rdv     : 	... 12 more
+12-02 21:20:42.904   685  1003 I WifiService: getWifiEnabledState uid=10147 state=3
+12-02 21:20:42.907  1675  2640 I aukg    : Using pair HTTP connection
+12-02 21:20:42.908  1675  3958 I abhp    : [Upload] Connected
+12-02 21:20:42.909  1675  1675 W qrh     : Failed to sync device settings.
+12-02 21:20:42.909  1675  1675 I qrh     : Retrying to sync device settings.
+12-02 21:20:42.909   685  2211 I WifiService: getWifiEnabledState uid=10147 state=3
+12-02 21:20:42.910  1675  1675 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-353' has a deadline with functional constraints and an extremely short time window of 0 ms (delay=120000, deadline=120000). The functional constraints are not likely to be satisfied when the job runs.
+12-02 21:20:42.910   685  2211 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-353' has a deadline with functional constraints and an extremely short time window of 0 ms (delay=120000, deadline=120000). The functional constraints are not likely to be satisfied when the job runs.
+12-02 21:20:42.911   685  2211 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-353' has a deadline with functional constraints and an extremely short time window of 0 ms (delay=120000, deadline=120000). The functional constraints are not likely to be satisfied when the job runs.
+12-02 21:20:42.912   685  1003 W JobScheduler: Job didn't exist in JobStore: b7798ee #u0a147/-353 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
+12-02 21:20:44.405  1044  1264 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-02 21:20:44.424  3876  3876 I AidlLazyServiceRegistrar: Process has 0 (of 1 available) client(s) in use after notification android.hardware.drm.IDrmFactory/clearkey has clients: 0
+12-02 21:20:44.424  3876  3876 I AidlLazyServiceRegistrar: Trying to shut down the service. No clients in use for any service in process.
+12-02 21:20:44.463     0     0 I servicemanager: Notifying android.hardware.drm.IDrmFactory/clearkey they don't (previously: do) have clients when we now have no record of a client
+12-02 21:20:44.466     0     0 I servicemanager: Caller(pid=3876,uid=1013,sid=u:r:hal_drm_clearkey_aidl:s0) Unregistering android.hardware.drm.IDrmFactory/clearkey
+12-02 21:20:44.468     0     0 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-02 21:20:44.427  3876  3876 I AidlLazyServiceRegistrar: Unregistered all clients and exiting
+12-02 21:20:44.472     0     0 I init    : Service 'vendor.drm-clearkey-service' (pid 3876) exited with status 0 oneshot service took 3.717000 seconds in background
+12-02 21:20:44.473     0     0 I init    : Sending signal 9 to service 'vendor.drm-clearkey-service' (pid 3876) process group...
+12-02 21:20:44.474     0     0 I libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1013/pid_3876
+12-02 21:20:44.914   685  1003 I WifiService: getWifiEnabledState uid=10147 state=3
+12-02 21:20:44.917   685  1003 D ConnectivityService: requestNetwork for uid/pid:10147/1675 activeRequest: null callbackRequest: 152 [NetworkRequest [ REQUEST id=152, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10147 RequestorUid: 10147 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOSING|LOST|NC|LP
+12-02 21:20:44.922   471   530 I netd    : networkSetPermissionForNetwork(100, 0) <4.21ms>
+12-02 21:20:44.923   685   829 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:44.926   685   829 D ConnectivityService: NetReassign [152 : null → 100] [c 0] [a 7] [i 1]
+12-02 21:20:44.926   685   829 D ConnectivityService: reportNetworkConnectivity(101, false) by 10147
+12-02 21:20:44.927  1008  1995 D NetworkMonitor/101: Forcing reevaluation for UID 10147. Dns signal count: 0
+12-02 21:20:44.934   471  3962 I resolv  : ResNSendHandler::run: 0 / {101 983141 101 983141 1073 1}
+12-02 21:20:44.936   471  3963 I resolv  : ResNSendHandler::run: 0 / {101 983141 101 983141 1073 1}
+12-02 21:20:44.938   471  3962 I resolv  : res_nsend: used send_dg 256 terrno: 0
+12-02 21:20:44.939   471  3963 I resolv  : res_nsend: used send_dg 160 terrno: 0
+12-02 21:20:44.942   471  3964 I resolv  : ResNSendHandler::run: 0 / {101 983141 101 983141 1073 1}
+12-02 21:20:44.942   471  3964 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x738fbf634230
+12-02 21:20:44.945   471  3965 I resolv  : ResNSendHandler::run: 0 / {101 983141 101 983141 1073 1}
+12-02 21:20:44.945  1008  3960 D NetworkMonitor/101: PROBE_DNS www.google.com 13ms OK 142.251.152.119,142.251.151.119,142.251.153.119,142.251.154.119,142.251.157.119,142.251.156.119,142.251.155.119,142.251.150.119,2001:4860:482d:7700::,2001:4860:4826:7700::,2001:4860:482b:7700::,2001:4860:4828:7700::,2001:4860:4827:7700::,2001:4860:4829:7700::,2001:4860:482a:7700::,2001:4860:482c:7700::
+12-02 21:20:44.947   471  3966 I resolv  : GetAddrInfoHandler::run: {101 983141 101 983141 1073 1}
+12-02 21:20:44.948   471  3967 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-02 21:20:44.948   471  3968 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-02 21:20:44.948   471  3967 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x738fdf636c10
+12-02 21:20:44.948   471  3967 I resolv  : doQuery: rcode=0, ancount=8, return value=256
+12-02 21:20:44.948   471  3968 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x73903f63bbf0
+12-02 21:20:44.948   471  3968 I resolv  : doQuery: rcode=0, ancount=8, return value=160
+12-02 21:20:45.056  1008  3960 D NetworkMonitor/101: PROBE_HTTPS https://www.google.com/generate_204 time=110ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Thu, 03 Dec 2026 03:20:45 GMT], X-Android-Received-Millis=[1796268045056], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1796268045025]}
+12-02 21:20:45.057  1008  3959 D NetworkMonitor/101: isCaptivePortal: isSuccessful()=true isPortal()=false RedirectUrl=null isPartialConnectivity()=false Time=129ms
+12-02 21:20:45.058   685   829 D ConnectivityService: [101 WIFI] validation passed
+12-02 21:20:45.076   471  3965 I resolv  : res_nsend: used send_dg 63 terrno: 0
+12-02 21:20:45.077  1008  3961 D NetworkMonitor/101: PROBE_DNS connectivitycheck.gstatic.com 146ms OK 142.251.150.120,2001:4860:4826:7800::
+12-02 21:20:45.078   471  3969 I resolv  : GetAddrInfoHandler::run: {101 983141 101 983141 1073 1}
+12-02 21:20:45.078   471  3970 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-02 21:20:45.078   471  3971 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-02 21:20:45.078   471  3970 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x738fbf634230
+12-02 21:20:45.078   471  3970 I resolv  : doQuery: rcode=0, ancount=1, return value=75
+12-02 21:20:45.078   471  3971 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x738fbf632d30
+12-02 21:20:45.078   471  3971 I resolv  : doQuery: rcode=0, ancount=1, return value=63
+12-02 21:20:45.140  1008  3961 D NetworkMonitor/101: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=62ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Thu, 03 Dec 2026 03:20:45 GMT], X-Android-Received-Millis=[1796268045139], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1796268045110]}
+12-02 21:20:45.627   685   819 D WifiClientModeImpl[11327:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2447 RxLinkSpeed=2
+12-02 21:20:45.627   685   819 D WifiDataStall: tx tput in kbps: 11000
+12-02 21:20:45.627   685   819 D WifiDataStall: rx tput in kbps: 11000
+12-02 21:20:45.627   685   819 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 21:20:45.627   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:45.627   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:45.627   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:45.627   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:45.628   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:45.628   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:45.628   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:45.628   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:45.628   685   819 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 21:20:45.628   685   819 D WifiScoreCard: txRate: 12 txSpeed: 2
+12-02 21:20:45.628   685   819 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed 2
+12-02 21:20:45.629   685   819 D WifiClientModeImpl[11327:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=2 tx=11.7, 0.0, 0.0 rx=7.0 bcn=0 [on:0 tx:0 rx:0 period:3002] from screen [on:0 period:971715900] score=60
+12-02 21:20:46.059   922  1748 D BufferPoolAccessor2.0: evictor expired: 3, evicted: 0
+12-02 21:20:46.537  1675  2639 W abht    : (REDACTED) [%s] response code: %d
+12-02 21:20:47.799  1457  1457 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdownVoiceInternal():139 shutdownVoiceInternal()
+12-02 21:20:47.886   685   829 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 21:20:47.887   685   829 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 21:20:47.887   685   829 D InetDiagMessage: Destroyed live tcp sockets for uids={10135} in 1ms
+12-02 21:20:47.888   685   829 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 21:20:47.888   685   829 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 21:20:47.888   685   829 D InetDiagMessage: Destroyed live tcp sockets for uids={20135} in 1ms
+12-02 21:20:48.057   629   666 D BufferPoolAccessor2.0: bufferpool2 0x723a497d09a8 : 1(3888000 size) total buffers - 0(0 size) used buffers - 7/8 (recycle/alloc) - 1/8 (fetch/transfer)
+12-02 21:20:48.058   629   666 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-02 21:20:48.633   685   819 D WifiClientModeImpl[11327:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2447 RxLinkSpeed=2
+12-02 21:20:48.633   685   819 D WifiDataStall: tx tput in kbps: 11000
+12-02 21:20:48.633   685   819 D WifiDataStall: rx tput in kbps: 11000
+12-02 21:20:48.633   685   819 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 21:20:48.633   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:48.633   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:48.633   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:48.633   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:48.633   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:48.633   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:48.633   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:48.633   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:48.634   685   819 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 21:20:48.634   685   819 D WifiScoreCard: txRate: 6 txSpeed: 2
+12-02 21:20:48.634   685   819 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed 2
+12-02 21:20:48.634   685   819 D WifiClientModeImpl[11327:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=2 tx=5.7, 0.0, 0.0 rx=4.0 bcn=0 [on:0 tx:0 rx:0 period:3005] from screen [on:0 period:971718906] score=60
+12-02 21:20:48.926   685   713 D OomAdjuster: Not killing cached processes
+12-02 21:20:51.096  3976  3976 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-02 21:20:51.097  3976  3976 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-02 21:20:51.097  3976  3976 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-02 21:20:51.098   547  1127 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+12-02 21:20:51.098   547  1127 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+12-02 21:20:51.145     0     0 I servicemanager: Caller(pid=3976,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 21:20:51.151     0     0 I servicemanager: Caller(pid=3976,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 21:20:51.154     0     0 I servicemanager: Caller(pid=3976,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+12-02 21:20:51.183   685   713 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.401  3978  3978 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-02 21:20:51.414  3978  3978 I AndroidRuntime: Using default boot image
+12-02 21:20:51.414  3978  3978 I AndroidRuntime: Leaving lock profiling enabled
+12-02 21:20:51.417  3978  3978 I app_process: Core platform API reporting enabled, enforcing=false
+12-02 21:20:51.417  3978  3978 I app_process: Using CollectorTypeCMC GC.
+12-02 21:20:51.509  3978  3978 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-02 21:20:51.522  3978  3978 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-02 21:20:51.522  3978  3978 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-02 21:20:51.522  3978  3978 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-02 21:20:51.523  3978  3978 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-02 21:20:51.524  3978  3978 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-02 21:20:51.526  3978  3978 W app_process: Unexpected CPU variant for x86: x86_64.
+12-02 21:20:51.526  3978  3978 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-02 21:20:51.528  3978  3978 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-02 21:20:51.529  3978  3978 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*895143020]#PCL[/system/framework/android.test.base.jar*2789897741]} | PCL[/system/framework/android.test.runner.jar*895143020])
+12-02 21:20:51.564  3978  3978 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-02 21:20:51.565  3978  3978 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-02 21:20:51.571  3978  3978 I AconfigPackage: android.media.swcodec.flags is mapped to com.android.media.swcodec
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.google.android.settings.simplemode.flags is mapped to system_ext
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.google.android.systemui is mapped to system_ext
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.google.android.apps.nexuslauncher is mapped to system_ext
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.android.settings.accessibility is mapped to system_ext
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.android.settings.flags is mapped to system_ext
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.google.android.apps.miphone.aiai.matchmaker.overview.ui is mapped to system_ext
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.google.android.settings.flags is mapped to system_ext
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.android.launcher3 is mapped to system_ext
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.android.wallpaper is mapped to system_ext
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.android.settings.media_drm is mapped to system_ext
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.android.systemui.accessibility.accessibilitymenu is mapped to system_ext
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.android.settings.keyboard is mapped to system_ext
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.android.server.policy.feature.flags is mapped to system_ext
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.android.settings.factory_reset is mapped to system_ext
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.google.android.haptics.flags is mapped to system_ext
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.android.permission.flags is mapped to com.android.permission
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.android.icu is mapped to com.android.i18n
+12-02 21:20:51.571  3978  3978 I AconfigPackage: com.android.appsearch.flags is mapped to com.android.appsearch
+12-02 21:20:51.571  3978  3978 I AconfigPackage: android.uprobestats.mainline.flags is mapped to com.android.uprobestats
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.provider.flags is mapped to com.android.configinfrastructure
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.server.deviceconfig is mapped to com.android.configinfrastructure
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.nfc.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.app.admin.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.database.sqlite is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.providers.calendar is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.server.power.feature.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.media.performance.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.app.contextualsearch.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.app.ondeviceintelligence.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.media.projection.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.companion is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.service.controls.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.text.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.providers.contactkeys.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.intentresolver is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.companion.virtualdevice.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.uprobestats.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.net.thread.platform.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.view.contentprotection.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.server.dreams is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.graphics.surfaceflinger.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.hardware.input is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.sdk is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.input.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.tracing is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.server.biometrics is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.view.contentcapture.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.app.job is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.content.res is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.net.platform.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.aconfig.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.graphics.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.server.app is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.speech.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.server.stats is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.hardware.biometrics is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.car.feature is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.adpf is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.location.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.settingslib.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.managedprovisioning.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.app.assist.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.server.net is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.settingslib.widget.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.internal.camera.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.hardware.libsensor.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.internal.jank is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.providers.settings is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.multiuser is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.server.power.optimization is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.calllogbackup is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.media.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.server.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.graphics.libvulkan.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.app.appfunctions.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.app.smartspace.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.providers.contacts.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.shell.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.media.aaudio is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.hardware.radio is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.google.wear.services.infra.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: suspend_service.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.media.midi is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.libcore.readonly is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.settingslib.widget.selectorwithwidgetpreference.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.service.notification is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.systemui.shared is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.app.jank is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.app.wearable is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.media.audio is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.service.chooser is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.server.compat is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.server.alarm is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.apex.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.service.quickaccesswallet is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.app.usage is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.server.accessibility is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.app.supervision.flags is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: com.android.server.utils is mapped to system
+12-02 21:20:51.572  3978  3978 I AconfigPackage: android.chre.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.content.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.media.codec is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.internal.os is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.nfc.nci.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.app is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.security.keystore2 is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.crashrecovery.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.tradeinmode.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.hardware.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.server.telecom.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.settingslib.media.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.server.policy is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.media.audiopolicy is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.egg.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.internal.compat.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.security is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.service.autofill is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.example.android.aconfig.demo.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.view.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.companion.virtual.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.aconfig_new_storage is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.server.feature.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.systemui is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.server.power.batterysaver is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.widget.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.media.editing.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.media.codec.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.server.powerstats is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.graphics.egl.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.media.audioserver is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.server.deviceidle is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.nfc is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.permission.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.service.voice.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.content.pm is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.server.power.hint is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.os is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.service.dreams is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.graphics.libgui.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.hardware.usb.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.provider is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.server.job is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.internal.foldables.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.internal.telephony.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.webkit is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.credentials.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.server.display.feature.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.server.notification is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.appwidget.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.frameworks.sensorservice.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.printspooler.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.window.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.adaptiveauth is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.net.wifi.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.media.tv.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.server.usb.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.os.vibrator is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.hardware.devicestate.feature.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.server.usage is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.server is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.wm.shell is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.view.inputmethod is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.graphics.hwui.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.server.backup is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.internal.pm.pkg.component.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.view.accessibility is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.google.wear.sdk is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: android.media.audio is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.server.am is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.media.playback.flags is mapped to system
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.art.flags is mapped to com.android.art
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.libcore is mapped to com.android.art
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.media.extractor.flags is mapped to com.android.media
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.media.mainline.flags is mapped to com.android.media
+12-02 21:20:51.573  3978  3978 I AconfigPackage: com.android.wifi.flags is mapped to com.android.wifi
+12-02 21:20:51.574  3978  3978 I AconfigPackage: com.android.org.conscrypt.flags is mapped to com.android.conscrypt
+12-02 21:20:51.574  3978  3978 I AconfigPackage: com.android.healthfitness.flags is mapped to com.android.healthfitness
+12-02 21:20:51.574  3978  3978 I AconfigPackage: com.google.android.input.twoshay.flags is mapped to vendor
+12-02 21:20:51.574  3978  3978 I AconfigPackage: libgooglecamerahal.flags is mapped to vendor
+12-02 21:20:51.574  3978  3978 I AconfigPackage: com.android.ipsec.flags is mapped to com.android.ipsec
+12-02 21:20:51.574  3978  3978 I AconfigPackage: com.android.nfc.module.flags is mapped to com.android.nfcservices
+12-02 21:20:51.574  3978  3978 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+12-02 21:20:51.574  3978  3978 I AconfigPackage: com.android.bluetooth.flags is mapped to com.android.bt
+12-02 21:20:51.575  3978  3978 I AconfigPackage: com.android.devicelock.flags is mapped to com.android.devicelock
+12-02 21:20:51.575  3978  3978 I AconfigPackage: android.os.profiling is mapped to com.android.profiling
+12-02 21:20:51.575  3978  3978 I AconfigPackage: com.android.os.statsd.flags is mapped to com.android.os.statsd
+12-02 21:20:51.575  3978  3978 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+12-02 21:20:51.575  3978  3978 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+12-02 21:20:51.575  3978  3978 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+12-02 21:20:51.576  3978  3978 I AconfigPackage: com.android.uwb.flags is mapped to com.android.uwb
+12-02 21:20:51.576  3978  3978 I AconfigPackage: com.android.ranging.flags is mapped to com.android.uwb
+12-02 21:20:51.576  3978  3978 I AconfigPackage: android.graphics.pdf.flags is mapped to com.android.mediaprovider
+12-02 21:20:51.576  3978  3978 I AconfigPackage: com.android.providers.media.flags is mapped to com.android.mediaprovider
+12-02 21:20:51.576  3978  3978 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+12-02 21:20:51.576  3978  3978 I AconfigPackage: com.android.net.ct.flags is mapped to com.android.tethering
+12-02 21:20:51.576  3978  3978 I AconfigPackage: com.android.net.flags is mapped to com.android.tethering
+12-02 21:20:51.576  3978  3978 I AconfigPackage: android.net.vcn is mapped to com.android.tethering
+12-02 21:20:51.576  3978  3978 I AconfigPackage: com.android.nearby.flags is mapped to com.android.tethering
+12-02 21:20:51.576  3978  3978 I AconfigPackage: android.net.http is mapped to com.android.tethering
+12-02 21:20:51.576  3978  3978 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+12-02 21:20:51.576  3978  3978 I AconfigPackage: com.android.system.virtualmachine.flags is mapped to com.android.virt
+12-02 21:20:51.576  3978  3978 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+12-02 21:20:51.579  3978  3978 D UiAutomationConnection: Created on user UserHandle{0}
+12-02 21:20:51.579  3978  3978 I UiAutomation: Initialized for user 0 on display 0
+12-02 21:20:51.579  3978  3978 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-02 21:20:51.580   685  1003 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-02 21:20:51.581   685  1003 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+12-02 21:20:51.581   685  1003 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-02 21:20:51.583   685  1003 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-02 21:20:51.584  1558  2526 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-02 21:20:51.584   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.585   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.585   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.585   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.585   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.585   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.586   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.586  1558  1768 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-02 21:20:51.586   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.586   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.586  1558  1768 I AiAiEcho: EchoTargets: 
+12-02 21:20:51.586  1558  1768 I AiAiEcho: Filtered by AiAi flag check: 
+12-02 21:20:51.586  1558  1768 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-02 21:20:51.586   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.586   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.586   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.587  1558  1768 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-02 21:20:51.587   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.588   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.588   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.588   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.588   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.588   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.588  1675  1805 I alhi    : NGA disabled due to not being eligible.
+12-02 21:20:51.588   685   685 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-02 21:20:51.588  3978  3990 V UiAutomation: Init UiAutomation@4556233[id=4, displayId=0, flags=0]
+12-02 21:20:51.590   685  1003 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-02 21:20:51.591   685  1003 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-02 21:20:51.591   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.591   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.591   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.591   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.591   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.591   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.591   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.591   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.591   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.591   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.591   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.591   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:51.594  1558  1768 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-02 21:20:51.596  1558  1768 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-02 21:20:51.598  1046  1046 D SsBaseTemplateCard: No text view can be set up
+12-02 21:20:51.598  1558  1768 I AiAiEcho: EchoTargets: 
+12-02 21:20:51.598  1558  1768 I AiAiEcho: Filtered by AiAi flag check: 
+12-02 21:20:51.598  1558  1768 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-02 21:20:51.598  1046  1046 D SsBaseTemplateCard: Passed-in item info is null
+12-02 21:20:51.598  1046  1046 D SsBaseTemplateCard: Passed-in item info is null
+12-02 21:20:51.598  1046  1046 D SsBaseTemplateCard: Passed-in item info is null
+12-02 21:20:51.598  1558  1768 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-02 21:20:51.598  1046  1046 I SsBaseTemplateCard: Secondary card pane is null
+12-02 21:20:51.598  1558  1768 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-02 21:20:51.599  1558  2526 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-02 21:20:51.599  1558  1768 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-02 21:20:51.599  1558  1768 I AiAiEcho: EchoTargets: 
+12-02 21:20:51.599  1558  1768 I AiAiEcho: Filtered by AiAi flag check: 
+12-02 21:20:51.599  1558  1768 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-02 21:20:51.599  1558  1768 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-02 21:20:51.599  1558  1768 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-02 21:20:51.599  1558  1768 I AiAiEcho: EchoTargets: 
+12-02 21:20:51.599  1558  1768 I AiAiEcho: Filtered by AiAi flag check: 
+12-02 21:20:51.599  1558  1768 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-02 21:20:51.600  1558  1768 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-02 21:20:51.600  1558  1768 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-02 21:20:51.601  1558  1768 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-02 21:20:51.601  1046  1046 D SsBaseTemplateCard: No text view can be set up
+12-02 21:20:51.601  1046  1046 D SsBaseTemplateCard: Passed-in item info is null
+12-02 21:20:51.601  1046  1046 D SsBaseTemplateCard: Passed-in item info is null
+12-02 21:20:51.602  1046  1046 D SsBaseTemplateCard: Passed-in item info is null
+12-02 21:20:51.602  1046  1046 I SsBaseTemplateCard: Secondary card pane is null
+12-02 21:20:51.602   922   922 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-02 21:20:51.602   922   922 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-02 21:20:51.625  3879  3911 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=104: unexpected standardMetadataType=21
+12-02 21:20:51.640   685   819 D WifiClientModeImpl[11327:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-02 21:20:51.646   685   819 D WifiDataStall: tx tput in kbps: 11000
+12-02 21:20:51.646   685   819 D WifiDataStall: rx tput in kbps: 11000
+12-02 21:20:51.646   685   819 V WifiConfigManager: Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 21:20:51.646   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:51.646   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:51.646   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:51.646   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:51.647   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:51.647   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:51.647   685   819 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 21:20:51.647   685   819 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 21:20:51.648   685   819 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 21:20:51.648   685   819 D WifiScoreCard: txRate: 3 txSpeed: 1
+12-02 21:20:51.648   685   819 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed -1
+12-02 21:20:51.648   685   819 D WifiClientModeImpl[11327:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=2.3, 0.0, 0.0 rx=1.7 bcn=0 [on:0 tx:0 rx:0 period:3014] from screen [on:0 period:971721920] score=60
+12-02 21:20:51.676  3879  3911 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=105: unexpected standardMetadataType=21
+12-02 21:20:51.710  3879  3911 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=103: unexpected standardMetadataType=21
+12-02 21:20:51.807  3879  3911 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=106: unexpected standardMetadataType=21
+12-02 21:20:52.678  3978  3978 W AccessibilityNodeInfoDumper: Fetch time: 5ms
+12-02 21:20:52.679   685  2208 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-02 21:20:52.680   685  2208 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-02 21:20:52.680   685  2208 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-02 21:20:52.680   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.680   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.680   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.681  3978  3978 D AndroidRuntime: Shutting down VM
+12-02 21:20:52.681   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.681   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.681  3978  3987 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-02 21:20:52.681   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.681   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.681   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.681   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.681   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.682   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.682   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.682   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.682  3978  3992 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-02 21:20:52.682  3978  3988 W IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-02 21:20:52.683  1675  1957 I alhi    : NGA disabled due to not being eligible.
+12-02 21:20:52.683   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.683   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.683   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.683   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.684   685   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-02 21:20:52.684   685   685 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-02 21:20:52.685  1558  2526 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-02 21:20:52.686  1558  1768 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-02 21:20:52.686  1558  1768 I AiAiEcho: EchoTargets: 
+12-02 21:20:52.686  1558  1768 I AiAiEcho: Filtered by AiAi flag check: 
+12-02 21:20:52.686  1558  1768 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-02 21:20:52.686  1558  1768 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-02 21:20:52.686  1558  1768 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-02 21:20:52.686  1558  1768 I AiAiEcho: EchoTargets: 
+12-02 21:20:52.686  1558  1768 I AiAiEcho: Filtered by AiAi flag check: 
+12-02 21:20:52.686  1558  1768 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-02 21:20:52.686  1558  1768 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-02 21:20:52.686  1558  1768 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-02 21:20:52.687  1558  1768 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-02 21:20:52.687   922   922 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-02 21:20:52.687  1046  1046 D SsBaseTemplateCard: No text view can be set up
+12-02 21:20:52.687  1046  1046 D SsBaseTemplateCard: Passed-in item info is null
+12-02 21:20:52.687  1046  1046 D SsBaseTemplateCard: Passed-in item info is null
+12-02 21:20:52.687  1046  1046 D SsBaseTemplateCard: Passed-in item info is null
+12-02 21:20:52.687  1046  1046 I SsBaseTemplateCard: Secondary card pane is null
+12-02 21:20:52.757  3879  3911 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=104: unexpected standardMetadataType=21
+12-02 21:20:52.841  3879  3911 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=105: unexpected standardMetadataType=21
+12-02 21:20:52.868  3879  3911 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=103: unexpected standardMetadataType=21
+12-02 21:20:52.930   685   776 D ActivityManager: freezing 1347 com.google.android.dialer
+12-02 21:20:52.934  3879  3911 E mapper.ranchu: getStandardMetadataImpl:886 failure: UNSUPPORTED: id=106: unexpected standardMetadataType=21
+12-02 21:20:52.934   685   776 D ActivityManager: freezing 1382 android.process.acore
+12-02 21:20:52.935   685   776 D ActivityManager: freezing 1498 com.google.android.gms
+12-02 21:20:52.936   685   776 D ActivityManager: freezing 1675 com.google.android.googlequicksearchbox:search
+12-02 21:20:52.938   685   829 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 21:20:52.938   685   829 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 21:20:52.938   685   829 D InetDiagMessage: Destroyed live tcp sockets for uids={10135} in 1ms
+12-02 21:20:52.996   685   829 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 21:20:53.000   685   829 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 21:20:53.003   685   829 D InetDiagMessage: Destroyed live tcp sockets for uids={10096} in 8ms
+12-02 21:20:53.592     0     0 I logd    : logdr: UID=2000 GID=2000 PID=4020 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

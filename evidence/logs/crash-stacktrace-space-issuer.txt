@@ -1,0 +1,26 @@
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: FATAL EXCEPTION: AsyncTask #1
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: Process: com.zhfahim.anchor.debug, PID: 4146
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: java.lang.RuntimeException: An error occurred while executing doInBackground()
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: 	at android.os.AsyncTask$4.done(AsyncTask.java:415)
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: 	at java.util.concurrent.FutureTask.finishCompletion(FutureTask.java:434)
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: 	at java.util.concurrent.FutureTask.setException(FutureTask.java:303)
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: 	at java.util.concurrent.FutureTask.run(FutureTask.java:322)
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: 	at android.os.AsyncTask$SerialExecutor$1.run(AsyncTask.java:305)
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: Caused by: java.lang.IllegalArgumentException: only https connections are permitted
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: 	at net.openid.appauth.Preconditions.checkArgument(Preconditions.java:116)
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: 	at net.openid.appauth.connectivity.DefaultConnectionBuilder.openConnection(DefaultConnectionBuilder.java:51)
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: 	at net.openid.appauth.AuthorizationServiceConfiguration$ConfigurationRetrievalAsyncTask.doInBackground(AuthorizationServiceConfiguration.java:380)
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: 	at net.openid.appauth.AuthorizationServiceConfiguration$ConfigurationRetrievalAsyncTask.doInBackground(AuthorizationServiceConfiguration.java:358)
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+12-02 21:22:27.727  4146  4210 E AndroidRuntime: 	... 4 more
+--------- beginning of system
+12-02 21:22:27.741   685  4212 I DropBoxManagerService: add tag=data_app_crash isTagEnabled=true flags=0x2
+12-02 21:22:27.781   685   985 W ActivityTaskManager:   Force finishing activity com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity
+12-02 21:22:27.783   922  1021 V WindowManagerShell: Transition requested (#13): android.os.BinderProxy@e92d7e0 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=22 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity } baseActivity=ComponentInfo{com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity} topActivity=ComponentInfo{com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity} origActivity=null realActivity=ComponentInfo{com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity} numActivities=1 lastActiveTime=267081 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@98c5a99} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{fb3615e com.zhfahim.anchor.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(276, 696 - 805, 1776) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 16, debugId = 13 }
+12-02 21:22:27.785   547   574 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-02 21:22:27.793   547   547 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-02 21:22:27.798  4146  4210 I Process : Sending signal. PID: 4146 SIG: 9

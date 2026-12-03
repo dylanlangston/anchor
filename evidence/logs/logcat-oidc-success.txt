@@ -1,0 +1,1363 @@
+--------- beginning of kernel
+12-02 16:08:16.630 I/logd    (    0): logdr: UID=2000 GID=2000 PID=8294 b tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+--------- beginning of main
+12-02 16:08:16.669 I/flutter ( 8236): 2026-12-02T22:08:16.669758Z [INFO] [Dio] →[8528d0] GET /api/auth/oidc/config
+12-02 16:08:16.669 I/flutter ( 8236): headers: {X-Anchor-Protocol: 4}
+12-02 16:08:16.675 I/flutter ( 8236): 2026-12-02T22:08:16.675230Z [INFO] [Dio] ←[8528d0] GET /api/auth/oidc/config 200 (6ms, 131B)
+12-02 16:08:16.675 I/flutter ( 8236): body: {"enabled":true,"providerName":"Mock","issuerUrl":"http://192.168.1.215:8443","clientId":"mock-client","disableInternalAuth":false}
+12-02 16:08:16.798 V/GrammaticalInflectionUtils(  694): AttributionSource: AttributionSource { uid = 10216, packageName = null, attributionTag = null, token = android.os.Binder@bdde0e2, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+--------- beginning of system
+12-02 16:08:16.798 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+12-02 16:08:16.798 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+12-02 16:08:16.798 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+12-02 16:08:16.798 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+12-02 16:08:16.798 D/CompatChangeReporter(  694): Compat change id reported: 358129114; UID 10216; state: ENABLED
+12-02 16:08:16.800 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+12-02 16:08:16.801 I/BpBinder(  558): onLastStrongRef automatically unlinking death recipients: 
+12-02 16:08:16.802 I/ActivityTaskManager(  694): START u0 {xflg=0x4 cmp=com.zhfahim.anchor.debug/net.openid.appauth.AuthorizationManagementActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 10216 (rr=226875569) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-02 16:08:16.802 V/WindowManagerShell( 1093): Transition requested (#18): android.os.BinderProxy@bcfbcd0 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity } baseActivity=ComponentInfo{com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity} topActivity=ComponentInfo{com.zhfahim.anchor.debug/net.openid.appauth.AuthorizationManagementActivity} origActivity=null realActivity=ComponentInfo{com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity} numActivities=2 lastActiveTime=2474000 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@bdaf4c9} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{f45a7ce net.openid.appauth.AuthorizationManagementActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=true isActivityStackTransparent=false lastNonFullscreenBounds=Rect(276, 696 - 805, 1776) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 18 }
+12-02 16:08:16.803 D/ShellSplitScreen( 1093): logExit: no-op, mLoggerSessionId is null
+12-02 16:08:16.806 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:16.807 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+12-02 16:08:16.808 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:16.809 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:16.813 I/BpBinder(  558): onLastStrongRef automatically unlinking death recipients: 
+12-02 16:08:16.813 I/DisplayDeviceRepository(  694): Display device changed render timings: "Built-in Screen", renderFrameRate=60.000004, presentationDeadlineNanos=16666666, appVsyncOffsetNanos=1000000, frameRateOverrides=[]
+12-02 16:08:16.830 D/WifiClientModeImpl[29003:wlan0](  694): updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-02 16:08:16.830 D/WifiDataStall(  694): tx tput in kbps: 11000
+12-02 16:08:16.830 D/WifiDataStall(  694): rx tput in kbps: 11000
+12-02 16:08:16.830 V/WifiConfigManager(  694): Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 16:08:16.830 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:16.830 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:16.830 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:16.830 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:16.830 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:16.830 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:16.830 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:16.830 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:16.831 D/WifiScoreCard(  694): BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 16:08:16.831 D/WifiScoreCard(  694): txRate: 4 txSpeed: 1
+12-02 16:08:16.831 D/WifiScoreCard(  694): network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed 1
+12-02 16:08:16.831 D/WifiClientModeImpl[29003:wlan0](  694):  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=3.8, 0.0, 0.0 rx=3.9 bcn=0 [on:0 tx:0 rx:0 period:3009] from screen [on:0 period:952967103] score=60
+12-02 16:08:16.852 I/im.anchor.debug( 8236): AssetManager2(0x729cc9fbb7b8) locale list changing from [] to [en-US]
+12-02 16:08:16.853 I/im.anchor.debug( 8236): AssetManager2(0x729cc9fb9878) locale list changing from [] to [en-US]
+12-02 16:08:16.868 I/im.anchor.debug( 8236): hiddenapi: Accessing hidden method Landroid/view/View;->computeFitSystemWindows(Landroid/graphics/Rect;Landroid/graphics/Rect;)Z (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app) using reflection: allowed
+12-02 16:08:16.868 I/im.anchor.debug( 8236): hiddenapi: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app) using reflection: allowed
+12-02 16:08:16.872 D/AutofillManager( 8236): Fill dialog is enabled:false, hints=[]
+12-02 16:08:16.887 I/system_server(  694): AssetManager2(0x729cca097038) locale list changing from [] to [en-US]
+12-02 16:08:16.889 V/GrammaticalInflectionUtils(  694): AttributionSource: AttributionSource { uid = 10160, packageName = null, attributionTag = null, token = android.os.Binder@bdde0e2, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-02 16:08:16.889 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+12-02 16:08:16.889 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+12-02 16:08:16.890 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+12-02 16:08:16.890 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+12-02 16:08:16.891 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+12-02 16:08:16.893 I/ActivityTaskManager(  694): START u0 {act=android.intent.action.VIEW dat=http://192.168.1.215:8443/... xflg=0x4 pkg=com.android.chrome cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher (has extras)} with LAUNCH_MULTIPLE from uid 10216 (sr=125149632) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-02 16:08:16.919 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+12-02 16:08:16.920 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:16.925 D/CoreBackPreview(  694): Window{8b06897 u0 com.zhfahim.anchor.debug/net.openid.appauth.AuthorizationManagementActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@388f733, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-02 16:08:16.925 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:16.935 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:16.935 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:16.946 I/DisplayManager( 2945): Choreographer implicitly registered for the refresh rate.
+12-02 16:08:16.946 I/netd    (  483): tetherGetStats() -> {[]} <0.96ms>
+12-02 16:08:16.954 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.955 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.955 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.955 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.955 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.955 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.955 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.955 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.955 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.955 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.955 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.955 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.955 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.955 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.956 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.957 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.957 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.957 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.957 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.957 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.957 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.958 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.958 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:16.964 W/ProcessStats(  694): Tracking association SourceState{cdf7299 system/1000 BFgs #6591} whose proc state 4 is better than process ProcessState{e0e81ad com.google.android.ext.services/10202 pkg=com.google.android.ext.services} proc state 15 (7 skipped)
+12-02 16:08:16.970 I/.android.chrome( 2945): AssetManager2(0x729cc9f9e2f8) locale list changing from [] to [en-US]
+12-02 16:08:16.982 E/ashmem  ( 2945): Pinning is deprecated since Android Q. Please use trim or other methods.
+12-02 16:08:17.000 I/EGL_emulation( 2945): Opening libGLESv1_CM_emulation.so
+12-02 16:08:17.000 I/EGL_emulation( 2945): Opening libGLESv2_emulation.so
+12-02 16:08:17.007 W/HWUI    ( 2945): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-02 16:08:17.015 W/cr_ActivityDispatcher( 2945): CustomTabsIntent#shouldAlwaysUseBrowserUI() = false
+12-02 16:08:17.015 W/cr_ActivityDispatcher( 2945): CustomTabsIntent#shouldAlwaysUseBrowserUI() = false
+12-02 16:08:17.020 W/cr_ActivityDispatcher( 2945): CustomTabsIntent#shouldAlwaysUseBrowserUI() = false
+12-02 16:08:17.020 W/cr_ActivityDispatcher( 2945): CustomTabsIntent#shouldAlwaysUseBrowserUI() = false
+12-02 16:08:17.020 W/cr_PartnerCustomize( 2945): Another initializeAsync is already in progress.
+12-02 16:08:17.023 I/cr_AppResProvider( 2945): #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+12-02 16:08:17.025 W/cr_ActivityDispatcher( 2945): CustomTabsIntent#shouldAlwaysUseBrowserUI() = false
+12-02 16:08:17.031 V/GrammaticalInflectionUtils(  694): AttributionSource: AttributionSource { uid = 10160, packageName = null, attributionTag = null, token = android.os.Binder@bdde0e2, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-02 16:08:17.032 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+12-02 16:08:17.032 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+12-02 16:08:17.032 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+12-02 16:08:17.032 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+12-02 16:08:17.033 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+12-02 16:08:17.038 I/ActivityTaskManager(  694): START u0 {flg=0x2000000 xflg=0x4 cmp=com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 10160 (sr=66068917) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-02 16:08:17.047 D/DesktopModeFlags( 2945): Toggle override initialized to: OVERRIDE_UNSET
+12-02 16:08:17.050 I/cr_AppRestriction( 2945): Policy received. Runtime: [29], result: [false]
+12-02 16:08:17.056 D/CompatChangeReporter(  694): Compat change id reported: 261072174; UID 10160; state: ENABLED
+12-02 16:08:17.060 W/OptProp (  694): Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+12-02 16:08:17.066 I/cr_PolicyLoadListener( 2945): #setSupplierIfDecidable() confirmedNoAppRestriction:true policyServiceInitialized:false
+12-02 16:08:17.068 I/.android.chrome( 2945): AssetManager2(0x729cc9f9fbf8) locale list changing from [] to [en-US]
+12-02 16:08:17.073 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:17.074 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:17.074 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:17.078 D/CompatChangeReporter(  694): Compat change id reported: 161145287; UID 10160; state: ENABLED
+12-02 16:08:17.080 I/.android.chrome( 2945): AssetManager2(0x729cc9f9e618) locale list changing from [] to [en-US]
+12-02 16:08:17.086 I/.android.chrome( 2945): AssetManager2(0x729cc9fa2ad8) locale list changing from [] to [en-US]
+12-02 16:08:17.090 I/.android.chrome( 2945): AssetManager2(0x729cc9fa11d8) locale list changing from [] to [en-US]
+12-02 16:08:17.100 I/cr_SplitCompatClassLoader( 2945): Splits: null
+12-02 16:08:17.113 W/DynamiteModule( 2945): Local module descriptor class for com.google.android.gms.googlecertificates not found.
+12-02 16:08:17.185 I/ContentCaptureHelper( 2945): Setting logging level to DEBUG
+12-02 16:08:17.186 D/ContentCaptureManager( 2945): setFlushViewTreeAppearingEventDisabled(): setting to false
+12-02 16:08:17.186 D/ContentCaptureManager( 2945): updateWindowAttributes(): window flags=-2139029248
+12-02 16:08:17.190 D/nativeloader( 2945): Load /data/app/~~RBKY9MOT8W-d6QI5fuXcww==/com.android.chrome-RzulTYc3yhRFW3D6hLMB7Q==/Chrome.apk!/lib/x86_64/libchromium_android_linker.so using class loader ns clns-10 (caller=/data/app/~~RBKY9MOT8W-d6QI5fuXcww==/com.android.chrome-RzulTYc3yhRFW3D6hLMB7Q==/Chrome.apk): ok
+12-02 16:08:17.191 I/DynamiteModule( 2945): Considering local module com.google.android.gms.googlecertificates:0 and remote module com.google.android.gms.googlecertificates:7
+12-02 16:08:17.191 I/cr_LibraryLoader( 2945): Loading monochrome_64 from within /data/app/~~RBKY9MOT8W-d6QI5fuXcww==/com.android.chrome-RzulTYc3yhRFW3D6hLMB7Q==/Chrome.apk
+12-02 16:08:17.191 I/DynamiteModule( 2945): Selected remote version of com.google.android.gms.googlecertificates, version >= 7
+12-02 16:08:17.191 I/cr_Linker( 2945): loadLibraryImplLocked: monochrome_64, relroMode=2
+12-02 16:08:17.202 D/MainContentCaptureSession( 2945): handleScheduleFlush(act:com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity [state=1 (WAITING_FOR_SERVER), disabled=false], reason=FORCE_FLUSH): not a timeout reason because mDirectServiceInterface is not ready yet
+12-02 16:08:17.216 W/HWUI    ( 2945): Unknown dataspace 0
+12-02 16:08:17.225 I/AiAiStatsd( 1692): Successfully logged feature usage for VISUAL_CORTEX.
+12-02 16:08:17.231 D/CoreBackPreview(  694): Window{30e80 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8d608fe, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-02 16:08:17.235 D/CoreBackPreview(  694): Window{30e80 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c53685f, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+12-02 16:08:17.248 W/ServiceManagerCppClient(  558): Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10160 pid=0
+12-02 16:08:17.248 D/PermissionCache(  558): checking android.permission.ACCESS_SURFACE_FLINGER for uid=10160 => denied (143 us)
+12-02 16:08:17.250 W/ServiceManagerCppClient(  558): Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10160 pid=2945
+12-02 16:08:17.250 D/PermissionCache(  558): checking android.permission.ROTATE_SURFACE_FLINGER for uid=10160 => denied (1775 us)
+12-02 16:08:17.255 W/ServiceManagerCppClient(  558): Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10160 pid=0
+12-02 16:08:17.255 D/PermissionCache(  558): checking android.permission.ROTATE_SURFACE_FLINGER for uid=10160 => denied (7514 us)
+12-02 16:08:17.255 W/ServiceManagerCppClient(  558): Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10160 pid=0
+12-02 16:08:17.255 D/PermissionCache(  558): checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10160 => denied (165 us)
+12-02 16:08:17.267 W/ServiceManagerCppClient(  558): Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10160 pid=2945
+12-02 16:08:17.269 D/PermissionCache(  558): checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10160 => denied (19768 us)
+12-02 16:08:17.307 I/cr_SkipTosPolicy( 2945): Supplier early out, <confirmedTosDialogEnabled>=true <confirmedDeviceNotOwned>=false
+12-02 16:08:17.332 I/.android.chrome( 2945): AssetManager2(0x729cc9faae18) locale list changing from [] to [en-US]
+12-02 16:08:17.338 D/ActivityManager(  694): sync unfroze 1651 com.google.android.gms for 4
+12-02 16:08:17.343 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:17.344 D/ActivityManager(  694): sync unfroze 4018 com.google.android.adservices.api for 4
+12-02 16:08:17.351 D/BoundBrokerSvc( 1651): onBind: Intent { act=com.google.android.gms.safebrowsing.SafeBrowsingService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-02 16:08:17.352 D/BoundBrokerSvc( 1651): Loading bound service for intent: Intent { act=com.google.android.gms.safebrowsing.SafeBrowsingService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-02 16:08:17.354 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:17.362 D/nativeloader( 2945): Load /data/app/~~ktvrcVmRm7zNz2aCW8BjRg==/com.google.android.trichromelibrary_694313738-qTtWILKzod-ItRdD5hGAJg==/TrichromeLibrary.apk!/lib/x86_64/libmonochrome_64.so using class loader ns clns-10 (caller=/data/app/~~RBKY9MOT8W-d6QI5fuXcww==/com.android.chrome-RzulTYc3yhRFW3D6hLMB7Q==/Chrome.apk): ok
+12-02 16:08:17.365 W/HWUI    ( 2945): Image decoding logging dropped!
+12-02 16:08:17.411 D/BoundBrokerSvc( 1651): onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS xflg=0x4 pkg=com.google.android.gms }
+12-02 16:08:17.482 I/cr_LibraryLoader( 2945): Successfully loaded native library
+12-02 16:08:17.493 I/cr_CachingUmaRecorder( 2945): Flushed 16 samples from 15 histograms, 0 samples were dropped.
+12-02 16:08:17.508 W/HWUI    ( 2945): Image decoding logging dropped!
+12-02 16:08:17.557 I/cr_PartnerCustUma( 2945): Partner Customization delegate: 0.
+12-02 16:08:17.557 W/cr_PartnerCustomize( 2945): Partner homepage must be HTTP(S) or NewTabPage. Got invalid URL ""
+12-02 16:08:17.585 I/cr_BrowserUiUtils( 2945): Recorded Startup.Android.FirstDrawCompletedTime = 483 ms
+12-02 16:08:17.621 I/.android.chrome( 2945): AssetManager2(0x729cc9fa5ff8) locale list changing from [] to [en-US]
+12-02 16:08:17.623 I/.android.chrome( 2945): AssetManager2(0x729cc9fa6958) locale list changing from [] to [en-US]
+12-02 16:08:17.676 W/PhBaseOp( 1422): Phenotype API error. Event: # hfmj@3853262, EventCode: GET_EXP [CONTEXT service_id=51 ]
+12-02 16:08:17.676 W/PhBaseOp( 1422): eebn: 29505: No config packages for log source, or config package not registered
+12-02 16:08:17.676 W/PhBaseOp( 1422): 	at eeeh.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):77)
+12-02 16:08:17.676 W/PhBaseOp( 1422): 	at eeef.i(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-02 16:08:17.676 W/PhBaseOp( 1422): 	at eedh.h(:com.google.android.gms@252635038@25.26.35 (260800-783060121):35)
+12-02 16:08:17.676 W/PhBaseOp( 1422): 	at eedh.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):17)
+12-02 16:08:17.676 W/PhBaseOp( 1422): 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-02 16:08:17.676 W/PhBaseOp( 1422): 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 16:08:17.676 W/PhBaseOp( 1422): 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 16:08:17.676 W/PhBaseOp( 1422): 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 16:08:17.676 W/PhBaseOp( 1422): 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 16:08:17.676 W/PhBaseOp( 1422): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 16:08:17.676 W/PhBaseOp( 1422): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 16:08:17.676 W/PhBaseOp( 1422): 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 16:08:17.676 W/PhBaseOp( 1422): 	at java.lang.Thread.run(Thread.java:1119)
+12-02 16:08:17.686 W/AsyncOperation( 1422): operation=GetExperimentTokensOperationCall, opStatusCode=29505 [CONTEXT service_id=51 ]
+12-02 16:08:17.686 W/AsyncOperation( 1422): OperationException[Status{statusCode=No config packages for log source, or config package not registered, resolution=null}]
+12-02 16:08:17.686 W/AsyncOperation( 1422): 	at eedh.h(:com.google.android.gms@252635038@25.26.35 (260800-783060121):65)
+12-02 16:08:17.686 W/AsyncOperation( 1422): 	at eedh.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):17)
+12-02 16:08:17.686 W/AsyncOperation( 1422): 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-02 16:08:17.686 W/AsyncOperation( 1422): 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 16:08:17.686 W/AsyncOperation( 1422): 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 16:08:17.686 W/AsyncOperation( 1422): 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 16:08:17.686 W/AsyncOperation( 1422): 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 16:08:17.686 W/AsyncOperation( 1422): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 16:08:17.686 W/AsyncOperation( 1422): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 16:08:17.686 W/AsyncOperation( 1422): 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 16:08:17.686 W/AsyncOperation( 1422): 	at java.lang.Thread.run(Thread.java:1119)
+12-02 16:08:18.040 W/TextView( 2945): onProvideContentCaptureStructure(): calling assumeLayout()
+12-02 16:08:18.057 I/HWUI    ( 2945): Davey! duration=803ms; Flags=1, FrameTimelineVsyncId=72884, IntendedVsync=2474427925431, Vsync=2474427925431, InputEventId=0, HandleInputStart=2474428245946, AnimationStart=2474428246584, PerformTraversalsStart=2474428246904, DrawStart=2474795193665, FrameDeadline=2474444592097, FrameStartTime=2474428241218, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=2474795779878, SyncStart=2474800751140, IssueDrawCommandsStart=2474800844377, SwapBuffers=2475000362381, FrameCompleted=2475236752792, DequeueBufferDuration=9250, QueueBufferDuration=21270169, GpuCompleted=2475236636750, SwapBuffersCompleted=2475236752792, DisplayPresentTime=0, CommandSubmissionCompleted=2475000362381, 
+12-02 16:08:18.091 W/TextView( 2945): onProvideContentCaptureStructure(): calling assumeLayout()
+12-02 16:08:18.097 W/TextView( 2945): onProvideContentCaptureStructure(): calling assumeLayout()
+12-02 16:08:18.102 W/TextView( 2945): onProvideContentCaptureStructure(): calling assumeLayout()
+12-02 16:08:18.103 W/TextView( 2945): onProvideContentCaptureStructure(): calling assumeLayout()
+12-02 16:08:18.107 W/TextView( 2945): onProvideContentCaptureStructure(): calling assumeLayout()
+12-02 16:08:18.116 W/ServiceManagerCppClient(  694): Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10160 pid=0
+12-02 16:08:18.116 D/PermissionCache(  694): checking android.permission.ACCESS_SURFACE_FLINGER for uid=10160 => denied (225 us)
+12-02 16:08:18.116 W/ServiceManagerCppClient(  694): Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10160 pid=0
+12-02 16:08:18.116 D/PermissionCache(  694): checking android.permission.ROTATE_SURFACE_FLINGER for uid=10160 => denied (28 us)
+12-02 16:08:18.116 W/ServiceManagerCppClient(  694): Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10160 pid=0
+12-02 16:08:18.116 D/PermissionCache(  694): checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10160 => denied (20 us)
+12-02 16:08:18.123 V/WindowManagerShell( 1093): onTransitionReady(transaction=2980707304534)
+12-02 16:08:18.126 I/ActivityTaskManager(  694): Displayed com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity for user 0: +1s86ms
+12-02 16:08:18.132 V/WindowManagerShell( 1093): onTransitionReady (#18) android.os.BinderProxy@bcfbcd0: {id=18 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+12-02 16:08:18.132 V/WindowManagerShell( 1093):         {m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{118407162 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity)/@0x11d66ef sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=-1->0 r=-1->0:-1 bc=ffffffff component=com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity opt={t=FROM_STYLE mUserId=0}},
+12-02 16:08:18.132 V/WindowManagerShell( 1093):         {m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{226875569 u0 com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity)/@0xabbd5fc sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 bc=ffffffff component=com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity opt={t=FROM_STYLE mUserId=0}}
+12-02 16:08:18.132 V/WindowManagerShell( 1093):     ]}
+12-02 16:08:18.132 V/WindowManagerShell( 1093): Playing animation for (#18) android.os.BinderProxy@bcfbcd0@0
+12-02 16:08:18.132 V/ShellRecents( 1093): RecentsTransitionHandler.startAnimation: no controller found
+12-02 16:08:18.132 V/WindowManagerShell( 1093): Transition doesn't have explicit remote, search filters for match for {id=18 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{118407162 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity)/@0x11d66ef sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=-1->0 r=-1->0:-1 bc=ffffffff component=com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity opt={t=FROM_STYLE mUserId=0}},{m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{226875569 u0 com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity)/@0xabbd5fc sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 bc=ffffffff component=com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity opt={t=FROM_STYLE mUserId=0}}]}
+12-02 16:08:18.132 V/WindowManagerShell( 1093):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@5dd64ea windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@aff73db, appThread = android.app.IApplicationThread$Stub$Proxy@a733e78, debugName = overlayBackTransition }}
+12-02 16:08:18.133 V/WindowManagerShell( 1093):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@8ea5951, appThread = android.app.IApplicationThread$Stub$Proxy@8a4e5b6, debugName = LauncherToDream }}
+12-02 16:08:18.133 V/WindowManagerShell( 1093):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@cf772b7, appThread = android.app.IApplicationThread$Stub$Proxy@ad9ca24, debugName = QuickstepLaunchHome }}
+12-02 16:08:18.133 V/WindowManagerShell( 1093):  Delegate animation for (#18) to null
+12-02 16:08:18.133 V/WindowManagerShell( 1093): start default transition animation, info = {id=18 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{118407162 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity)/@0x11d66ef sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=-1->0 r=-1->0:-1 bc=ffffffff component=com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity opt={t=FROM_STYLE mUserId=0}},{m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{226875569 u0 com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity)/@0xabbd5fc sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 bc=ffffffff component=com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity opt={t=FROM_STYLE mUserId=0}}]}
+12-02 16:08:18.138 V/WindowManagerShell( 1093): loadAnimation: anim=android.view.animation.AnimationSet@8177401 animAttr=0x5 type=OPEN isEntrance=false
+12-02 16:08:18.139 V/WindowManagerShell( 1093): loadAnimation: anim=android.view.animation.AnimationSet@d46e894 animAttr=0x4 type=OPEN isEntrance=true
+12-02 16:08:18.145 V/WindowManagerShell( 1093):  animated by com.android.wm.shell.transition.DefaultTransitionHandler@bf05fca
+12-02 16:08:18.156 I/Choreographer( 2945): Skipped 34 frames!  The application may be doing too much work on its main thread.
+12-02 16:08:18.174 V/WindowManager(  694): Sent Transition (#18) createdAt=12-02 16:08:16.798 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity } baseActivity=ComponentInfo{com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity} topActivity=ComponentInfo{com.zhfahim.anchor.debug/net.openid.appauth.AuthorizationManagementActivity} origActivity=null realActivity=ComponentInfo{com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity} numActivities=2 lastActiveTime=2474000 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{933ae1e Task{3e96196 #11 type=standard A=10216:com.zhfahim.anchor.debug}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{5b94d74 net.openid.appauth.AuthorizationManagementActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=true isActivityStackTransparent=false lastNonFullscreenBounds=Rect(276, 696 - 805, 1776) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 18 }
+12-02 16:08:18.174 V/WindowManager(  694):     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-02 16:08:18.174 V/WindowManager(  694):     info={id=18 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+12-02 16:08:18.174 V/WindowManager(  694):         {m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{118407162 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity)/@0xf6a3161 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=-1->0 r=-1->0:-1 bc=ffffffff component=com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity opt={t=FROM_STYLE mUserId=0}},
+12-02 16:08:18.174 V/WindowManager(  694):         {m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{226875569 u0 com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity)/@0x9ca2cc8 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 bc=ffffffff component=com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity opt={t=FROM_STYLE mUserId=0}}
+12-02 16:08:18.174 V/WindowManager(  694):     ]}
+12-02 16:08:18.188 W/AiAiVC  ( 1692): Unexpected capture event type: 11
+12-02 16:08:18.453 I/resolv  (  483): GetAddrInfoHandler::run: {100 100 100 983140 10160 0}
+12-02 16:08:18.480 I/resolv  (  483): res_nmkquery: (QUERY, IN, A)
+12-02 16:08:18.481 I/resolv  (  483): res_nmkquery: (QUERY, IN, AAAA)
+12-02 16:08:18.493 I/GoogleInputMethodService( 1580): GoogleInputMethodService.onFinishInput():2043 
+12-02 16:08:18.494 I/Module  ( 1580): DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-02 16:08:18.494 I/GoogleInputMethodService( 1580): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.android.chrome, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-02 16:08:18.496 I/ImeTracker(  694): system_server:46fe1df5: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-02 16:08:18.496 I/resolv  (  483): res_nsend: used send_dg 159 terrno: 0
+12-02 16:08:18.496 I/resolv  (  483): doQuery: rcode=0, ancount=4, return value=159
+12-02 16:08:18.496 I/resolv  (  483): res_nsend: used send_dg 143 terrno: 0
+12-02 16:08:18.496 I/resolv  (  483): doQuery: rcode=0, ancount=6, return value=143
+12-02 16:08:18.505 I/ImeTracker(  694): system_server:46fe1df5: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-02 16:08:18.511 I/Module  ( 1580): DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-02 16:08:18.520 W/PackageConfigPersister(  694): App-specific configuration not found for packageName: com.android.chrome and userId: 0
+12-02 16:08:18.611 V/WindowManagerShell( 1093): Transition animation finished (aborted=false), notifying core (#18) android.os.BinderProxy@bcfbcd0@0
+12-02 16:08:18.634 V/WindowManager(  694): Finish Transition (#18): created at 12-02 16:08:16.798 collect-started=0.034ms request-sent=3.493ms started=4.4ms ready=261.989ms sent=1322.531ms commit=33.558ms finished=1835.432ms
+12-02 16:08:18.640 D/VRI[MainActivity]( 8236): visibilityChanged oldVisibility=true newVisibility=false
+12-02 16:08:18.645 I/ContentCaptureHelper( 2945): Setting logging level to DEBUG
+12-02 16:08:18.645 D/ContentCaptureManager( 2945): setFlushViewTreeAppearingEventDisabled(): setting to false
+12-02 16:08:18.648 D/MainContentCaptureSession( 2945): Destroying session (ctx=org.chromium.chrome.browser.document.ChromeLauncherActivity@95889db, id=496348045) with 0 event(s) for pkg:com.android.chrome [state=0 (UNKNOWN), disabled=false]
+12-02 16:08:18.648 V/WindowManagerShell( 1093): Track 0 became idle
+12-02 16:08:18.648 V/WindowManagerShell( 1093): All active transition animations finished
+12-02 16:08:18.650 D/ContentCapturePerUserService(  694): finishSession(): no session with id496348045
+12-02 16:08:18.663 I/netd    (  483): tetherGetStats() -> {[]} <0.46ms>
+12-02 16:08:18.671 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:18.690 W/Looper  ( 1093): Slow dispatch took 37ms wmshell.main app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=com.android.wm.shell.transition.DefaultSurfaceAnimator$$ExternalSyntheticLambda0@d374883 m=0
+12-02 16:08:18.780 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:18.782 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:18.951 I/cr_VariationsSeedFetch( 2945): Fetched first run seed in 770 ms
+12-02 16:08:18.985 V/GrammaticalInflectionUtils(  694): AttributionSource: AttributionSource { uid = 90000, packageName = null, attributionTag = null, token = android.os.Binder@bdde0e2, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-02 16:08:18.993 W/Zygote  (  486): forkRepeatedly terminated due to non-simple command
+12-02 16:08:18.993 D/Zygote  (  486): mbuffer starts with 16, nice name is com.android.chrome_zygote, mEnd = 433, mNext = 217, mLinesLeft = 6, mFd = 6
+12-02 16:08:19.009 D/Zygote  (  486): Forked child process 8339
+12-02 16:08:19.012 W/ZygoteProcess(  694): Got error connecting to zygote, retrying. msg= Connection refused
+12-02 16:08:19.053 I/d.chrome_zygote( 8339): Using CollectorTypeCMC GC.
+12-02 16:08:19.067 W/ZygoteProcess(  694): Got error connecting to zygote, retrying. msg= Connection refused
+12-02 16:08:19.118 I/AppZygote(  694): Starting application preload.
+12-02 16:08:19.120 I/AppZygoteInit( 8339): Beginning application preload for com.android.chrome
+12-02 16:08:19.126 W/d.chrome_zygote( 8339): Failed to find entry 'classes.dex': Entry not found
+12-02 16:08:19.128 D/nativeloader( 8339): Configuring clns-9 for other apk /data/app/~~ktvrcVmRm7zNz2aCW8BjRg==/com.google.android.trichromelibrary_694313738-qTtWILKzod-ItRdD5hGAJg==/TrichromeLibrary.apk. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~RBKY9MOT8W-d6QI5fuXcww==/com.android.chrome-RzulTYc3yhRFW3D6hLMB7Q==/lib/x86_64:/data/app/~~RBKY9MOT8W-d6QI5fuXcww==/com.android.chrome-RzulTYc3yhRFW3D6hLMB7Q==/Chrome.apk!/lib/x86_64:/data/app/~~ktvrcVmRm7zNz2aCW8BjRg==/com.google.android.trichromelibrary_694313738-qTtWILKzod-ItRdD5hGAJg==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-02 16:08:19.151 D/nativeloader( 8339): Configuring clns-10 for other apk /data/app/~~RBKY9MOT8W-d6QI5fuXcww==/com.android.chrome-RzulTYc3yhRFW3D6hLMB7Q==/Chrome.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~RBKY9MOT8W-d6QI5fuXcww==/com.android.chrome-RzulTYc3yhRFW3D6hLMB7Q==/lib/x86_64:/data/app/~~RBKY9MOT8W-d6QI5fuXcww==/com.android.chrome-RzulTYc3yhRFW3D6hLMB7Q==/Chrome.apk!/lib/x86_64:/data/app/~~ktvrcVmRm7zNz2aCW8BjRg==/com.google.android.trichromelibrary_694313738-qTtWILKzod-ItRdD5hGAJg==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-02 16:08:19.160 I/cr_ZygotePreload( 8339): version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=false
+12-02 16:08:19.164 D/nativeloader( 8339): Load /data/app/~~RBKY9MOT8W-d6QI5fuXcww==/com.android.chrome-RzulTYc3yhRFW3D6hLMB7Q==/Chrome.apk!/lib/x86_64/libchromium_android_linker.so using class loader ns clns-10 (caller=/data/app/~~RBKY9MOT8W-d6QI5fuXcww==/com.android.chrome-RzulTYc3yhRFW3D6hLMB7Q==/Chrome.apk): ok
+12-02 16:08:19.166 I/cr_LibraryLoader( 8339): Loading monochrome_64 from within /data/app/~~RBKY9MOT8W-d6QI5fuXcww==/com.android.chrome-RzulTYc3yhRFW3D6hLMB7Q==/Chrome.apk
+12-02 16:08:19.166 I/cr_Linker( 8339): loadLibraryImplLocked: monochrome_64, relroMode=1
+12-02 16:08:19.198 D/nativeloader( 8339): Load /data/app/~~ktvrcVmRm7zNz2aCW8BjRg==/com.google.android.trichromelibrary_694313738-qTtWILKzod-ItRdD5hGAJg==/TrichromeLibrary.apk!/lib/x86_64/libmonochrome_64.so using class loader ns clns-10 (caller=/data/app/~~RBKY9MOT8W-d6QI5fuXcww==/com.android.chrome-RzulTYc3yhRFW3D6hLMB7Q==/Chrome.apk): ok
+12-02 16:08:19.199 I/AppZygoteInit( 8339): Application preload done
+12-02 16:08:19.209 I/AppZygote(  694): Application preload done.
+12-02 16:08:19.215 W/d.chrome_zygote( 8339): Reducing the number of considered missed Gc histogram windows from 246 to 100
+12-02 16:08:19.220 I/Zygote  ( 8339): Entering forkRepeatedly native zygote loop
+12-02 16:08:19.229 D/Zygote  ( 8339): Forked child process 8349
+12-02 16:08:19.234 I/ocessService0:0( 8349): Using CollectorTypeCMC GC.
+12-02 16:08:19.235 W/ocessService0:0( 8349): Unexpected CPU variant for x86: x86_64.
+12-02 16:08:19.235 W/ocessService0:0( 8349): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-02 16:08:19.243 E/ocessService0:0( 8349): Not starting debugger since process cannot load the jdwp agent.
+12-02 16:08:19.275 D/nativeloader( 8349): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-02 16:08:19.283 I/cr_CombinedPProvider( 2945): #linkNativeInternal() 0
+12-02 16:08:19.283 I/cr_PolicyProvider( 2945): #setManagerAndSource() 0
+12-02 16:08:19.285 W/ActivityManager(  694): Slow operation: 300ms so far, now at startProcess: returned from zygote!
+12-02 16:08:19.286 W/ActivityManager(  694): Slow operation: 300ms so far, now at startProcess: done updating battery stats
+12-02 16:08:19.286 W/ActivityManager(  694): Slow operation: 300ms so far, now at startProcess: building log message
+12-02 16:08:19.286 I/ActivityManager(  694): Start proc 8349:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai0 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:0}
+12-02 16:08:19.286 W/ActivityManager(  694): Slow operation: 300ms so far, now at startProcess: starting to update pids map
+12-02 16:08:19.286 I/ActivityManager(  694): ProcessObserver broadcast disabled
+12-02 16:08:19.286 W/ActivityManager(  694): Slow operation: 301ms so far, now at startProcess: done updating pids map
+12-02 16:08:19.298 I/cr_PolicyCacheProvider( 2945): #refresh() true
+12-02 16:08:19.310 D/CompatChangeReporter( 8349): Compat change id reported: 242716250; UID 90000; state: ENABLED
+12-02 16:08:19.365 W/servicemanager(    0): Isolated app with UID 90000 requested 'network_management', but the service is not allowed for isolated apps.
+12-02 16:08:19.328 I/ocessService0:0( 8349): AssetManager2(0x729cc9f9fbf8) locale list changing from [] to [en-US]
+12-02 16:08:19.332 I/LoadedApk( 8349): No resource references to update in package com.google.android.trichromelibrary
+12-02 16:08:19.334 I/cr_SplitCompatApp( 8349): version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=false processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 isIsolatedProcess=true
+12-02 16:08:19.372 W/servicemanager(    0): Isolated app with UID 90000 requested 'connectivity', but the service is not allowed for isolated apps.
+12-02 16:08:19.337 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:19.344 I/cr_ChildProcessService( 8349): Creating new ChildProcessService pid=8349
+12-02 16:08:19.381 W/servicemanager(    0): Isolated app with UID 90000 requested 'content_capture', but the service is not allowed for isolated apps.
+12-02 16:08:19.813 E/TaskPersister(  694): File error accessing recents directory (directory doesn't exist?).
+12-02 16:08:19.834 D/WifiClientModeImpl[29003:wlan0](  694): updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=11 freq=2447 RxLinkSpeed=2
+12-02 16:08:19.834 D/WifiDataStall(  694): tx tput in kbps: 11000
+12-02 16:08:19.834 D/WifiDataStall(  694): rx tput in kbps: 11000
+12-02 16:08:19.834 V/WifiConfigManager(  694): Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 16:08:19.834 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:19.834 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:19.834 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:19.834 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:19.834 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:19.834 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:19.834 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:19.834 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:19.835 D/WifiScoreCard(  694): BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 11Mbps, Tx Link speed: 11Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 16:08:19.835 D/WifiScoreCard(  694): txRate: 20 txSpeed: 11
+12-02 16:08:19.835 D/WifiScoreCard(  694): network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed 11
+12-02 16:08:19.835 D/WifiClientModeImpl[29003:wlan0](  694):  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=11 tx=19.0, 0.0, 0.0 rx=19.1 bcn=0 [on:0 tx:0 rx:0 period:3004] from screen [on:0 period:952970107] score=60
+12-02 16:08:20.236 I/PlayCore( 2945): UID: [10160]  PID: [2945] AppUpdateService : requestUpdateInfo(com.android.chrome)
+12-02 16:08:20.240 I/chromium( 2945): [INFO:chrome_browser_cloud_management_controller.cc(273)] Deferring CBCM Controller Initialization until it is unblocked.
+12-02 16:08:20.240 I/PlayCore( 2945): UID: [10160]  PID: [2945] AppUpdateService : Initiate binding to the service.
+12-02 16:08:20.243 W/ActivityManager(  694): Unable to start service Intent { act=com.google.android.play.core.install.BIND_UPDATE_SERVICE xflg=0x4 pkg=com.android.vending } U=0: not found
+12-02 16:08:20.246 I/PlayCore( 2945): UID: [10160]  PID: [2945] AppUpdateService : Failed to bind to the service.
+12-02 16:08:20.349 W/ActivityManager(  694): Unable to start service Intent { act=com.android.vending.setup.IDseService.BIND xflg=0x4 pkg=com.android.vending } U=0: not found
+12-02 16:08:20.351 W/cr_SearchEnginesSvcMgr( 2945): Failure while trying to bind to DseService
+12-02 16:08:20.351 W/ActivityManager(  694): Unbind failed: could not find connection for android.os.BinderProxy@14106b1
+12-02 16:08:20.351 W/cr_SearchEnginesSvcMgr( 2945): ensureConnected() aborting, reconnection not allowed
+12-02 16:08:20.371 W/cr_DeviceChoiceSettings( 2945): Error checking eligibility from secure settings (key not found).
+12-02 16:08:20.378 W/cr_SearchEngineDelegate( 2945): ensureIsDeviceChoiceRequiredSupplier() called on ineligible device
+12-02 16:08:20.514 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:20.519 D/BoundBrokerSvc( 1651): onBind: Intent { act=com.google.android.gms.auth.key.retrieval.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-02 16:08:20.520 D/BoundBrokerSvc( 1651): Loading bound service for intent: Intent { act=com.google.android.gms.auth.key.retrieval.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-02 16:08:20.538 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:20.611 D/BoundBrokerSvc( 1651): onBind: Intent { act=com.google.android.gms.credential.manager.service.firstparty.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-02 16:08:20.613 D/BoundBrokerSvc( 1651): Loading bound service for intent: Intent { act=com.google.android.gms.credential.manager.service.firstparty.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-02 16:08:20.630 I/cr_SmsProviderGms( 2945): construction successfull PX3@537b427, MX3@ec5c6d4
+12-02 16:08:20.663 E/adservices( 4018): Measurement API is disabled
+12-02 16:08:20.663 E/adservices( 4018): Measurement API is disabled
+12-02 16:08:20.681 I/CameraManagerGlobal( 2945): Connecting to camera service
+12-02 16:08:20.686 E/adservices( 2945): Failed to bind to measurement service: com.android.adservices.shared.common.exception.ServiceUnavailableException: Service is not available.
+12-02 16:08:20.700 D/ConnectivityService(  694): requestNetwork for uid/pid:10160/2945 activeRequest: null callbackRequest: 247 [NetworkRequest [ REQUEST id=248, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC|LP
+12-02 16:08:20.706 D/WifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=248, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]
+12-02 16:08:20.706 V/WifiNetworkFactory(  694): Accepted network request NetworkRequest [ REQUEST id=248, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]
+12-02 16:08:20.706 D/UntrustedWifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=248, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]
+12-02 16:08:20.709 D/ConnectivityService(  694): NetReassign [248 : null → 100] [c 0] [a 1] [i 3]
+12-02 16:08:20.713 D/OemPaidWifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=248, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]
+12-02 16:08:20.713 D/MultiInternetWifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=248, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]
+12-02 16:08:20.716 D/ConnectivityService(  694): NetReassign [no changes] [c 0] [a 0] [i 1]
+12-02 16:08:20.731 I/AttributionAndPermissionUtils(  625): checkPermission (forDataDelivery 0 startDataDelivery 0): Permission hard denied for client attribution [uid 10160, pid 2945, packageName "<unknown>"]
+12-02 16:08:20.743 W/.adservices.api( 4018): Reducing the number of considered missed Gc histogram windows from 229 to 100
+12-02 16:08:20.770 I/keystore2(  255): system/security/keystore2/watchdog/src/lib.rs:377 - Watchdog thread idle -> terminating. Have a great day.
+12-02 16:08:20.785 I/cr_EnterpriseInfoImpl( 2945): #setCacheResult() deviceOwned:false profileOwned:false
+12-02 16:08:20.786 I/cr_EnterpriseInfo( 2945): #getManagedStateForNative() kY0@6cdcaf7
+12-02 16:08:20.800 I/AppWidgetServiceImpl(  694): getAppWidgetIds() 0
+12-02 16:08:20.801 I/AppWidgetServiceImpl(  694): getAppWidgetIds() 0
+12-02 16:08:20.801 I/AppWidgetServiceImpl(  694): getAppWidgetIds() 0
+12-02 16:08:20.803 I/AppWidgetServiceImpl(  694): getInstalledProvidersForProfiles() 0
+12-02 16:08:20.825 I/AppWidgetServiceImpl(  694): notifyProviderInheritance() 0
+12-02 16:08:20.827 W/cr_KnoxSettingsProvider( 2945): Permission to read device policy denied.
+12-02 16:08:20.827 I/cr_CombinedPProvider( 2945): #registerProvider() provider:NU2@ba36ece isPolicyCacheEnabled:true policyProvidersSize:0
+12-02 16:08:20.827 I/cr_PolicyProvider( 2945): #setManagerAndSource() 0
+12-02 16:08:20.827 I/cr_CombinedPProvider( 2945): #registerProvider() provider:ck@1ad21ef isPolicyCacheEnabled:false policyProvidersSize:1
+12-02 16:08:20.828 I/cr_PolicyProvider( 2945): #setManagerAndSource() 1
+12-02 16:08:20.829 I/cr_AppResProvider( 2945): #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+12-02 16:08:20.829 I/cr_PolicyProvider( 2945): #notifySettingsAvailable() 1
+12-02 16:08:20.829 I/cr_CombinedPProvider( 2945): #onSettingsAvailable() 1
+12-02 16:08:20.841 I/AppWidgetServiceImpl(  694): getAppWidgetIds() 0
+12-02 16:08:20.841 I/AppWidgetServiceImpl(  694): getAppWidgetIds() 0
+12-02 16:08:20.841 I/AppWidgetServiceImpl(  694): getAppWidgetIds() 0
+12-02 16:08:20.844 D/ConnectivityService(  694): requestNetwork for uid/pid:10160/2945 activeRequest: null callbackRequest: 250 [NetworkRequest [ REQUEST id=251, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC|LP
+12-02 16:08:20.848 D/WifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=251, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]
+12-02 16:08:20.848 V/WifiNetworkFactory(  694): Accepted network request NetworkRequest [ REQUEST id=251, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]
+12-02 16:08:20.849 D/UntrustedWifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=251, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]
+12-02 16:08:20.849 D/OemPaidWifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=251, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]
+12-02 16:08:20.849 D/MultiInternetWifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=251, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]
+12-02 16:08:20.849 D/ConnectivityService(  694): NetReassign [251 : null → 100] [c 0] [a 0] [i 1]
+12-02 16:08:20.850 D/ConnectivityService(  694): NetReassign [no changes] [c 0] [a 1] [i 0]
+12-02 16:08:20.888 I/Choreographer( 2945): Skipped 113 frames!  The application may be doing too much work on its main thread.
+12-02 16:08:20.911 I/cr_PolicyLoadListener( 2945): #onPolicyServiceAvailable() false
+12-02 16:08:20.911 W/cr_SearchEnginesSvcMgr( 2945): ensureConnected() aborting, reconnection not allowed
+12-02 16:08:20.912 W/cr_SearchEnginesSvcMgr( 2945): ensureConnected() aborting, reconnection not allowed
+12-02 16:08:20.914 W/cr_DeviceChoiceSettings( 2945): Error checking eligibility from secure settings (key not found).
+12-02 16:08:20.922 W/cr_DeviceChoiceSettings( 2945): Error getting device browser selection timestamp from secure settings (key not found).
+12-02 16:08:21.084 D/PackageManager(  694): Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-02 16:08:21.084 D/PackageManager(  694): Clear ephemeral installer activity
+12-02 16:08:21.087 D/PackageManager(  694): Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-02 16:08:21.087 D/PackageManager(  694): Clear ephemeral installer activity
+12-02 16:08:21.092 W/cr_DeviceChoiceSettings( 2945): Error checking DMA eligibility from secure settings (key not found).
+12-02 16:08:21.097 I/AppWidgetServiceImpl(  694): getAppWidgetIds() 0
+12-02 16:08:21.099 I/AppWidgetServiceImpl(  694): getAppWidgetIds() 0
+12-02 16:08:21.102 I/AppWidgetServiceImpl(  694): getAppWidgetIds() 0
+12-02 16:08:21.103 I/cr_PolicyProvider( 2945): #notifySettingsAvailable() 0
+12-02 16:08:21.103 I/cr_CombinedPProvider( 2945): #onSettingsAvailable() 0
+12-02 16:08:21.103 I/cr_CombinedPProvider( 2945): #flushPolicies()
+12-02 16:08:21.103 I/cr_PolicyService( 2945): #onPolicyServiceInitialized()
+12-02 16:08:21.106 I/cr_PolicyProvider( 2945): #notifySettingsAvailable() 0
+12-02 16:08:21.107 I/cr_CombinedPProvider( 2945): #onSettingsAvailable() 0
+12-02 16:08:21.107 I/cr_CombinedPProvider( 2945): #flushPolicies()
+12-02 16:08:21.108 I/cr_SigninFRMediator( 2945): #onInitialLoadCompleted() hasPolicies:false
+12-02 16:08:21.226 W/chromium( 2945): [WARNING:ev_root_ca_metadata.cc(119)] Not implemented
+12-02 16:08:22.088 I/AppsFilter(  694): interaction: PackageSetting{4bc767e com.android.microdroid.empty_payload/10198} -> PackageSetting{4f411f4 com.android.chrome/10160} BLOCKED
+12-02 16:08:22.099 D/CarrierSvcBindHelper( 1249): onPackageModified: com.android.chrome
+12-02 16:08:22.100 D/CarrierSvcBindHelper( 1249): No carrier app for: 0
+12-02 16:08:22.101 I/SatelliteAppTracker( 1249): onPackageModified : com.android.chrome
+12-02 16:08:22.108 D/ControlsListingControllerImpl( 1093): ServiceConfig reloaded, count: 0
+12-02 16:08:22.117 I/RoleService(  694): Granting default roles...
+12-02 16:08:22.124 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:22.131 I/system_server(  694): AssetManager2(0x729cca098618) locale list changing from [] to [en-US]
+12-02 16:08:22.132 I/AiAiEcho( 1692): AppIndexer Package:[com.android.chrome] UserProfile:[0] Enabled:[true].
+12-02 16:08:22.132 I/AiAiEcho( 1692): AppFetcherImplV2 updateApps package:[com.android.chrome], userId:[0], reason:[package is updated.].
+12-02 16:08:22.133 D/PackageUpdatedTask( 1363): Package updated: mOp=UPDATE packages=[com.android.chrome], user=UserHandle{0}
+12-02 16:08:22.143 D/CompatChangeReporter(  694): Compat change id reported: 262645982; UID 10160; state: ENABLED
+12-02 16:08:22.145 E/SmsApplication( 1249): com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-02 16:08:22.149 I/AppWidgetServiceImpl(  694): Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-02 16:08:22.150 D/AppWidgetServiceImpl(  694): Trying to notify widget providers changed
+12-02 16:08:22.158 W/AppOpService(  694): Ignored setUidMode call for runtime permission app op: uid = 10145, code = READ_CELL_BROADCASTS, mode = allow, callingUid = 1001, oldMode = allow
+12-02 16:08:22.158 D/ShortcutService(  694): received package broadcast intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 (has extras) }
+12-02 16:08:22.158 D/ShortcutService(  694): changing package: com.android.chrome userId=0
+12-02 16:08:22.166 W/AppOpService(  694): Ignored setUidMode call for runtime permission app op: uid = 1001, code = READ_SMS, mode = allow, callingUid = 1001, oldMode = allow
+12-02 16:08:22.166 E/system_server(  694): No package ID 7f found for resource ID 0x7f090641.
+12-02 16:08:22.167 E/system_server(  694): No package ID 7f found for resource ID 0x7f140879.
+12-02 16:08:22.167 W/AppOpService(  694): Ignored setUidMode call for runtime permission app op: uid = 1001, code = RECEIVE_SMS, mode = allow, callingUid = 1001, oldMode = allow
+12-02 16:08:22.167 W/AppOpService(  694): Ignored setUidMode call for runtime permission app op: uid = 1001, code = RECEIVE_WAP_PUSH, mode = allow, callingUid = 1001, oldMode = allow
+12-02 16:08:22.167 W/AppOpService(  694): Ignored setUidMode call for runtime permission app op: uid = 1001, code = SEND_SMS, mode = allow, callingUid = 1001, oldMode = allow
+12-02 16:08:22.167 W/AppOpService(  694): Ignored setUidMode call for runtime permission app op: uid = 1001, code = READ_CELL_BROADCASTS, mode = allow, callingUid = 1001, oldMode = allow
+12-02 16:08:22.168 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:22.172 E/system_server(  694): No package ID 7f found for resource ID 0x7f090640.
+12-02 16:08:22.172 E/system_server(  694): No package ID 7f found for resource ID 0x7f1401f6.
+12-02 16:08:22.172 E/system_server(  694): No package ID 7f found for resource ID 0x7f140878.
+12-02 16:08:22.172 E/system_server(  694): No package ID 7f found for resource ID 0x7f14058e.
+12-02 16:08:22.173 D/ImsResolver( 1249): maybeAddedImsService, packageName: com.android.chrome
+12-02 16:08:22.173 E/ShortcutService(  694): Ignoring excessive intent tag.
+12-02 16:08:22.173 V/ImsResolver( 1249): searchForImsServices: package=com.android.chrome, users=[UserHandle{0}]
+12-02 16:08:22.173 W/SignedPackage(  694): Package doesn't have required signing certificate: com.google.android.retaildemo
+12-02 16:08:22.174 E/RoleControllerServiceImpl(  694): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-02 16:08:22.174 V/ImsResolver( 1249): searchForImsServices: package=com.android.chrome, users=[UserHandle{0}]
+12-02 16:08:22.175 D/SatelliteController( 1249): packageStateChanged: package:com.android.chrome DefaultSmsPackageName:com.google.android.apps.messaging
+12-02 16:08:22.175 V/SatelliteController( 1249): Neither SMS or SatelliteGateway package
+12-02 16:08:22.177 E/SmsApplication( 1249): com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-02 16:08:22.177 W/AppOpService(  694): Ignored setUidMode call for runtime permission app op: uid = 10145, code = READ_CELL_BROADCASTS, mode = allow, callingUid = 1001, oldMode = allow
+12-02 16:08:22.178 W/SignedPackage(  694): Package doesn't have required signing certificate: com.google.android.apps.work.clouddpc
+12-02 16:08:22.178 W/AppOpService(  694): Ignored setUidMode call for runtime permission app op: uid = 1001, code = READ_SMS, mode = allow, callingUid = 1001, oldMode = allow
+12-02 16:08:22.179 W/AppOpService(  694): Ignored setUidMode call for runtime permission app op: uid = 1001, code = RECEIVE_SMS, mode = allow, callingUid = 1001, oldMode = allow
+12-02 16:08:22.179 W/AppOpService(  694): Ignored setUidMode call for runtime permission app op: uid = 1001, code = RECEIVE_WAP_PUSH, mode = allow, callingUid = 1001, oldMode = allow
+12-02 16:08:22.179 W/AppOpService(  694): Ignored setUidMode call for runtime permission app op: uid = 1001, code = SEND_SMS, mode = allow, callingUid = 1001, oldMode = allow
+12-02 16:08:22.179 W/AppOpService(  694): Ignored setUidMode call for runtime permission app op: uid = 1001, code = READ_CELL_BROADCASTS, mode = allow, callingUid = 1001, oldMode = allow
+12-02 16:08:22.179 D/SatelliteAccessController( 1249): Current default SMS app:ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.shared.receiver.SmsDeliverReceiver}
+12-02 16:08:22.179 D/SatelliteController( 1249): getSelectedSatelliteSubId: subId=-1
+12-02 16:08:22.179 D/SatelliteAccessController( 1249): supportedMsgApps:com.google.android.apps.messaging
+12-02 16:08:22.183 I/system_server(  694): AssetManager2(0x729cca09aeb8) locale list changing from [] to [en-US]
+12-02 16:08:22.190 D/ActivityManager(  694): sync unfroze 1094 com.google.android.permissioncontroller for 6
+12-02 16:08:22.191 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:22.195 I/system_server(  694): AssetManager2(0x729cca0963b8) locale list changing from [] to [en-US]
+12-02 16:08:22.200 V/AccessibilityManagerService(  694): onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-02 16:08:22.202 I/system_server(  694): AssetManager2(0x729cca09be58) locale list changing from [] to [en-US]
+12-02 16:08:22.203 W/MagnificationConnectionManager(  694): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-02 16:08:22.203 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:22.203 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:22.203 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:22.204 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:22.204 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:22.204 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:22.205 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:22.205 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:22.206 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:22.210 I/s.nexuslauncher( 1363): AssetManager2(0x729cc9febb98) locale list changing from [] to [en-US]
+12-02 16:08:22.213 I/AiAiEcho( 1692): Settings changed for uri: content://settings/secure/accessibility_enabled
+12-02 16:08:22.214 I/AiAiEcho( 1692): Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-02 16:08:22.220 I/netd    (  483): tetherGetStats() -> {[]} <2.02ms>
+12-02 16:08:22.220 I/AiAiEcho( 1692): EchoTargets: 
+12-02 16:08:22.220 I/AiAiEcho( 1692): Filtered by AiAi flag check: 
+12-02 16:08:22.220 I/AiAiEcho( 1692): [CONTEXT ratelimit_period="10 SECONDS" ]
+12-02 16:08:22.221 I/AiAiEcho( 1692): #remoteViewsTwiddler: feature disabled.
+12-02 16:08:22.221 I/AiAiEcho( 1692): Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-02 16:08:22.221 I/AiAiEcho( 1692): EchoTargets: 
+12-02 16:08:22.221 I/AiAiEcho( 1692): Filtered by AiAi flag check: 
+12-02 16:08:22.221 I/AiAiEcho( 1692): [CONTEXT ratelimit_period="10 SECONDS" ]
+12-02 16:08:22.221 I/AiAiEcho( 1692): #remoteViewsTwiddler: feature disabled.
+12-02 16:08:22.226 E/RoleControllerServiceImpl(  694): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+12-02 16:08:22.227 D/AccessibilitySourceService( 1094): enabled a11y services count 0
+12-02 16:08:22.228 D/AccessibilitySourceService( 1094): a11y source sending 0 issue to sc
+12-02 16:08:22.229 I/system_server(  694): AssetManager2(0x729cca099f18) locale list changing from [] to [en-US]
+12-02 16:08:22.231 I/AiAiEcho( 1692): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-02 16:08:22.237 I/AiAiEcho( 1692): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-02 16:08:22.237 W/PageIndicator( 1093): Total number of pages invalid: 0. Assuming 1 page.
+12-02 16:08:22.242 D/SafetySourceDataValidat(  694): No cert check requested for package com.google.android.permissioncontroller
+12-02 16:08:22.243 W/SignedPackage(  694): Cannot get ApplicationInfo for package: com.google.android.devicelockcontroller
+12-02 16:08:22.244 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.250 I/system_server(  694): AssetManager2(0x729cca09a558) locale list changing from [] to [en-US]
+12-02 16:08:22.255 D/AccessibilitySourceService( 1094): enabled a11y services count 0
+12-02 16:08:22.255 D/AccessibilitySourceService( 1094): a11y source sending 0 issue to sc
+12-02 16:08:22.256 I/PermissionControllerServiceImpl( 1094): Updating user sensitive for uid 10160
+12-02 16:08:22.256 D/SafetySourceDataValidat(  694): No cert check requested for package com.google.android.permissioncontroller
+12-02 16:08:22.259 D/AccessibilitySourceService( 1094): enabled a11y services count 0
+12-02 16:08:22.259 D/AccessibilitySourceService( 1094): a11y source sending 0 issue to sc
+12-02 16:08:22.262 D/SafetySourceDataValidat(  694): No cert check requested for package com.google.android.permissioncontroller
+12-02 16:08:22.269 I/system_server(  694): AssetManager2(0x729cca09cad8) locale list changing from [] to [en-US]
+12-02 16:08:22.277 W/HWUI    ( 1363): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-02 16:08:22.281 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.284 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Chrome sectionName: C
+12-02 16:08:22.284 D/AllAppsStore( 1363): setApps: apps.length=19
+12-02 16:08:22.284 D/AllAppsStore( 1363): notifyUpdate: notifying listeners
+12-02 16:08:22.284 D/ActivityAllAppsContainerView( 1363): onAppsUpdated; number of apps: 19
+12-02 16:08:22.284 D/ActivityAllAppsContainerView( 1363): rebindAdapters: force: false
+12-02 16:08:22.285 D/ActivityAllAppsContainerView( 1363): rebindAdapters: Not needed.
+12-02 16:08:22.285 D/StatsLog( 1363): LAUNCHER_ALLAPPS_COUNT
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): Clearing FastScrollerSections.
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): Adding apps with sections. HasPrivateApps: false
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: A with appInfoTitle: Anchor Notes
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: C with appInfoTitle: Calendar
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: D with appInfoTitle: Drive
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: F with appInfoTitle: Files
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: G with appInfoTitle: Gmail
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: M with appInfoTitle: Maps
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: P with appInfoTitle: Phone
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: S with appInfoTitle: Safety
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: T with appInfoTitle: TMoble
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: Y with appInfoTitle: YouTube
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): Adding FastScrollSection duplicate to scroll to the bottom.
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): Clearing FastScrollerSections.
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): Adding apps with sections. HasPrivateApps: false
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: A with appInfoTitle: Anchor Notes
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: C with appInfoTitle: Calendar
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: D with appInfoTitle: Drive
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: F with appInfoTitle: Files
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: G with appInfoTitle: Gmail
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: M with appInfoTitle: Maps
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: P with appInfoTitle: Phone
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: S with appInfoTitle: Safety
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: T with appInfoTitle: TMoble
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): addAppsWithSections: adding sectionName: Y with appInfoTitle: YouTube
+12-02 16:08:22.285 D/AlphabeticalAppsList( 1363): Adding FastScrollSection duplicate to scroll to the bottom.
+12-02 16:08:22.310 I/AppWidgetServiceImpl(  694): getInstalledProvidersForProfiles() 0
+12-02 16:08:22.315 W/ParceledListSlice(  694): Element #26 is 19556 bytes.
+12-02 16:08:22.315 W/ParceledListSlice(  694): Element #27 is 19592 bytes.
+12-02 16:08:22.316 W/ParceledListSlice(  694): Element #28 is 19432 bytes.
+12-02 16:08:22.316 W/ParceledListSlice(  694): Element #29 is 19520 bytes.
+12-02 16:08:22.316 W/ParceledListSlice(  694): Element #30 is 19456 bytes.
+12-02 16:08:22.319 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.324 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.329 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.333 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.342 I/s.nexuslauncher( 1363): AssetManager2(0x729cca011cf8) locale list changing from [] to [en-US]
+12-02 16:08:22.344 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.347 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.352 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.354 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.372 I/s.nexuslauncher( 1363): AssetManager2(0x729cc9fe2278) locale list changing from [] to [en-US]
+12-02 16:08:22.380 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.384 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.402 I/s.nexuslauncher( 1363): AssetManager2(0x729cc9fd18d8) locale list changing from [] to [en-US]
+12-02 16:08:22.405 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.418 I/s.nexuslauncher( 1363): AssetManager2(0x729cc9fa8bb8) locale list changing from [] to [en-US]
+12-02 16:08:22.420 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.421 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.424 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.425 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.428 I/s.nexuslauncher( 1363): AssetManager2(0x729cca0006d8) locale list changing from [] to [en-US]
+12-02 16:08:22.440 D/SatelliteController( 1249): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-02 16:08:22.460 I/s.nexuslauncher( 1363): AssetManager2(0x729cc9fdbe78) locale list changing from [] to [en-US]
+12-02 16:08:22.463 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.466 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.468 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.471 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.473 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.476 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.480 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.490 I/s.nexuslauncher( 1363): AssetManager2(0x729cc9fec1d8) locale list changing from [] to [en-US]
+12-02 16:08:22.491 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.498 I/s.nexuslauncher( 1363): AssetManager2(0x729cc9fcf038) locale list changing from [] to [en-US]
+12-02 16:08:22.501 W/HWUI    ( 1363): Image decoding logging dropped!
+12-02 16:08:22.515 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Settings sectionName: S
+12-02 16:08:22.515 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Photos sectionName: P
+12-02 16:08:22.516 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Battery sectionName: B
+12-02 16:08:22.516 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Chrome sectionName: C
+12-02 16:08:22.516 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Gmail sectionName: G
+12-02 16:08:22.517 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Drive sectionName: D
+12-02 16:08:22.517 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Clock sectionName: C
+12-02 16:08:22.517 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Contacts sectionName: C
+12-02 16:08:22.517 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Calendar sectionName: C
+12-02 16:08:22.517 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Maps sectionName: M
+12-02 16:08:22.518 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: YouTube Music sectionName: Y
+12-02 16:08:22.518 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: YouTube sectionName: Y
+12-02 16:08:22.518 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Google sectionName: G
+12-02 16:08:22.518 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Android System Intelligence sectionName: A
+12-02 16:08:22.518 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Anchor Notes sectionName: A
+12-02 16:08:22.518 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Digital Wellbeing sectionName: D
+12-02 16:08:22.519 D/AlphabeticIndexCompat( 1363): computeSectionName: cs: Conversations sectionName: C
+12-02 16:08:22.519 D/SsBaseTemplateCard( 1363): No text view can be set up
+12-02 16:08:22.519 D/SsBaseTemplateCard( 1363): Passed-in item info is null
+12-02 16:08:22.520 D/SsBaseTemplateCard( 1363): Passed-in item info is null
+12-02 16:08:22.520 D/SsBaseTemplateCard( 1363): Passed-in item info is null
+12-02 16:08:22.520 I/SsBaseTemplateCard( 1363): Secondary card pane is null
+12-02 16:08:22.837 D/WifiClientModeImpl[29003:wlan0](  694): updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-02 16:08:22.837 D/WifiDataStall(  694): tx tput in kbps: 11000
+12-02 16:08:22.837 D/WifiDataStall(  694): rx tput in kbps: 11000
+12-02 16:08:22.838 V/WifiConfigManager(  694): Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 16:08:22.838 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:22.838 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:22.838 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:22.838 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:22.838 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:22.838 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:22.838 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:22.838 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:22.839 D/WifiScoreCard(  694): BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 16:08:22.839 D/WifiScoreCard(  694): txRate: 14 txSpeed: 1
+12-02 16:08:22.839 D/WifiScoreCard(  694): network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed 1
+12-02 16:08:22.839 D/WifiClientModeImpl[29003:wlan0](  694):  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=13.1, 0.0, 0.0 rx=12.9 bcn=0 [on:0 tx:0 rx:0 period:3004] from screen [on:0 period:952973111] score=60
+12-02 16:08:23.229 D/ConnectivityService(  694): requestNetwork for uid/pid:10160/2945 activeRequest: null callbackRequest: 253 [NetworkRequest [ REQUEST id=254, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC|LP
+12-02 16:08:23.230 D/WifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=254, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]
+12-02 16:08:23.230 V/WifiNetworkFactory(  694): Accepted network request NetworkRequest [ REQUEST id=254, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]
+12-02 16:08:23.230 D/UntrustedWifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=254, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]
+12-02 16:08:23.230 D/OemPaidWifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=254, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]
+12-02 16:08:23.230 D/MultiInternetWifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=254, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 10160 RequestorPkg: com.android.chrome UnderlyingNetworks: Null] ]
+12-02 16:08:23.230 D/ConnectivityService(  694): NetReassign [254 : null → 100] [c 0] [a 0] [i 1]
+12-02 16:08:23.231 D/ConnectivityService(  694): NetReassign [no changes] [c 0] [a 0] [i 0]
+12-02 16:08:23.652 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 16:08:23.652 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 16:08:23.653 D/InetDiagMessage(  694): Destroyed live tcp sockets for uids={10216} in 1ms
+12-02 16:08:23.653 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 16:08:23.654 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 16:08:23.654 D/InetDiagMessage(  694): Destroyed live tcp sockets for uids={20216} in 1ms
+12-02 16:08:25.843 D/WifiClientModeImpl[29003:wlan0](  694): updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-02 16:08:25.843 D/WifiDataStall(  694): tx tput in kbps: 11000
+12-02 16:08:25.843 D/WifiDataStall(  694): rx tput in kbps: 11000
+12-02 16:08:25.843 V/WifiConfigManager(  694): Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 16:08:25.843 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:25.844 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:25.844 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:25.844 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:25.844 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:25.844 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:25.844 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:25.844 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:25.845 D/WifiScoreCard(  694): BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 16:08:25.845 D/WifiScoreCard(  694): txRate: 6 txSpeed: 1
+12-02 16:08:25.845 D/WifiScoreCard(  694): network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed 1
+12-02 16:08:25.845 D/WifiClientModeImpl[29003:wlan0](  694):  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=5.0, 0.0, 0.0 rx=4.9 bcn=0 [on:0 tx:0 rx:0 period:3005] from screen [on:0 period:952976117] score=60
+12-02 16:08:28.848 D/WifiClientModeImpl[29003:wlan0](  694): updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-02 16:08:28.849 D/WifiDataStall(  694): tx tput in kbps: 11000
+12-02 16:08:28.849 D/WifiDataStall(  694): rx tput in kbps: 11000
+12-02 16:08:28.849 V/WifiConfigManager(  694): Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 16:08:28.849 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:28.849 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:28.849 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:28.849 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:28.849 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:28.849 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:28.849 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:28.849 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:28.850 D/WifiScoreCard(  694): BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 16:08:28.850 D/WifiScoreCard(  694): txRate: 2 txSpeed: 1
+12-02 16:08:28.850 D/WifiScoreCard(  694): network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed -1
+12-02 16:08:28.850 D/WifiClientModeImpl[29003:wlan0](  694):  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=1.8, 0.0, 0.0 rx=1.8 bcn=0 [on:0 tx:0 rx:0 period:3005] from screen [on:0 period:952979122] score=60
+12-02 16:08:30.598 W/chromium( 2945): [WARNING:ev_root_ca_metadata.cc(119)] Not implemented
+12-02 16:08:30.678 D/CompatChangeReporter( 2945): Compat change id reported: 253665015; UID 10160; state: ENABLED
+12-02 16:08:30.679 D/CompatChangeReporter(  694): Compat change id reported: 271850009; UID 10160; state: ENABLED
+12-02 16:08:30.679 D/CompatChangeReporter(  694): Compat change id reported: 253665015; UID 10160; state: ENABLED
+12-02 16:08:30.680 D/ConnectivityService(  694): requestNetwork for uid/pid:1000/694 asUid: 10160 activeRequest: null callbackRequest: 256 [NetworkRequest [ REQUEST id=257, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|BLK
+12-02 16:08:30.681 D/WifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=257, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-02 16:08:30.681 V/WifiNetworkFactory(  694): Accepted network request NetworkRequest [ REQUEST id=257, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-02 16:08:30.681 D/UntrustedWifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=257, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-02 16:08:30.681 D/OemPaidWifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=257, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-02 16:08:30.681 D/MultiInternetWifiNetworkFactory(  694): got request NetworkRequest [ REQUEST id=257, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10160 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-02 16:08:30.681 D/ConnectivityService(  694): NetReassign [257 : null → 100] [c 0] [a 0] [i 0]
+12-02 16:08:30.784 W/chromium( 2945): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:5154
+12-02 16:08:30.784 W/JobInfo ( 2945): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:30.784 W/JobInfo (  694): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:30.796 V/GrammaticalInflectionUtils(  694): AttributionSource: AttributionSource { uid = 90001, packageName = null, attributionTag = null, token = android.os.Binder@bdde0e2, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-02 16:08:30.807 D/Zygote  ( 8339): Forked child process 8388
+12-02 16:08:30.812 I/ocessService0:1( 8388): Using CollectorTypeCMC GC.
+12-02 16:08:30.813 W/ocessService0:1( 8388): Unexpected CPU variant for x86: x86_64.
+12-02 16:08:30.813 W/ocessService0:1( 8388): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-02 16:08:30.816 E/ocessService0:1( 8388): Not starting debugger since process cannot load the jdwp agent.
+12-02 16:08:30.819 I/system_server(  694): Background concurrent mark compact GC freed 22MB AllocSpace bytes, 101(2312KB) LOS objects, 44% free, 30MB/54MB, paused 935us,1.774ms total 134.907ms
+12-02 16:08:30.820 I/BpBinder(  694): onLastStrongRef automatically unlinking death recipients: 
+12-02 16:08:30.820 I/BpBinder(  694): onLastStrongRef automatically unlinking death recipients: 
+12-02 16:08:30.821 I/BpBinder(  694): onLastStrongRef automatically unlinking death recipients: 
+12-02 16:08:30.821 D/nativeloader( 8388): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-02 16:08:30.826 I/netd    (  483): tetherGetStats() -> {[]} <0.42ms>
+12-02 16:08:30.827 I/ActivityManager(  694): Start proc 8388:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1/u0ai1 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:1}
+12-02 16:08:30.827 I/ActivityManager(  694): ProcessObserver broadcast disabled
+12-02 16:08:30.830 D/CompatChangeReporter( 8388): Compat change id reported: 242716250; UID 90001; state: ENABLED
+12-02 16:08:30.841 I/ocessService0:1( 8388): AssetManager2(0x729cc9f9fbf8) locale list changing from [] to [en-US]
+12-02 16:08:30.881 W/servicemanager(    0): Isolated app with UID 90001 requested 'network_management', but the service is not allowed for isolated apps.
+12-02 16:08:30.844 I/LoadedApk( 8388): No resource references to update in package com.google.android.trichromelibrary
+12-02 16:08:30.885 W/servicemanager(    0): Isolated app with UID 90001 requested 'connectivity', but the service is not allowed for isolated apps.
+12-02 16:08:30.846 I/cr_SplitCompatApp( 8388): version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=false processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1 isIsolatedProcess=true
+12-02 16:08:30.850 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:30.851 I/cr_ChildProcessService( 8388): Creating new ChildProcessService pid=8388
+12-02 16:08:30.893 W/servicemanager(    0): Isolated app with UID 90001 requested 'content_capture', but the service is not allowed for isolated apps.
+12-02 16:08:30.855 I/cr_LibraryLoader( 8388): Successfully loaded native library
+12-02 16:08:30.855 I/cr_CachingUmaRecorder( 8388): Flushed 3 samples from 3 histograms, 0 samples were dropped.
+12-02 16:08:30.860 W/SystemServiceRegistry( 8388): No service published for: uimode
+12-02 16:08:30.902 W/servicemanager(    0): Isolated app with UID 90001 requested 'uimode', but the service is not allowed for isolated apps.
+12-02 16:08:30.864 W/ThreadPoolForeg( 8388): type=1400 audit(0.0:88): avc:  denied  { setattr } for  name="model-info.pb" dev="dm-55" ino=567043 scontext=u:r:isolated_app:s0:c512,c768 tcontext=u:object_r:app_data_file:s0:c160,c256,c512,c768 tclass=file permissive=0
+12-02 16:08:30.869 I/chromium( 8388): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-02 16:08:30.864 W/ThreadPoolForeg( 8388): type=1400 audit(0.0:89): avc:  denied  { setattr } for  name="model.tflite" dev="dm-55" ino=567044 scontext=u:r:isolated_app:s0:c512,c768 tcontext=u:object_r:app_data_file:s0:c160,c256,c512,c768 tclass=file permissive=0
+12-02 16:08:30.871 I/ActivityManager(  694): Killing 8388:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1/u0a160i-8999 (adj 0): isolated not needed
+12-02 16:08:30.919 I/binder  (    0): undelivered transaction 582764, process died.
+12-02 16:08:30.920 I/binder  (    0): undelivered transaction 582765, process died.
+12-02 16:08:30.920 I/binder  (    0): undelivered transaction 582763, process died.
+12-02 16:08:30.878 I/libprocessgroup(  694): Removed cgroup /sys/fs/cgroup/apps/uid_90001/pid_8388
+12-02 16:08:30.878 I/Zygote  ( 8339): Process 8388 exited cleanly (0)
+12-02 16:08:31.001 W/chromium( 2945): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:883094
+12-02 16:08:31.001 W/JobInfo ( 2945): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:31.002 W/JobInfo (  694): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:31.011 V/GrammaticalInflectionUtils(  694): AttributionSource: AttributionSource { uid = 90002, packageName = null, attributionTag = null, token = android.os.Binder@bdde0e2, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-02 16:08:31.016 D/Zygote  ( 8339): Forked child process 8404
+12-02 16:08:31.020 I/ocessService0:2( 8404): Using CollectorTypeCMC GC.
+12-02 16:08:31.020 W/ocessService0:2( 8404): Unexpected CPU variant for x86: x86_64.
+12-02 16:08:31.020 W/ocessService0:2( 8404): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-02 16:08:31.022 E/ocessService0:2( 8404): Not starting debugger since process cannot load the jdwp agent.
+12-02 16:08:31.024 D/nativeloader( 8404): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-02 16:08:31.027 I/ActivityManager(  694): Start proc 8404:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:2/u0ai2 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:2}
+12-02 16:08:31.027 I/ActivityManager(  694): ProcessObserver broadcast disabled
+12-02 16:08:31.029 D/CompatChangeReporter( 8404): Compat change id reported: 242716250; UID 90002; state: ENABLED
+12-02 16:08:31.036 I/ocessService0:2( 8404): AssetManager2(0x729cc9f9fbf8) locale list changing from [] to [en-US]
+12-02 16:08:31.076 W/servicemanager(    0): Isolated app with UID 90002 requested 'network_management', but the service is not allowed for isolated apps.
+12-02 16:08:31.080 W/servicemanager(    0): Isolated app with UID 90002 requested 'connectivity', but the service is not allowed for isolated apps.
+12-02 16:08:31.039 I/LoadedApk( 8404): No resource references to update in package com.google.android.trichromelibrary
+12-02 16:08:31.040 I/cr_SplitCompatApp( 8404): version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=false processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:2 isIsolatedProcess=true
+12-02 16:08:31.041 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:31.043 I/cr_ChildProcessService( 8404): Creating new ChildProcessService pid=8404
+12-02 16:08:31.085 W/servicemanager(    0): Isolated app with UID 90002 requested 'content_capture', but the service is not allowed for isolated apps.
+12-02 16:08:31.050 I/cr_LibraryLoader( 8404): Successfully loaded native library
+12-02 16:08:31.050 I/cr_CachingUmaRecorder( 8404): Flushed 3 samples from 3 histograms, 0 samples were dropped.
+12-02 16:08:31.056 W/SystemServiceRegistry( 8404): No service published for: uimode
+12-02 16:08:31.098 W/servicemanager(    0): Isolated app with UID 90002 requested 'uimode', but the service is not allowed for isolated apps.
+12-02 16:08:31.063 W/chromium( 2945): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:45147
+12-02 16:08:31.063 W/JobInfo ( 2945): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:31.064 W/JobInfo (  694): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:31.060 W/ThreadPoolForeg( 8404): type=1400 audit(0.0:90): avc:  denied  { setattr } for  name="model-info.pb" dev="dm-55" ino=567048 scontext=u:r:isolated_app:s0:c512,c768 tcontext=u:object_r:app_data_file:s0:c160,c256,c512,c768 tclass=file permissive=0
+12-02 16:08:31.066 W/chromium( 2945): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:2200227
+12-02 16:08:31.066 W/JobInfo ( 2945): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:31.067 W/JobInfo (  694): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:31.074 V/GrammaticalInflectionUtils(  694): AttributionSource: AttributionSource { uid = 90003, packageName = null, attributionTag = null, token = android.os.Binder@bdde0e2, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-02 16:08:31.080 D/Zygote  ( 8339): Forked child process 8420
+12-02 16:08:31.082 I/ocessService0:3( 8420): Using CollectorTypeCMC GC.
+12-02 16:08:31.083 W/ocessService0:3( 8420): Unexpected CPU variant for x86: x86_64.
+12-02 16:08:31.083 W/ocessService0:3( 8420): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-02 16:08:31.084 E/ocessService0:3( 8420): Not starting debugger since process cannot load the jdwp agent.
+12-02 16:08:31.086 D/nativeloader( 8420): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-02 16:08:31.084 W/ThreadPoolForeg( 8404): type=1400 audit(0.0:91): avc:  denied  { setattr } for  name="model.tflite" dev="dm-55" ino=567049 scontext=u:r:isolated_app:s0:c512,c768 tcontext=u:object_r:app_data_file:s0:c160,c256,c512,c768 tclass=file permissive=0
+12-02 16:08:31.088 I/chromium( 8404): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-02 16:08:31.088 I/ActivityManager(  694): Start proc 8420:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:3/u0ai3 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:3}
+12-02 16:08:31.088 I/ActivityManager(  694): ProcessObserver broadcast disabled
+12-02 16:08:31.090 D/CompatChangeReporter( 8420): Compat change id reported: 242716250; UID 90003; state: ENABLED
+12-02 16:08:31.135 W/servicemanager(    0): Isolated app with UID 90003 requested 'network_management', but the service is not allowed for isolated apps.
+12-02 16:08:31.094 I/ActivityManager(  694): Process com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:2 (pid 8404) has died: vis BTOP
+12-02 16:08:31.094 I/ocessService0:3( 8420): AssetManager2(0x729cc9f9fbf8) locale list changing from [] to [en-US]
+12-02 16:08:31.095 I/Zygote  ( 8339): Process 8404 exited cleanly (0)
+12-02 16:08:31.095 W/ActivityManager(  694): Scheduling restart of crashed service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:2 in 1000ms for connection
+12-02 16:08:31.097 I/LoadedApk( 8420): No resource references to update in package com.google.android.trichromelibrary
+12-02 16:08:31.138 W/servicemanager(    0): Isolated app with UID 90003 requested 'connectivity', but the service is not allowed for isolated apps.
+12-02 16:08:31.098 I/cr_SplitCompatApp( 8420): version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=false processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:3 isIsolatedProcess=true
+12-02 16:08:31.099 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:31.101 I/cr_ChildProcessService( 8420): Creating new ChildProcessService pid=8420
+12-02 16:08:31.143 W/servicemanager(    0): Isolated app with UID 90003 requested 'content_capture', but the service is not allowed for isolated apps.
+12-02 16:08:31.102 I/libprocessgroup(  694): Removed cgroup /sys/fs/cgroup/apps/uid_90002/pid_8404
+12-02 16:08:31.103 V/GrammaticalInflectionUtils(  694): AttributionSource: AttributionSource { uid = 90004, packageName = null, attributionTag = null, token = android.os.Binder@bdde0e2, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-02 16:08:31.106 I/cr_LibraryLoader( 8420): Successfully loaded native library
+12-02 16:08:31.107 I/cr_CachingUmaRecorder( 8420): Flushed 3 samples from 3 histograms, 0 samples were dropped.
+12-02 16:08:31.108 D/Zygote  ( 8339): Forked child process 8431
+12-02 16:08:31.110 I/ActivityManager(  694): Start proc 8431:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:4/u0ai4 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:4}
+12-02 16:08:31.110 I/ActivityManager(  694): ProcessObserver broadcast disabled
+12-02 16:08:31.110 W/SystemServiceRegistry( 8420): No service published for: uimode
+12-02 16:08:31.110 I/ocessService0:4( 8431): Using CollectorTypeCMC GC.
+12-02 16:08:31.111 W/ocessService0:4( 8431): Unexpected CPU variant for x86: x86_64.
+12-02 16:08:31.111 W/ocessService0:4( 8431): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-02 16:08:31.153 W/servicemanager(    0): Isolated app with UID 90003 requested 'uimode', but the service is not allowed for isolated apps.
+12-02 16:08:31.119 E/ocessService0:4( 8431): Not starting debugger since process cannot load the jdwp agent.
+12-02 16:08:31.116 W/ThreadPoolForeg( 8420): type=1400 audit(0.0:92): avc:  denied  { setattr } for  name="model-info.pb" dev="dm-55" ino=567056 scontext=u:r:isolated_app:s0:c512,c768 tcontext=u:object_r:app_data_file:s0:c160,c256,c512,c768 tclass=file permissive=0
+12-02 16:08:31.121 D/nativeloader( 8431): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-02 16:08:31.120 W/ThreadPoolForeg( 8420): type=1400 audit(0.0:93): avc:  denied  { setattr } for  name="model.tflite" dev="dm-55" ino=567058 scontext=u:r:isolated_app:s0:c512,c768 tcontext=u:object_r:app_data_file:s0:c160,c256,c512,c768 tclass=file permissive=0
+12-02 16:08:31.126 D/CompatChangeReporter( 8431): Compat change id reported: 242716250; UID 90004; state: ENABLED
+12-02 16:08:31.127 I/chromium( 8420): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-02 16:08:31.130 I/ActivityManager(  694): Killing 8420:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:3/u0a160i-8997 (adj 0): isolated not needed
+12-02 16:08:31.133 I/ocessService0:4( 8431): AssetManager2(0x729cc9f9fbf8) locale list changing from [] to [en-US]
+12-02 16:08:31.173 W/servicemanager(    0): Isolated app with UID 90004 requested 'network_management', but the service is not allowed for isolated apps.
+12-02 16:08:31.177 W/servicemanager(    0): Isolated app with UID 90004 requested 'connectivity', but the service is not allowed for isolated apps.
+12-02 16:08:31.137 I/LoadedApk( 8431): No resource references to update in package com.google.android.trichromelibrary
+12-02 16:08:31.138 I/cr_SplitCompatApp( 8431): version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=false processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:4 isIsolatedProcess=true
+12-02 16:08:31.139 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:31.140 D/CompatChangeReporter(  694): Compat change id reported: 261072174; UID 10160; state: ENABLED
+12-02 16:08:31.143 I/Zygote  ( 8339): Process 8420 exited cleanly (0)
+12-02 16:08:31.144 I/cr_ChildProcessService( 8431): Creating new ChildProcessService pid=8431
+12-02 16:08:31.144 I/libprocessgroup(  694): Removed cgroup /sys/fs/cgroup/apps/uid_90003/pid_8420
+12-02 16:08:31.184 I/binder  (    0): undelivered transaction 583041, process died.
+12-02 16:08:31.184 I/binder  (    0): undelivered transaction 583042, process died.
+12-02 16:08:31.185 W/servicemanager(    0): Isolated app with UID 90004 requested 'content_capture', but the service is not allowed for isolated apps.
+12-02 16:08:31.185 I/binder  (    0): undelivered transaction 583039, process died.
+12-02 16:08:31.151 I/cr_LibraryLoader( 8431): Successfully loaded native library
+12-02 16:08:31.152 I/cr_CachingUmaRecorder( 8431): Flushed 3 samples from 3 histograms, 0 samples were dropped.
+12-02 16:08:31.156 W/SystemServiceRegistry( 8431): No service published for: uimode
+12-02 16:08:31.198 W/servicemanager(    0): Isolated app with UID 90004 requested 'uimode', but the service is not allowed for isolated apps.
+12-02 16:08:31.180 I/chromium( 8431): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-02 16:08:31.219 W/audit   (    0): audit_lost=1 audit_rate_limit=5 audit_backlog_limit=64
+12-02 16:08:31.220 E/audit   (    0): rate limit exceeded
+12-02 16:08:31.182 I/ActivityManager(  694): Killing 8431:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:4/u0a160i-8996 (adj 0): isolated not needed
+12-02 16:08:31.188 I/Zygote  ( 8339): Process 8431 exited cleanly (0)
+12-02 16:08:31.230 I/binder  (    0): undelivered transaction 583118, process died.
+12-02 16:08:31.230 I/binder  (    0): undelivered transaction 583119, process died.
+12-02 16:08:31.231 I/binder  (    0): undelivered transaction 583117, process died.
+12-02 16:08:31.197 W/chromium( 2945): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:609005
+12-02 16:08:31.197 W/JobInfo ( 2945): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:31.198 D/CompatChangeReporter(  694): Compat change id reported: 253665015; UID 10160; state: ENABLED
+12-02 16:08:31.198 W/JobInfo (  694): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:31.199 D/CompatChangeReporter(  694): Compat change id reported: 271850009; UID 10160; state: ENABLED
+12-02 16:08:31.201 I/libprocessgroup(  694): Removed cgroup /sys/fs/cgroup/apps/uid_90004/pid_8431
+12-02 16:08:31.205 V/GrammaticalInflectionUtils(  694): AttributionSource: AttributionSource { uid = 90005, packageName = null, attributionTag = null, token = android.os.Binder@bdde0e2, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-02 16:08:31.210 D/Zygote  ( 8339): Forked child process 8453
+12-02 16:08:31.213 I/ocessService0:5( 8453): Using CollectorTypeCMC GC.
+12-02 16:08:31.214 W/ocessService0:5( 8453): Unexpected CPU variant for x86: x86_64.
+12-02 16:08:31.214 W/ocessService0:5( 8453): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-02 16:08:31.214 I/ActivityManager(  694): Start proc 8453:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:5/u0ai5 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:5}
+12-02 16:08:31.214 I/ActivityManager(  694): ProcessObserver broadcast disabled
+12-02 16:08:31.216 E/ocessService0:5( 8453): Not starting debugger since process cannot load the jdwp agent.
+12-02 16:08:31.217 D/nativeloader( 8453): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-02 16:08:31.221 W/chromium( 2945): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:2992963
+12-02 16:08:31.221 W/JobInfo ( 2945): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:31.221 W/JobInfo (  694): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:31.223 D/CompatChangeReporter( 8453): Compat change id reported: 242716250; UID 90005; state: ENABLED
+12-02 16:08:31.228 I/ocessService0:5( 8453): AssetManager2(0x729cc9f9fbf8) locale list changing from [] to [en-US]
+12-02 16:08:31.269 W/servicemanager(    0): Isolated app with UID 90005 requested 'network_management', but the service is not allowed for isolated apps.
+12-02 16:08:31.231 I/LoadedApk( 8453): No resource references to update in package com.google.android.trichromelibrary
+12-02 16:08:31.232 I/cr_SplitCompatApp( 8453): version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=false processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:5 isIsolatedProcess=true
+12-02 16:08:31.233 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:31.273 W/servicemanager(    0): Isolated app with UID 90005 requested 'connectivity', but the service is not allowed for isolated apps.
+12-02 16:08:31.235 I/cr_ChildProcessService( 8453): Creating new ChildProcessService pid=8453
+12-02 16:08:31.277 W/servicemanager(    0): Isolated app with UID 90005 requested 'content_capture', but the service is not allowed for isolated apps.
+12-02 16:08:31.239 I/cr_LibraryLoader( 8453): Successfully loaded native library
+12-02 16:08:31.240 I/cr_CachingUmaRecorder( 8453): Flushed 3 samples from 3 histograms, 0 samples were dropped.
+12-02 16:08:31.243 W/SystemServiceRegistry( 8453): No service published for: uimode
+12-02 16:08:31.285 W/servicemanager(    0): Isolated app with UID 90005 requested 'uimode', but the service is not allowed for isolated apps.
+12-02 16:08:31.246 V/GrammaticalInflectionUtils(  694): AttributionSource: AttributionSource { uid = 90006, packageName = null, attributionTag = null, token = android.os.Binder@bdde0e2, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-02 16:08:31.251 D/Zygote  ( 8339): Forked child process 8469
+12-02 16:08:31.254 I/ocessService0:6( 8469): Using CollectorTypeCMC GC.
+12-02 16:08:31.255 W/ocessService0:6( 8469): Unexpected CPU variant for x86: x86_64.
+12-02 16:08:31.255 W/ocessService0:6( 8469): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-02 16:08:31.255 W/chromium( 2945): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:214315
+12-02 16:08:31.256 W/JobInfo ( 2945): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:31.256 W/JobInfo (  694): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:31.256 E/ocessService0:6( 8469): Not starting debugger since process cannot load the jdwp agent.
+12-02 16:08:31.258 D/nativeloader( 8469): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-02 16:08:31.260 V/GrammaticalInflectionUtils(  694): AttributionSource: AttributionSource { uid = 90007, packageName = null, attributionTag = null, token = android.os.Binder@bdde0e2, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-02 16:08:31.261 I/ActivityManager(  694): Start proc 8469:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:6/u0ai6 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:6}
+12-02 16:08:31.261 I/ActivityManager(  694): ProcessObserver broadcast disabled
+12-02 16:08:31.263 D/CompatChangeReporter( 8469): Compat change id reported: 242716250; UID 90006; state: ENABLED
+12-02 16:08:31.265 W/chromium( 2945): [WARNING:controller_impl.cc(1187)] Background download complete, client: 6, completion type: 0, file size:24028
+12-02 16:08:31.265 W/JobInfo ( 2945): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:31.265 W/JobInfo (  694): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 16:08:31.266 I/chromium( 8453): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-02 16:08:31.267 I/ActivityManager(  694): Killing 8453:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:5/u0a160i-8995 (adj 0): isolated not needed
+12-02 16:08:31.311 W/servicemanager(    0): Isolated app with UID 90006 requested 'network_management', but the service is not allowed for isolated apps.
+12-02 16:08:31.271 V/GrammaticalInflectionUtils(  694): AttributionSource: AttributionSource { uid = 90008, packageName = null, attributionTag = null, token = android.os.Binder@bdde0e2, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-02 16:08:31.272 I/ocessService0:6( 8469): AssetManager2(0x729cc9f9fbf8) locale list changing from [] to [en-US]
+12-02 16:08:31.315 W/servicemanager(    0): Isolated app with UID 90006 requested 'connectivity', but the service is not allowed for isolated apps.
+12-02 16:08:31.316 I/binder  (    0): undelivered transaction 583292, process died.
+12-02 16:08:31.273 I/LoadedApk( 8469): No resource references to update in package com.google.android.trichromelibrary
+12-02 16:08:31.274 I/libprocessgroup(  694): Removed cgroup /sys/fs/cgroup/apps/uid_90005/pid_8453
+12-02 16:08:31.274 I/Zygote  ( 8339): Process 8453 exited cleanly (0)
+12-02 16:08:31.275 I/cr_SplitCompatApp( 8469): version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=false processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:6 isIsolatedProcess=true
+12-02 16:08:31.276 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:31.277 I/cr_ChildProcessService( 8469): Creating new ChildProcessService pid=8469
+12-02 16:08:31.319 W/servicemanager(    0): Isolated app with UID 90006 requested 'content_capture', but the service is not allowed for isolated apps.
+12-02 16:08:31.280 D/Zygote  ( 8339): Forked child process 8481
+12-02 16:08:31.280 I/cr_LibraryLoader( 8469): Successfully loaded native library
+12-02 16:08:31.281 I/cr_CachingUmaRecorder( 8469): Flushed 3 samples from 3 histograms, 0 samples were dropped.
+12-02 16:08:31.282 I/ActivityManager(  694): Start proc 8481:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:7/u0ai7 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:7}
+12-02 16:08:31.282 I/ActivityManager(  694): ProcessObserver broadcast disabled
+12-02 16:08:31.283 I/ocessService0:7( 8481): Using CollectorTypeCMC GC.
+12-02 16:08:31.283 W/ocessService0:7( 8481): Unexpected CPU variant for x86: x86_64.
+12-02 16:08:31.283 W/ocessService0:7( 8481): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-02 16:08:31.284 W/SystemServiceRegistry( 8469): No service published for: uimode
+12-02 16:08:31.284 E/ocessService0:7( 8481): Not starting debugger since process cannot load the jdwp agent.
+12-02 16:08:31.326 W/servicemanager(    0): Isolated app with UID 90006 requested 'uimode', but the service is not allowed for isolated apps.
+12-02 16:08:31.286 D/nativeloader( 8481): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-02 16:08:31.287 D/Zygote  ( 8339): Forked child process 8489
+12-02 16:08:31.290 I/ActivityManager(  694): Start proc 8489:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:8/u0ai8 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:8}
+12-02 16:08:31.290 I/ActivityManager(  694): ProcessObserver broadcast disabled
+12-02 16:08:31.290 I/ocessService0:8( 8489): Using CollectorTypeCMC GC.
+12-02 16:08:31.291 W/ocessService0:8( 8489): Unexpected CPU variant for x86: x86_64.
+12-02 16:08:31.291 W/ocessService0:8( 8489): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-02 16:08:31.292 D/CompatChangeReporter( 8481): Compat change id reported: 242716250; UID 90007; state: ENABLED
+12-02 16:08:31.292 E/ocessService0:8( 8489): Not starting debugger since process cannot load the jdwp agent.
+12-02 16:08:31.294 D/nativeloader( 8489): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-02 16:08:31.338 W/servicemanager(    0): Isolated app with UID 90007 requested 'network_management', but the service is not allowed for isolated apps.
+12-02 16:08:31.297 I/ocessService0:7( 8481): AssetManager2(0x729cc9f9fbf8) locale list changing from [] to [en-US]
+12-02 16:08:31.299 D/CompatChangeReporter( 8489): Compat change id reported: 242716250; UID 90008; state: ENABLED
+12-02 16:08:31.299 I/LoadedApk( 8481): No resource references to update in package com.google.android.trichromelibrary
+12-02 16:08:31.301 I/cr_SplitCompatApp( 8481): version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=false processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:7 isIsolatedProcess=true
+12-02 16:08:31.341 W/servicemanager(    0): Isolated app with UID 90007 requested 'connectivity', but the service is not allowed for isolated apps.
+12-02 16:08:31.302 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:31.303 I/cr_ChildProcessService( 8481): Creating new ChildProcessService pid=8481
+12-02 16:08:31.304 I/ocessService0:8( 8489): AssetManager2(0x729cc9f9fbf8) locale list changing from [] to [en-US]
+12-02 16:08:31.345 W/servicemanager(    0): Isolated app with UID 90008 requested 'network_management', but the service is not allowed for isolated apps.
+12-02 16:08:31.345 W/servicemanager(    0): Isolated app with UID 90007 requested 'content_capture', but the service is not allowed for isolated apps.
+12-02 16:08:31.348 W/servicemanager(    0): Isolated app with UID 90008 requested 'connectivity', but the service is not allowed for isolated apps.
+12-02 16:08:31.306 I/LoadedApk( 8489): No resource references to update in package com.google.android.trichromelibrary
+12-02 16:08:31.307 I/cr_SplitCompatApp( 8489): version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=false processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:8 isIsolatedProcess=true
+12-02 16:08:31.308 I/cr_LibraryLoader( 8481): Successfully loaded native library
+12-02 16:08:31.308 I/cr_CachingUmaRecorder( 8481): Flushed 3 samples from 3 histograms, 0 samples were dropped.
+12-02 16:08:31.308 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:08:31.352 W/servicemanager(    0): Isolated app with UID 90008 requested 'content_capture', but the service is not allowed for isolated apps.
+12-02 16:08:31.310 I/cr_ChildProcessService( 8489): Creating new ChildProcessService pid=8489
+12-02 16:08:31.311 W/SystemServiceRegistry( 8481): No service published for: uimode
+12-02 16:08:31.353 W/servicemanager(    0): Isolated app with UID 90007 requested 'uimode', but the service is not allowed for isolated apps.
+12-02 16:08:31.314 I/cr_LibraryLoader( 8489): Successfully loaded native library
+12-02 16:08:31.314 I/cr_CachingUmaRecorder( 8489): Flushed 3 samples from 3 histograms, 0 samples were dropped.
+12-02 16:08:31.317 W/SystemServiceRegistry( 8489): No service published for: uimode
+12-02 16:08:31.359 W/servicemanager(    0): Isolated app with UID 90008 requested 'uimode', but the service is not allowed for isolated apps.
+12-02 16:08:31.319 I/chromium( 8481): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-02 16:08:31.320 I/ActivityManager(  694): Killing 8481:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:7/u0a160i-8993 (adj 0): isolated not needed
+12-02 16:08:31.326 I/Zygote  ( 8339): Process 8481 exited cleanly (0)
+12-02 16:08:31.326 I/libprocessgroup(  694): Removed cgroup /sys/fs/cgroup/apps/uid_90007/pid_8481
+12-02 16:08:31.330 I/chromium( 8489): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-02 16:08:31.331 I/ActivityManager(  694): Killing 8489:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:8/u0a160i-8992 (adj 0): isolated not needed
+12-02 16:08:31.334 I/chromium( 8469): [INFO:child_process_service.cc(73)] ChildProcessService: Exiting child process.
+12-02 16:08:31.337 I/ActivityManager(  694): Killing 8469:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:6/u0a160i-8994 (adj 0): isolated not needed
+12-02 16:08:31.338 I/Zygote  ( 8339): Process 8489 exited cleanly (0)
+12-02 16:08:31.338 I/libprocessgroup(  694): Removed cgroup /sys/fs/cgroup/apps/uid_90008/pid_8489
+12-02 16:08:31.340 I/Zygote  ( 8339): Process 8469 exited cleanly (0)
+12-02 16:08:31.341 I/libprocessgroup(  694): Removed cgroup /sys/fs/cgroup/apps/uid_90006/pid_8469
+12-02 16:08:31.770 I/netd    (  483): tetherGetStats() -> {[]} <0.38ms>
+12-02 16:08:31.775 I/netd    (  483): bandwidthSetGlobalAlert(2097152) <0.49ms>
+12-02 16:08:31.779 I/netd    (  483): bandwidthRemoveInterfaceQuota(eth0) <2.03ms>
+12-02 16:08:31.780 I/netd    (  483): bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <1.25ms>
+12-02 16:08:31.852 D/WifiClientModeImpl[29003:wlan0](  694): updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2447 RxLinkSpeed=2
+12-02 16:08:31.852 D/WifiDataStall(  694): tx tput in kbps: 11000
+12-02 16:08:31.852 D/WifiDataStall(  694): rx tput in kbps: 11000
+12-02 16:08:31.852 V/WifiConfigManager(  694): Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 16:08:31.852 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:31.852 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:31.852 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:31.852 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:31.853 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:31.853 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:31.853 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:08:31.853 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:08:31.853 D/WifiScoreCard(  694): BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 16:08:31.853 D/WifiScoreCard(  694): txRate: 145 txSpeed: 2
+12-02 16:08:31.853 D/WifiScoreCard(  694): network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed 2
+12-02 16:08:31.853 D/WifiClientModeImpl[29003:wlan0](  694):  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=2 tx=144.9, 0.0, 0.0 rx=1230.0 bcn=0 [on:0 tx:0 rx:0 period:3002] from screen [on:0 period:952982125] score=60
+12-02 16:08:31.949 W/screencap( 8522): Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-02 16:08:31.950 W/BpBinder( 8522): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-02 16:08:31.951 W/ProcessState( 8522): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-02 16:08:31.953 E/HwcComposer(  558): getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+12-02 16:08:31.954 E/HWComposer(  558): getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+12-02 16:08:32.009 I/servicemanager(    0): Caller(pid=8522,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 16:08:32.010 I/servicemanager(    0): Caller(pid=8522,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 16:08:32.011 I/servicemanager(    0): Caller(pid=8522,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+12-02 16:08:32.211 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.291 I/netd    (  483): tetherGetStats() -> {[]} <1.22ms>
+12-02 16:08:32.324 I/AidlLazyServiceRegistrar( 7731): Process has 0 (of 1 available) client(s) in use after notification artd has clients: 0
+12-02 16:08:32.324 I/AidlLazyServiceRegistrar( 7731): Trying to shut down the service. No clients in use for any service in process.
+12-02 16:08:32.365 I/servicemanager(    0): Notifying artd they don't (previously: do) have clients when we now have no record of a client
+12-02 16:08:32.367 I/servicemanager(    0): Caller(pid=7731,uid=1082,sid=u:r:artd:s0) Unregistering artd
+12-02 16:08:32.368 I/BpBinder(    0): onLastStrongRef automatically unlinking death recipients:
+12-02 16:08:32.325 I/AidlLazyServiceRegistrar( 7731): Unregistered all clients and exiting
+12-02 16:08:32.386 I/init    (    0): Service 'artd' (pid 7731) exited with status 0 oneshot service took 216.416000 seconds in background
+12-02 16:08:32.387 I/init    (    0): Sending signal 9 to service 'artd' (pid 7731) process group...
+12-02 16:08:32.389 I/libprocessgroup(    0): Removed cgroup /sys/fs/cgroup/system/uid_1082/pid_7731
+12-02 16:08:32.368 D/AndroidRuntime( 8526): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-02 16:08:32.383 I/AndroidRuntime( 8526): Using default boot image
+12-02 16:08:32.383 I/AndroidRuntime( 8526): Leaving lock profiling enabled
+12-02 16:08:32.386 I/app_process( 8526): Core platform API reporting enabled, enforcing=false
+12-02 16:08:32.387 I/app_process( 8526): Using CollectorTypeCMC GC.
+12-02 16:08:32.437 D/SatelliteController( 1249): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-02 16:08:32.513 D/nativeloader( 8526): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-02 16:08:32.531 D/nativeloader( 8526): Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-02 16:08:32.532 D/app_process( 8526): u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-02 16:08:32.532 D/app_process( 8526): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-02 16:08:32.536 D/nativeloader( 8526): Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-02 16:08:32.540 D/nativeloader( 8526): Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-02 16:08:32.542 W/app_process( 8526): Unexpected CPU variant for x86: x86_64.
+12-02 16:08:32.542 W/app_process( 8526): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-02 16:08:32.550 W/app_process( 8526): ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-02 16:08:32.552 W/app_process( 8526): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*895143020]#PCL[/system/framework/android.test.base.jar*2789897741]} | PCL[/system/framework/android.test.runner.jar*895143020])
+12-02 16:08:32.605 D/nativeloader( 8526): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-02 16:08:32.606 D/AndroidRuntime( 8526): Calling main entry com.android.commands.uiautomator.Launcher
+12-02 16:08:32.612 I/AconfigPackage( 8526): android.media.swcodec.flags is mapped to com.android.media.swcodec
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.google.android.settings.simplemode.flags is mapped to system_ext
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.google.android.systemui is mapped to system_ext
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.google.android.apps.nexuslauncher is mapped to system_ext
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.android.settings.accessibility is mapped to system_ext
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.android.settings.flags is mapped to system_ext
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.google.android.apps.miphone.aiai.matchmaker.overview.ui is mapped to system_ext
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.google.android.settings.flags is mapped to system_ext
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.android.launcher3 is mapped to system_ext
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.android.wallpaper is mapped to system_ext
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.android.settings.media_drm is mapped to system_ext
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.android.systemui.accessibility.accessibilitymenu is mapped to system_ext
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.android.settings.keyboard is mapped to system_ext
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.android.server.policy.feature.flags is mapped to system_ext
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.android.settings.factory_reset is mapped to system_ext
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.google.android.haptics.flags is mapped to system_ext
+12-02 16:08:32.613 I/AconfigPackage( 8526): com.android.permission.flags is mapped to com.android.permission
+12-02 16:08:32.614 I/AconfigPackage( 8526): com.android.icu is mapped to com.android.i18n
+12-02 16:08:32.615 I/AconfigPackage( 8526): com.android.appsearch.flags is mapped to com.android.appsearch
+12-02 16:08:32.615 I/AconfigPackage( 8526): android.uprobestats.mainline.flags is mapped to com.android.uprobestats
+12-02 16:08:32.616 I/AconfigPackage( 8526): android.provider.flags is mapped to com.android.configinfrastructure
+12-02 16:08:32.616 I/AconfigPackage( 8526): com.android.server.deviceconfig is mapped to com.android.configinfrastructure
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.nfc.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.app.admin.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.database.sqlite is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.providers.calendar is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.server.power.feature.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.media.performance.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.app.contextualsearch.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.app.ondeviceintelligence.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.media.projection.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.companion is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.service.controls.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.text.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.providers.contactkeys.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.intentresolver is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.companion.virtualdevice.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.uprobestats.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.net.thread.platform.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.view.contentprotection.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.server.dreams is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.graphics.surfaceflinger.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.hardware.input is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.sdk is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.input.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.tracing is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.server.biometrics is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.view.contentcapture.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.app.job is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.content.res is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.net.platform.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.aconfig.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.graphics.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.server.app is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.speech.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.server.stats is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.hardware.biometrics is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.car.feature is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.adpf is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.location.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.settingslib.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.managedprovisioning.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.app.assist.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.server.net is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.settingslib.widget.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.internal.camera.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.hardware.libsensor.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.internal.jank is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.providers.settings is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.multiuser is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.server.power.optimization is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.calllogbackup is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.media.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.server.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.graphics.libvulkan.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.app.appfunctions.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.app.smartspace.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.providers.contacts.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.shell.flags is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.android.media.aaudio is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): android.hardware.radio is mapped to system
+12-02 16:08:32.617 I/AconfigPackage( 8526): com.google.wear.services.infra.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): suspend_service.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.media.midi is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.libcore.readonly is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.settingslib.widget.selectorwithwidgetpreference.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.service.notification is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.systemui.shared is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.app.jank is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.app.wearable is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.media.audio is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.service.chooser is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.compat is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.alarm is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.apex.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.service.quickaccesswallet is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.app.usage is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.accessibility is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.app.supervision.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.utils is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.chre.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.content.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.media.codec is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.internal.os is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.nfc.nci.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.app is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.security.keystore2 is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.crashrecovery.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.tradeinmode.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.hardware.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.telecom.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.settingslib.media.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.policy is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.media.audiopolicy is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.egg.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.internal.compat.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.security is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.service.autofill is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.example.android.aconfig.demo.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.view.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.companion.virtual.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.aconfig_new_storage is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.feature.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.systemui is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.power.batterysaver is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.widget.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.media.editing.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.media.codec.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.powerstats is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.graphics.egl.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.media.audioserver is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.deviceidle is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.nfc is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.permission.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.service.voice.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.content.pm is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.power.hint is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.os is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.service.dreams is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.graphics.libgui.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.hardware.usb.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.provider is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.job is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.internal.foldables.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.internal.telephony.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.webkit is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.credentials.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.display.feature.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.notification is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.appwidget.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.frameworks.sensorservice.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.printspooler.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.window.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.adaptiveauth is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.net.wifi.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.media.tv.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.usb.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.os.vibrator is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.hardware.devicestate.feature.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.usage is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.server is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.wm.shell is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.view.inputmethod is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.graphics.hwui.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.backup is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.internal.pm.pkg.component.flags is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.view.accessibility is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.google.wear.sdk is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): android.media.audio is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.server.am is mapped to system
+12-02 16:08:32.618 I/AconfigPackage( 8526): com.android.media.playback.flags is mapped to system
+12-02 16:08:32.619 I/AconfigPackage( 8526): com.android.art.flags is mapped to com.android.art
+12-02 16:08:32.619 I/AconfigPackage( 8526): com.android.libcore is mapped to com.android.art
+12-02 16:08:32.620 I/AconfigPackage( 8526): com.android.media.extractor.flags is mapped to com.android.media
+12-02 16:08:32.620 I/AconfigPackage( 8526): com.android.media.mainline.flags is mapped to com.android.media
+12-02 16:08:32.621 I/AconfigPackage( 8526): com.android.wifi.flags is mapped to com.android.wifi
+12-02 16:08:32.621 I/AconfigPackage( 8526): com.android.org.conscrypt.flags is mapped to com.android.conscrypt
+12-02 16:08:32.622 I/AconfigPackage( 8526): com.android.healthfitness.flags is mapped to com.android.healthfitness
+12-02 16:08:32.622 I/AconfigPackage( 8526): com.google.android.input.twoshay.flags is mapped to vendor
+12-02 16:08:32.622 I/AconfigPackage( 8526): libgooglecamerahal.flags is mapped to vendor
+12-02 16:08:32.623 I/AconfigPackage( 8526): com.android.ipsec.flags is mapped to com.android.ipsec
+12-02 16:08:32.623 I/AconfigPackage( 8526): com.android.nfc.module.flags is mapped to com.android.nfcservices
+12-02 16:08:32.623 I/AconfigPackage( 8526): com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+12-02 16:08:32.624 I/AconfigPackage( 8526): com.android.bluetooth.flags is mapped to com.android.bt
+12-02 16:08:32.625 I/AconfigPackage( 8526): com.android.devicelock.flags is mapped to com.android.devicelock
+12-02 16:08:32.625 I/AconfigPackage( 8526): android.os.profiling is mapped to com.android.profiling
+12-02 16:08:32.626 I/AconfigPackage( 8526): com.android.os.statsd.flags is mapped to com.android.os.statsd
+12-02 16:08:32.626 I/AconfigPackage( 8526): com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+12-02 16:08:32.627 I/AconfigPackage( 8526): com.android.adservices.flags is mapped to com.android.adservices
+12-02 16:08:32.627 I/AconfigPackage( 8526): com.android.sdksandbox.flags is mapped to com.android.adservices
+12-02 16:08:32.628 I/AconfigPackage( 8526): com.android.uwb.flags is mapped to com.android.uwb
+12-02 16:08:32.628 I/AconfigPackage( 8526): com.android.ranging.flags is mapped to com.android.uwb
+12-02 16:08:32.628 I/AconfigPackage( 8526): android.graphics.pdf.flags is mapped to com.android.mediaprovider
+12-02 16:08:32.628 I/AconfigPackage( 8526): com.android.providers.media.flags is mapped to com.android.mediaprovider
+12-02 16:08:32.628 I/AconfigPackage( 8526): android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+12-02 16:08:32.629 I/AconfigPackage( 8526): com.android.net.ct.flags is mapped to com.android.tethering
+12-02 16:08:32.629 I/AconfigPackage( 8526): com.android.net.flags is mapped to com.android.tethering
+12-02 16:08:32.629 I/AconfigPackage( 8526): android.net.vcn is mapped to com.android.tethering
+12-02 16:08:32.629 I/AconfigPackage( 8526): com.android.nearby.flags is mapped to com.android.tethering
+12-02 16:08:32.629 I/AconfigPackage( 8526): android.net.http is mapped to com.android.tethering
+12-02 16:08:32.629 I/AconfigPackage( 8526): com.android.net.thread.flags is mapped to com.android.tethering
+12-02 16:08:32.630 I/AconfigPackage( 8526): com.android.system.virtualmachine.flags is mapped to com.android.virt
+12-02 16:08:32.631 E/FeatureFlagsImplExport( 8526): android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+12-02 16:08:32.634 D/UiAutomationConnection( 8526): Created on user UserHandle{0}
+12-02 16:08:32.634 I/UiAutomation( 8526): Initialized for user 0 on display 0
+12-02 16:08:32.634 W/UiAutomation( 8526): Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-02 16:08:32.635 D/AccessibilityManagerService(  694): changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-02 16:08:32.635 I/UiAutomationManager(  694): Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+12-02 16:08:32.635 V/AccessibilityManagerService(  694): onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-02 16:08:32.637 W/MagnificationConnectionManager(  694): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-02 16:08:32.638 I/AiAiEcho( 1692): Settings changed for uri: content://settings/secure/accessibility_enabled
+12-02 16:08:32.639 I/AiAiEcho( 1692): Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-02 16:08:32.639 I/AiAiEcho( 1692): EchoTargets: 
+12-02 16:08:32.639 I/AiAiEcho( 1692): Filtered by AiAi flag check: 
+12-02 16:08:32.639 I/AiAiEcho( 1692): [CONTEXT ratelimit_period="10 SECONDS" ]
+12-02 16:08:32.640 I/AiAiEcho( 1692): #remoteViewsTwiddler: feature disabled.
+12-02 16:08:32.640 I/AiAiEcho( 1692): Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-02 16:08:32.640 I/AiAiEcho( 1692): EchoTargets: 
+12-02 16:08:32.640 I/AiAiEcho( 1692): Filtered by AiAi flag check: 
+12-02 16:08:32.640 I/AiAiEcho( 1692): [CONTEXT ratelimit_period="10 SECONDS" ]
+12-02 16:08:32.640 I/AiAiEcho( 1692): #remoteViewsTwiddler: feature disabled.
+12-02 16:08:32.641 I/AiAiEcho( 1692): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-02 16:08:32.642 I/AiAiEcho( 1692): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-02 16:08:32.642 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.642 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.642 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.642 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.642 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.642 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.643 W/PageIndicator( 1093): Total number of pages invalid: 0. Assuming 1 page.
+12-02 16:08:32.644 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.644 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.644 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.644 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.644 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.644 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.644 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.644 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.645 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.645 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.645 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.645 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.645 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.645 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.645 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.645 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.645 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.645 D/SsBaseTemplateCard( 1363): No text view can be set up
+12-02 16:08:32.645 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.645 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.645 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.645 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.645 D/SsBaseTemplateCard( 1363): Passed-in item info is null
+12-02 16:08:32.645 D/SsBaseTemplateCard( 1363): Passed-in item info is null
+12-02 16:08:32.645 D/SsBaseTemplateCard( 1363): Passed-in item info is null
+12-02 16:08:32.645 I/SsBaseTemplateCard( 1363): Secondary card pane is null
+12-02 16:08:32.646 V/UiAutomation( 8526): Init UiAutomation@4b60624[id=14, displayId=0, flags=0]
+12-02 16:08:32.649 V/AccessibilityManagerService(  694): onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-02 16:08:32.650 W/MagnificationConnectionManager(  694): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-02 16:08:32.651 I/AiAiEcho( 1692): Settings changed for uri: content://settings/secure/accessibility_enabled
+12-02 16:08:32.651 I/AiAiEcho( 1692): Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-02 16:08:32.651 I/AiAiEcho( 1692): EchoTargets: 
+12-02 16:08:32.651 I/AiAiEcho( 1692): Filtered by AiAi flag check: 
+12-02 16:08:32.651 I/AiAiEcho( 1692): [CONTEXT ratelimit_period="10 SECONDS" ]
+12-02 16:08:32.652 I/AiAiEcho( 1692): #remoteViewsTwiddler: feature disabled.
+12-02 16:08:32.652 I/AiAiEcho( 1692): Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-02 16:08:32.652 I/AiAiEcho( 1692): EchoTargets: 
+12-02 16:08:32.652 I/AiAiEcho( 1692): Filtered by AiAi flag check: 
+12-02 16:08:32.652 I/AiAiEcho( 1692): [CONTEXT ratelimit_period="10 SECONDS" ]
+12-02 16:08:32.652 I/AiAiEcho( 1692): #remoteViewsTwiddler: feature disabled.
+12-02 16:08:32.652 I/AiAiEcho( 1692): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-02 16:08:32.653 I/AiAiEcho( 1692): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-02 16:08:32.659 D/BatterySaverPolicy(  694): accessibility changed to true, updating policy.
+12-02 16:08:32.659 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.659 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.659 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.659 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.659 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.659 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.661 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.661 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.661 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.662 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.662 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.662 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.662 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.662 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.665 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.665 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.665 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.666 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:32.667 D/AccessibilitySourceService( 1094): enabled a11y services count 0
+12-02 16:08:32.667 D/AccessibilitySourceService( 1094): a11y source sending 0 issue to sc
+12-02 16:08:32.668 D/SsBaseTemplateCard( 1363): No text view can be set up
+12-02 16:08:32.668 D/SsBaseTemplateCard( 1363): Passed-in item info is null
+12-02 16:08:32.668 D/SsBaseTemplateCard( 1363): Passed-in item info is null
+12-02 16:08:32.668 D/SsBaseTemplateCard( 1363): Passed-in item info is null
+12-02 16:08:32.668 I/SsBaseTemplateCard( 1363): Secondary card pane is null
+12-02 16:08:32.669 D/SafetySourceDataValidat(  694): No cert check requested for package com.google.android.permissioncontroller
+12-02 16:08:32.676 W/PageIndicator( 1093): Total number of pages invalid: 0. Assuming 1 page.
+12-02 16:08:33.744 W/AccessibilityNodeInfoDumper( 8526): Fetch time: 14ms
+12-02 16:08:33.747 V/AccessibilityManagerService(  694): onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-02 16:08:33.749 W/MagnificationConnectionManager(  694): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-02 16:08:33.749 D/AccessibilityManagerService(  694): restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-02 16:08:33.750 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.750 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.750 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.750 I/AiAiEcho( 1692): Settings changed for uri: content://settings/secure/accessibility_enabled
+12-02 16:08:33.750 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.750 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.750 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.750 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.750 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.751 I/AiAiEcho( 1692): Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-02 16:08:33.751 I/AiAiEcho( 1692): EchoTargets: 
+12-02 16:08:33.751 I/AiAiEcho( 1692): Filtered by AiAi flag check: 
+12-02 16:08:33.751 I/AiAiEcho( 1692): [CONTEXT ratelimit_period="10 SECONDS" ]
+12-02 16:08:33.751 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.751 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.751 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.751 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.751 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.751 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.751 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.751 I/AiAiEcho( 1692): #remoteViewsTwiddler: feature disabled.
+12-02 16:08:33.752 I/AiAiEcho( 1692): Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-02 16:08:33.752 I/AiAiEcho( 1692): EchoTargets: 
+12-02 16:08:33.752 I/AiAiEcho( 1692): Filtered by AiAi flag check: 
+12-02 16:08:33.752 I/AiAiEcho( 1692): [CONTEXT ratelimit_period="10 SECONDS" ]
+12-02 16:08:33.752 I/AiAiEcho( 1692): #remoteViewsTwiddler: feature disabled.
+12-02 16:08:33.752 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.752 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.753 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.753 I/AiAiEcho( 1692): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-02 16:08:33.753 I/AiAiEcho( 1692): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-02 16:08:33.754 W/IPCThreadState( 8526): call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-02 16:08:33.754 W/IPCThreadState( 8526): call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-02 16:08:33.754 D/AndroidRuntime( 8526): Shutting down VM
+12-02 16:08:33.755 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.755 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.755 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.755 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.755 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.755 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.755 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.755 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.755 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:08:33.755 D/BatterySaverPolicy(  694): accessibility changed to false, updating policy.
+12-02 16:08:33.756 W/PageIndicator( 1093): Total number of pages invalid: 0. Assuming 1 page.
+12-02 16:08:33.756 D/SsBaseTemplateCard( 1363): No text view can be set up
+12-02 16:08:33.756 D/SsBaseTemplateCard( 1363): Passed-in item info is null
+12-02 16:08:33.756 D/SsBaseTemplateCard( 1363): Passed-in item info is null
+12-02 16:08:33.756 D/SsBaseTemplateCard( 1363): Passed-in item info is null
+12-02 16:08:33.756 I/SsBaseTemplateCard( 1363): Secondary card pane is null
+12-02 16:08:33.759 W/DSRotLockSettingsMngr( 1093): Setting is ignored, but no fallback was specified.

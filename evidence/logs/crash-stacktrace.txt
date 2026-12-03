@@ -1,0 +1,21 @@
+--------- beginning of crash
+12-02 16:02:04.637 E/AndroidRuntime( 7077): FATAL EXCEPTION: AsyncTask #1
+12-02 16:02:04.637 E/AndroidRuntime( 7077): Process: com.zhfahim.anchor.debug, PID: 7077
+12-02 16:02:04.637 E/AndroidRuntime( 7077): java.lang.RuntimeException: An error occurred while executing doInBackground()
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at android.os.AsyncTask$4.done(AsyncTask.java:415)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at java.util.concurrent.FutureTask.finishCompletion(FutureTask.java:434)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at java.util.concurrent.FutureTask.setException(FutureTask.java:303)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at java.util.concurrent.FutureTask.run(FutureTask.java:322)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at android.os.AsyncTask$SerialExecutor$1.run(AsyncTask.java:305)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at java.lang.Thread.run(Thread.java:1119)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): Caused by: java.lang.IllegalArgumentException: only https connections are permitted
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at net.openid.appauth.Preconditions.checkArgument(Preconditions.java:116)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at net.openid.appauth.connectivity.DefaultConnectionBuilder.openConnection(DefaultConnectionBuilder.java:51)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at net.openid.appauth.AuthorizationServiceConfiguration$ConfigurationRetrievalAsyncTask.doInBackground(AuthorizationServiceConfiguration.java:380)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at net.openid.appauth.AuthorizationServiceConfiguration$ConfigurationRetrievalAsyncTask.doInBackground(AuthorizationServiceConfiguration.java:358)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	... 4 more
+12-02 16:02:04.643 D/WM-GreedyScheduler( 1683): Ignoring {WorkSpec: 442520f5-5aff-4259-97f4-a5fee2a0c074}. Requires device idle.

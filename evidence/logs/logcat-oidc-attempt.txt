@@ -1,0 +1,742 @@
+--------- beginning of kernel
+12-02 16:02:04.208 I/logd    (    0): logdr: UID=2000 GID=2000 PID=7508 b tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+--------- beginning of main
+12-02 16:02:04.216 W/MediaProvider( 1683): isAppCloneUserPair for user 0: false
+12-02 16:02:04.222 D/PermissionCache(  558): checking android.permission.ACCESS_SURFACE_FLINGER for uid=2000 => granted (129 us)
+12-02 16:02:04.224 W/screencap( 7510): Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-02 16:02:04.224 W/BpBinder( 7510): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-02 16:02:04.224 W/ProcessState( 7510): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-02 16:02:04.226 E/HwcComposer(  558): getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+12-02 16:02:04.226 E/HWComposer(  558): getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+12-02 16:02:04.274 I/servicemanager(    0): Caller(pid=7510,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 16:02:04.275 I/servicemanager(    0): Caller(pid=7510,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 16:02:04.276 I/servicemanager(    0): Caller(pid=7510,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+12-02 16:02:04.278 D/MediaCodecList( 7506): codecHandlesFormat: no format, so no extra checks
+12-02 16:02:04.292 D/CCodec  ( 7506): allocate(c2.android.avc.encoder)
+--------- beginning of system
+12-02 16:02:04.295 D/ActivityManager(  694): sync unfroze 1651 com.google.android.gms for 6
+12-02 16:02:04.295 D/ActivityManager(  694): sync unfroze 4018 com.google.android.adservices.api for 6
+12-02 16:02:04.303 W/ProcessStats(  694): Tracking association SourceState{523593b com.google.android.gms.persistent/10146 ImpBg #6156} whose proc state 6 is better than process ProcessState{74188da com.google.android.gms/10146 pkg=com.google.android.gms} proc state 14 (3 skipped)
+12-02 16:02:04.304 I/NetworkScheduler.Stats( 1422): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 2101 [CONTEXT service_id=218 ]
+12-02 16:02:04.307 I/ApexCodecsLazy( 7506): Failed to load libcom.android.media.swcodec.apexcodecs.so: dlopen failed: library "libcom.android.media.swcodec.apexcodecs.so" not found
+12-02 16:02:04.307 I/Codec2Client( 7506): Available Codec2 services: "default" "software"
+12-02 16:02:04.311 I/NetworkScheduler.Stats( 1422): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 45 uptime_millis: 45 exec_start_elapsed_seconds: 2101 [CONTEXT service_id=218 ]
+12-02 16:02:04.325 I/netd    (  483): tetherGetStats() -> {[]} <2.73ms>
+12-02 16:02:04.327 I/CCodec  ( 7506): setting up 'default' as default (vendor) store
+12-02 16:02:04.402 I/mediaswcodec(  639): missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-02 16:02:04.402 I/mediaswcodec(  639): missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-02 16:02:04.403 I/mediaswcodec(  639): missing struct descriptor #Param::CoreIndex(--004) for field values of struct #Param::CoreIndex(F-12004)
+12-02 16:02:04.403 I/mediaswcodec(  639): missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+12-02 16:02:04.414 I/CCodec  ( 7506): Created component [c2.android.avc.encoder] for [c2.android.avc.encoder]
+12-02 16:02:04.415 D/CCodecConfig( 7506): read media type: video/avc
+12-02 16:02:04.416 D/ReflectedParamUpdater( 7506): extent() != 1 for single value type: algo.buffers.max-count.values
+12-02 16:02:04.416 D/ReflectedParamUpdater( 7506): extent() != 1 for single value type: output.subscribed-indices.values
+12-02 16:02:04.416 D/ReflectedParamUpdater( 7506): extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-02 16:02:04.417 D/ReflectedParamUpdater( 7506): extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-02 16:02:04.417 D/ReflectedParamUpdater( 7506): extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-02 16:02:04.417 D/ReflectedParamUpdater( 7506): extent() != 1 for single value type: output.buffers.pool-ids.values
+12-02 16:02:04.417 D/ReflectedParamUpdater( 7506): extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-02 16:02:04.419 D/ReflectedParamUpdater( 7506): ignored struct field coding.gop.values
+12-02 16:02:04.419 D/ReflectedParamUpdater( 7506): ignored struct field coding.qp.values
+12-02 16:02:04.420 D/CCodecConfig( 7506): ignoring local param raw.color (0xc2001809) as it is already supported
+12-02 16:02:04.421 I/CCodecConfig( 7506): query failed after returning 13 values (BAD_INDEX)
+12-02 16:02:04.421 D/CCodecConfig( 7506): c2 config diff is Dict {
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 algo.bitrate-mode.value = 3
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::i32 coded.average-qp.value = 0
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 coded.bitrate.value = 64000
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::float coded.frame-rate.value = 1
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 coded.picture-type.value = 0
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 coded.pl.level = 20492
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 coded.pl.profile = 20481
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 coded.vui.color.matrix = 0
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 coded.vui.color.primaries = 0
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 coded.vui.color.range = 0
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 coded.vui.color.transfer = 0
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 coding.intra-refresh.mode = 0
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::float coding.intra-refresh.period = 0
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 coding.request-sync-frame.value = 0
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::i64 coding.sync-frame-interval.value = 1000000
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 input.delay.value = 0
+12-02 16:02:04.421 D/CCodecConfig( 7506):   string input.media-type.value = "video/raw"
+12-02 16:02:04.421 D/CCodecConfig( 7506):   string output.media-type.value = "video/avc"
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 raw.color.matrix = 0
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 raw.color.primaries = 0
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 raw.color.range = 0
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 raw.color.transfer = 0
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 raw.size.height = 16
+12-02 16:02:04.421 D/CCodecConfig( 7506):   c2::u32 raw.size.width = 16
+12-02 16:02:04.421 D/CCodecConfig( 7506): }
+12-02 16:02:04.421 W/ColorUtils( 7506): expected specified color aspects (0:0:0:0)
+12-02 16:02:04.425 E/MediaCodec( 7506): Media Quality Service not found.
+12-02 16:02:04.468 E/servicemanager(    0): VINTF HALs require names in the format type/instance (e.g. some.package.foo.IFoo/default) but got: media_quality
+12-02 16:02:04.444 D/CodecSeeding( 7506): Seed: codec c2.android.avc.encoder, mediatype video/avc, overrideable 1
+12-02 16:02:04.444 D/CodecProperties( 7506): setTuningValue(vq-target-bpp,0)
+12-02 16:02:04.444 D/CodecProperties( 7506): setTuningValue(vq-target-bpp-1080p,1.90)
+12-02 16:02:04.444 D/CodecProperties( 7506): setTuningValue(vq-target-bpp-720p,2.25)
+12-02 16:02:04.444 D/CodecProperties( 7506): setTuningValue(vq-target-bpp-540p,2.65)
+12-02 16:02:04.444 D/CodecProperties( 7506): setTuningValue(vq-target-bpp-480p,3.00)
+12-02 16:02:04.444 D/CodecProperties( 7506): setTuningValue(vq-target-bpp-320x240,0)
+12-02 16:02:04.444 D/CodecProperties( 7506): setTuningValue(vq-target-qpmax,-1)
+12-02 16:02:04.444 D/CodecProperties( 7506): setTuningValue(vq-target-qpmax-1080p,45)
+12-02 16:02:04.444 D/CodecProperties( 7506): setTuningValue(vq-target-qpmax-720p,43)
+12-02 16:02:04.444 D/CodecProperties( 7506): setTuningValue(vq-target-qpmax-540p,42)
+12-02 16:02:04.444 D/CodecProperties( 7506): setTuningValue(vq-target-qpmax-480p,38)
+12-02 16:02:04.444 D/CodecProperties( 7506): setTuningValue(vq-bitrate-phaseout,1.75)
+12-02 16:02:04.444 D/CodecProperties( 7506): setTuningValue(vq-boost-missing-qp,0.20)
+12-02 16:02:04.444 D/CodecProperties( 7506): setFeatureValue(intra-refresh,0)
+12-02 16:02:04.444 D/CodecProperties( 7506): setFeatureValue(qp-bounds,0)
+12-02 16:02:04.444 D/CodecProperties( 7506): setFeatureValue(_vq_eligible.device,1)
+12-02 16:02:04.444 D/CodecProperties( 7506): setFeatureValue(_quality.target,1)
+12-02 16:02:04.444 D/CodecSeeding( 7506): Seed: codec c2.android.avc.encoder, mediatype video/avc, overrideable 0
+12-02 16:02:04.445 D/VQApply ( 7506): minquality: 1080x2400 outside of shaping range
+12-02 16:02:04.445 D/MediaCodec( 7506): shapeMediaFormat: deltas(1): AMessage(what = 0x00000000) = {
+12-02 16:02:04.445 D/MediaCodec( 7506):     int32_t android._encoding-quality-level = 0
+12-02 16:02:04.445 D/MediaCodec( 7506):   }
+12-02 16:02:04.446 D/CCodec  ( 7506): [c2.android.avc.encoder] buffers are bound to CCodec for this session
+12-02 16:02:04.446 D/CCodecConfig( 7506): no c2 equivalents for color-format
+12-02 16:02:04.446 D/CCodecConfig( 7506): no c2 equivalents for max-bframes
+12-02 16:02:04.446 D/CCodecConfig( 7506): no c2 equivalents for flags
+12-02 16:02:04.446 D/CCodecConfig( 7506): no c2 equivalents for encoder
+12-02 16:02:04.447 D/CCodecConfig( 7506): c2 config diff is   c2::u32 coded.bitrate.value = 20000000
+12-02 16:02:04.447 D/CCodecConfig( 7506):   c2::float coded.frame-rate.value = 60
+12-02 16:02:04.447 D/CCodecConfig( 7506):   c2::i64 coding.sync-frame-interval.value = 10000000
+12-02 16:02:04.447 D/CCodecConfig( 7506):   c2::u32 raw.size.height = 2400
+12-02 16:02:04.447 D/CCodecConfig( 7506):   c2::u32 raw.size.width = 1080
+12-02 16:02:04.447 W/ColorUtils( 7506): expected specified color aspects (0:0:0:0)
+12-02 16:02:04.447 D/CCodec  ( 7506): encoding statistics level = 0
+12-02 16:02:04.447 D/CCodec  ( 7506): setup formats input: AMessage(what = 0x00000000) = {
+12-02 16:02:04.447 D/CCodec  ( 7506):   Rect crop(0, 0, 1079, 2399)
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t color-standard = 0
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t color-range = 0
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t color-transfer = 0
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t frame-rate = 60
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t height = 2400
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t intra-refresh-period = 0
+12-02 16:02:04.447 D/CCodec  ( 7506):   string mime = "video/raw"
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t video-qp-average = 0
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t width = 1080
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t android._dataspace = 0
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t using-sw-read-often = 1
+12-02 16:02:04.447 D/CCodec  ( 7506):   int64_t android._C2MemoryUsage = 1
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t color-format = 2130708361
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t android._color-format = 2130708361
+12-02 16:02:04.447 D/CCodec  ( 7506): }
+12-02 16:02:04.447 D/CCodec  ( 7506): setup formats output: AMessage(what = 0x00000000) = {
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t bitrate = 20000000
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t bitrate-mode = 1
+12-02 16:02:04.447 D/CCodec  ( 7506):   Rect crop(0, 0, 1079, 2399)
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t color-standard = 0
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t color-range = 0
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t color-transfer = 0
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t frame-rate = 60
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t height = 2400
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t intra-refresh-period = 0
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t level = 4096
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t max-bitrate = 20000000
+12-02 16:02:04.447 D/CCodec  ( 7506):   string mime = "video/avc"
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t profile = 65536
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t video-qp-average = 0
+12-02 16:02:04.447 D/CCodec  ( 7506):   int32_t width = 1080
+12-02 16:02:04.447 D/CCodec  ( 7506): }
+12-02 16:02:04.447 I/CCodecConfig( 7506): query failed after returning 14 values (BAD_INDEX)
+12-02 16:02:04.447 D/CCodecConfig( 7506): c2 config diff is   c2::u32 coded.pl.level = 20494
+12-02 16:02:04.447 W/ColorUtils( 7506): expected specified color aspects (0:0:0:0)
+12-02 16:02:04.447 E/screenrecord( 7506): Failed to query component interface for required system resources: 6
+12-02 16:02:04.448 D/CCodec  ( 7506): hidl based PersistentSurface created
+12-02 16:02:04.449 D/CCodec  ( 7506): input format changed to AMessage(what = 0x00000000) = {
+12-02 16:02:04.449 D/CCodec  ( 7506):   Rect crop(0, 0, 1079, 2399)
+12-02 16:02:04.449 D/CCodec  ( 7506):   int32_t color-standard = 1
+12-02 16:02:04.449 D/CCodec  ( 7506):   int32_t color-range = 2
+12-02 16:02:04.449 D/CCodec  ( 7506):   int32_t color-transfer = 3
+12-02 16:02:04.449 D/CCodec  ( 7506):   int32_t frame-rate = 60
+12-02 16:02:04.449 D/CCodec  ( 7506):   int32_t height = 2400
+12-02 16:02:04.449 D/CCodec  ( 7506):   int32_t intra-refresh-period = 0
+12-02 16:02:04.449 D/CCodec  ( 7506):   string mime = "video/raw"
+12-02 16:02:04.449 D/CCodec  ( 7506):   int32_t video-qp-average = 0
+12-02 16:02:04.449 D/CCodec  ( 7506):   int32_t width = 1080
+12-02 16:02:04.449 D/CCodec  ( 7506):   int32_t android._dataspace = 260
+12-02 16:02:04.449 D/CCodec  ( 7506):   int32_t using-sw-read-often = 1
+12-02 16:02:04.449 D/CCodec  ( 7506):   int64_t android._C2MemoryUsage = 1
+12-02 16:02:04.449 D/CCodec  ( 7506):   int32_t color-format = 2130708361
+12-02 16:02:04.449 D/CCodec  ( 7506):   int32_t android._color-format = 2130708361
+12-02 16:02:04.449 D/CCodec  ( 7506): }
+12-02 16:02:04.450 D/GraphicBufferSource( 7506): setting dataspace: 0x104, acquired=0
+12-02 16:02:04.450 D/CCodec  ( 7506): ISConfig not changed
+12-02 16:02:04.451 W/Codec2Client( 7506): query -- param skipped: index = 1342179345.
+12-02 16:02:04.451 W/Codec2Client( 7506): query -- param skipped: index = 2415921170.
+12-02 16:02:04.451 D/CCodecBufferChannel( 7506): [c2.android.avc.encoder#405] Using basic input block pool with poolID 1 => got 1 - OK (0)
+12-02 16:02:04.451 D/C2Store ( 7506): Using DMABUF Heaps
+12-02 16:02:04.458 D/BufferPoolAccessor2.0( 1093): bufferpool2 0x729d29fbbf38 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 7/36 (fetch/transfer)
+12-02 16:02:04.458 D/BufferPoolAccessor2.0( 1093): Destruction - bufferpool2 0x729d29fbbf38 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 36, 81% unfetched
+12-02 16:02:04.458 D/BufferPoolAccessor2.0(  694): bufferpool2 0x729d2a013f88 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/24 (fetch/transfer)
+12-02 16:02:04.458 D/BufferPoolAccessor2.0(  694): Destruction - bufferpool2 0x729d2a013f88 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 24, 79% unfetched
+12-02 16:02:04.459 D/BufferPoolAccessor2.0(  694): bufferpool2 0x729d2a011f28 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 7/34 (fetch/transfer)
+12-02 16:02:04.459 D/BufferPoolAccessor2.0(  694): Destruction - bufferpool2 0x729d2a011f28 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 34, 79% unfetched
+12-02 16:02:04.459 D/BufferPoolAccessor2.0(  694): bufferpool2 0x729d2a03e9b8 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/34 (fetch/transfer)
+12-02 16:02:04.459 D/BufferPoolAccessor2.0( 1093): bufferpool2 0x729d29fbbce8 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/38 (fetch/transfer)
+12-02 16:02:04.459 D/BufferPoolAccessor2.0(  694): Destruction - bufferpool2 0x729d2a03e9b8 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 34, 82% unfetched
+12-02 16:02:04.459 D/BufferPoolAccessor2.0( 1093): Destruction - bufferpool2 0x729d29fbbce8 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 38, 87% unfetched
+12-02 16:02:04.460 D/BufferPoolAccessor2.0( 1093): bufferpool2 0x729d29fb79d8 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/18 (fetch/transfer)
+12-02 16:02:04.460 D/BufferPoolAccessor2.0( 1093): Destruction - bufferpool2 0x729d29fb79d8 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 18, 72% unfetched
+12-02 16:02:04.460 I/CCodecBufferChannel( 7506): [c2.android.avc.encoder#405] Created output block pool with allocatorID 16 => poolID 35 - OK
+12-02 16:02:04.460 D/CCodecBufferChannel( 7506): [c2.android.avc.encoder#405] Configured output block pool ids 35 => OK
+12-02 16:02:04.460 D/BufferPoolAccessor2.0(  694): bufferpool2 0x729d29ffe258 : 0(0 size) total buffers - 0(0 size) used buffers - 1/7 (recycle/alloc) - 6/24 (fetch/transfer)
+12-02 16:02:04.460 D/BufferPoolAccessor2.0(  694): Destruction - bufferpool2 0x729d29ffe258 cached: 0/0M, 0/0% in use; allocs: 7, 14% recycled; transfers: 24, 75% unfetched
+12-02 16:02:04.461 D/BufferPoolAccessor2.0(  694): bufferpool2 0x729d2a014428 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 5/18 (fetch/transfer)
+12-02 16:02:04.461 D/BufferPoolAccessor2.0(  694): Destruction - bufferpool2 0x729d2a014428 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 18, 72% unfetched
+12-02 16:02:04.461 D/BufferPoolAccessor2.0(  694): bufferpool2 0x729d2a015b48 : 0(0 size) total buffers - 0(0 size) used buffers - 2/7 (recycle/alloc) - 12/26 (fetch/transfer)
+12-02 16:02:04.461 D/BufferPoolAccessor2.0(  694): Destruction - bufferpool2 0x729d2a015b48 cached: 0/0M, 0/0% in use; allocs: 7, 29% recycled; transfers: 26, 54% unfetched
+12-02 16:02:04.462 W/ResourceManagerServiceUtils(  634): Ignoring request to add new resource entry with value <= 0
+12-02 16:02:04.464 D/SurfaceFlinger(  558): Creating virtual display: ScreenRecorder
+12-02 16:02:04.467 W/ServiceManagerCppClient(  558): Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=2000 pid=7506
+12-02 16:02:04.467 D/PermissionCache(  558): checking android.permission.ROTATE_SURFACE_FLINGER for uid=2000 => denied (190 us)
+12-02 16:02:04.467 D/PermissionCache(  558): checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=2000 => granted (70 us)
+12-02 16:02:04.469 W/MediaProvider( 1683): Ignoring param:deletedata post U for external apps
+12-02 16:02:04.483 I/MediaProvider( 1683): Deleted 0 0 0 1 0 0 0 items on external_primary due to com.android.shell
+12-02 16:02:04.484 D/SurfaceFlinger(  558): processDisplayAdded: Optimizing thread scheduling: optimizeForPerformance
+12-02 16:02:04.538 I/servicemanager(    0): Caller(pid=7506,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 16:02:04.540 I/servicemanager(    0): Caller(pid=7506,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 16:02:04.498 W/MediaProvider( 1683): isAppCloneUserPair for user 0: false
+12-02 16:02:04.540 I/servicemanager(    0): Caller(pid=7506,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+12-02 16:02:04.537 I/UriTaskContentObserver( 1422): Throttling content uri change event for content://media/external/file/19 [CONTEXT service_id=218 ]
+12-02 16:02:04.542 D/GraphicBufferSource( 7506): got buffer with new dataSpace 0x104
+12-02 16:02:04.542 D/C2NodeImpl( 7506): dataspace changed to 0x104 pixel format: 0x1
+12-02 16:02:04.542 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=239: unexpected standardMetadataType=21
+12-02 16:02:04.546 D/MPEG4Writer( 7506): PreAllocation enabled
+12-02 16:02:04.546 D/SimpleC2Component(  639): Using output block pool with poolID 35 => got 35 - 0
+12-02 16:02:04.547 D/SimpleC2Component(  639): applied 2 configUpdates => BAD_INDEX (6)
+12-02 16:02:04.547 D/C2SoftAvcEnc(  639): Params width 1080 height 2400 level 50 colorFormat 0 bframes 0
+12-02 16:02:04.558 I/flutter ( 7077): 2026-12-02T22:02:04.557814Z [INFO] [Dio] →[57bb20] GET /api/auth/oidc/config
+12-02 16:02:04.558 I/flutter ( 7077): headers: {X-Anchor-Protocol: 4}
+12-02 16:02:04.586 I/flutter ( 7077): 2026-12-02T22:02:04.584327Z [INFO] [Dio] ←[57bb20] GET /api/auth/oidc/config 200 (27ms, 131B)
+12-02 16:02:04.586 I/flutter ( 7077): body: {"enabled":true,"providerName":"Mock","issuerUrl":"http://192.168.1.215:8443","clientId":"mock-client","disableInternalAuth":false}
+12-02 16:02:04.591 I/WifiService(  694): isFeatureSupported uid=1000 returns [WIFI_FEATURE_INFRA, WIFI_FEATURE_P2P, WIFI_FEATURE_MOBILE_HOTSPOT, WIFI_FEATURE_WPA3_SAE, WIFI_FEATURE_WPA3_SUITE_B, WIFI_FEATURE_OWE, WIFI_FEATURE_DPP, WIFI_FEATURE_AP_RAND_MAC, WIFI_FEATURE_MBO, WIFI_FEATURE_FILS_SHA256, WIFI_FEATURE_FILS_SHA384, WIFI_FEATURE_SAE_PK, WIFI_FEATURE_DPP_ENROLLEE_RESPONDER, WIFI_FEATURE_PASSPOINT_TERMS_AND_CONDITIONS, WIFI_FEATURE_WFD_R2, WIFI_FEATURE_DECORATED_IDENTITY, WIFI_FEATURE_TRUST_ON_FIRST_USE, WIFI_FEATURE_SET_TLS_MINIMUM_VERSION, WIFI_FEATURE_TLS_V1_3, WIFI_FEATURE_WEP, WIFI_FEATURE_WPA_PERSONAL]
+12-02 16:02:04.608 D/WM-SystemJobScheduler( 1683): Scheduling work ID c52421bd-bc93-4cc9-a12a-3345432ee2f3Job ID 3
+12-02 16:02:04.622 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=240: unexpected standardMetadataType=21
+--------- beginning of crash
+12-02 16:02:04.637 E/AndroidRuntime( 7077): FATAL EXCEPTION: AsyncTask #1
+12-02 16:02:04.637 E/AndroidRuntime( 7077): Process: com.zhfahim.anchor.debug, PID: 7077
+12-02 16:02:04.637 E/AndroidRuntime( 7077): java.lang.RuntimeException: An error occurred while executing doInBackground()
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at android.os.AsyncTask$4.done(AsyncTask.java:415)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at java.util.concurrent.FutureTask.finishCompletion(FutureTask.java:434)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at java.util.concurrent.FutureTask.setException(FutureTask.java:303)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at java.util.concurrent.FutureTask.run(FutureTask.java:322)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at android.os.AsyncTask$SerialExecutor$1.run(AsyncTask.java:305)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at java.lang.Thread.run(Thread.java:1119)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): Caused by: java.lang.IllegalArgumentException: only https connections are permitted
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at net.openid.appauth.Preconditions.checkArgument(Preconditions.java:116)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at net.openid.appauth.connectivity.DefaultConnectionBuilder.openConnection(DefaultConnectionBuilder.java:51)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at net.openid.appauth.AuthorizationServiceConfiguration$ConfigurationRetrievalAsyncTask.doInBackground(AuthorizationServiceConfiguration.java:380)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at net.openid.appauth.AuthorizationServiceConfiguration$ConfigurationRetrievalAsyncTask.doInBackground(AuthorizationServiceConfiguration.java:358)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+12-02 16:02:04.637 E/AndroidRuntime( 7077): 	... 4 more
+12-02 16:02:04.643 D/WM-GreedyScheduler( 1683): Ignoring {WorkSpec: 442520f5-5aff-4259-97f4-a5fee2a0c074}. Requires device idle.
+12-02 16:02:04.643 D/WM-GreedyScheduler( 1683): Ignoring {WorkSpec: bf5b88a4-3dc5-4a77-b23b-d0dbd5e9cecb}. Requires device idle.
+12-02 16:02:04.696 I/servicemanager(    0): Caller(pid=639,uid=1046,sid=u:r:mediaswcodec:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 16:02:04.701 I/servicemanager(    0): Caller(pid=639,uid=1046,sid=u:r:mediaswcodec:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 16:02:04.703 I/servicemanager(    0): Caller(pid=639,uid=1046,sid=u:r:mediaswcodec:s0) Found mapper/ranchu in device VINTF manifest.
+12-02 16:02:04.697 I/DropBoxManagerService(  694): add tag=data_app_crash isTagEnabled=true flags=0x2
+12-02 16:02:04.705 W/ActivityTaskManager(  694):   Force finishing activity com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity
+12-02 16:02:04.712 V/WindowManagerShell( 1093): Transition requested (#12): android.os.BinderProxy@6297b03 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity } baseActivity=ComponentInfo{com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity} topActivity=ComponentInfo{com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity} origActivity=null realActivity=ComponentInfo{com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity} numActivities=1 lastActiveTime=1954218 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@a767a80} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{cc558b9 com.zhfahim.anchor.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(276, 696 - 805, 1776) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 16, debugId = 12 }
+12-02 16:02:04.729 I/BpBinder(  558): onLastStrongRef automatically unlinking death recipients: 
+12-02 16:02:04.732 I/Process ( 7077): Sending signal. PID: 7077 SIG: 9
+12-02 16:02:04.738 I/DisplayDeviceRepository(  694): Display device changed render timings: "Built-in Screen", renderFrameRate=60.000004, presentationDeadlineNanos=16666666, appVsyncOffsetNanos=1000000, frameRateOverrides=[]
+12-02 16:02:04.743 I/BpBinder(  558): onLastStrongRef automatically unlinking death recipients: 
+12-02 16:02:04.792 D/CCodecConfig( 7506): c2 config diff is   Buffer coded.init-data.value = {
+12-02 16:02:04.792 D/CCodecConfig( 7506):     00000000:  00 00 00 01 67 42 c0 32  8d 68 04 40 12 de 5e 42  ....gB.2.h.@..^B
+12-02 16:02:04.792 D/CCodecConfig( 7506):     00000010:  02 02 02 0f 08 84 6a 00  00 00 01 68 ce 01 a8 35  ......j....h...5
+12-02 16:02:04.792 D/CCodecConfig( 7506):     00000020:  c8                                                .
+12-02 16:02:04.792 D/CCodecConfig( 7506):   }
+12-02 16:02:04.801 D/MPEG4Writer( 7506): fpathconf _PC_FILESIZEBITS:64
+12-02 16:02:04.801 D/MPEG4Writer( 7506): File size limit set to 4503599627370495 bytes implicitly
+12-02 16:02:04.802 D/MPEG4Writer( 7506): MP4WtrCtrlHlpLooper Started
+12-02 16:02:04.802 I/MPEG4Writer( 7506): limits: 4503599627370495/0 bytes/us, bit rate: -1 bps and the estimated moov size 3192 bytes
+12-02 16:02:04.809 I/MPEG4Writer( 7506): setStartTimestampUs: 2101740715
+12-02 16:02:04.809 I/MPEG4Writer( 7506): Earliest track starting time: 2101740715
+12-02 16:02:04.857 D/ConnectivityService(  694): releasing NetworkRequest [ REQUEST id=228, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: com.zhfahim.anchor.debug UnderlyingNetworks: Null] ] (release request)
+12-02 16:02:04.899 I/binder  (    0): undelivered transaction 521858, process died.
+12-02 16:02:04.859 I/WindowManager(  694): WIN DEATH: Window{f9725d8 u0 com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity}
+12-02 16:02:04.859 I/ActivityManager(  694): Process com.zhfahim.anchor.debug (pid 7077) has died: fg  TOP 
+12-02 16:02:04.861 I/ImeTracker(  694): com.zhfahim.anchor.debug:df814f49: onRequestHide at ORIGIN_SERVER reason HIDE_REMOVE_CLIENT fromUser false
+12-02 16:02:04.861 I/ImeTracker(  694): com.zhfahim.anchor.debug:df814f49: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-02 16:02:04.872 I/libprocessgroup(  694): Removed cgroup /sys/fs/cgroup/apps/uid_10216/pid_7077
+12-02 16:02:04.875 I/adbd    (  564): Remote process closed the socket (on MSG_PEEK)
+12-02 16:02:04.876 I/Zygote  (  486): Process 7077 exited due to signal 9 (Killed)
+12-02 16:02:04.895 W/ActivityManager(  694): setHasOverlayUi called on unknown pid: 7077
+12-02 16:02:04.896 D/ViewRootImpl( 1363): Skipping stats log for color mode
+12-02 16:02:04.898 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=239: unexpected standardMetadataType=21
+12-02 16:02:04.905 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:02:04.914 D/StatsLog( 1363): LAUNCHER_ONRESUME
+12-02 16:02:04.915 I/AppWidgetServiceImpl(  694): startListening() 0
+12-02 16:02:04.919 D/NexusLauncherModelDelegate( 1363): notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-02 16:02:04.922 D/WindowManagerShell( 1093): setLauncherKeepClearAreaHeight: visible=true, height=527
+12-02 16:02:04.923 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:02:04.923 D/BackgroundInstallControlService(  694): Package event received: 0
+12-02 16:02:04.929 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 16:02:04.932 D/QuickstepModelDelegate( 1363): notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-02 16:02:04.955 D/BaseDepthController( 1363): setSurface:
+12-02 16:02:04.955 D/BaseDepthController( 1363): 	mWaitingOnSurfaceValidity: false
+12-02 16:02:04.955 D/BaseDepthController( 1363): 	mBaseSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0x4e84247
+12-02 16:02:04.957 I/AiAiEcho( 1692): Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-02 16:02:04.957 I/AiAiEcho( 1692): EchoTargets: 
+12-02 16:02:04.957 I/AiAiEcho( 1692): Filtered by AiAi flag check: 
+12-02 16:02:04.957 I/AiAiEcho( 1692): [CONTEXT ratelimit_period="10 SECONDS" ]
+12-02 16:02:04.957 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 16:02:04.957 D/InetDiagMessage(  694): Destroyed live tcp sockets for uids={10216} in 29ms
+12-02 16:02:04.957 I/AiAiEcho( 1692): #remoteViewsTwiddler: feature disabled.
+12-02 16:02:04.958 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 16:02:04.958 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 16:02:04.958 D/InetDiagMessage(  694): Destroyed live tcp sockets for uids={20216} in 0ms
+12-02 16:02:04.959 W/ActivityTaskManager(  694): Unable to send transaction to client proc com.zhfahim.anchor.debug: no app thread
+12-02 16:02:04.963 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=240: unexpected standardMetadataType=21
+12-02 16:02:04.971 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=242: unexpected standardMetadataType=21
+12-02 16:02:04.983 I/AiAiEcho( 1692): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-02 16:02:05.018 I/NotificationListener( 1363): Handling notification state refresh for com.android.shell#0
+12-02 16:02:05.021 D/SsBaseTemplateCard( 1363): No text view can be set up
+12-02 16:02:05.021 D/SsBaseTemplateCard( 1363): Passed-in item info is null
+12-02 16:02:05.021 D/SsBaseTemplateCard( 1363): Passed-in item info is null
+12-02 16:02:05.021 D/SsBaseTemplateCard( 1363): Passed-in item info is null
+12-02 16:02:05.021 I/SsBaseTemplateCard( 1363): Secondary card pane is null
+12-02 16:02:05.117 V/WindowManagerShell( 1093): onTransitionReady(transaction=2980707304173)
+12-02 16:02:05.117 V/WindowManagerShell( 1093): onTransitionReady (#12) android.os.BinderProxy@6297b03: {id=12 t=CLOSE f=0x10 trk=0 r=[0@Point(0, 0)] c=[
+12-02 16:02:05.117 V/WindowManagerShell( 1093):         {m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x92554fe sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+12-02 16:02:05.117 V/WindowManagerShell( 1093):         {m=CLOSE f=NONE leash=Surface(name=Task=8)/@0xf3ec45f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+12-02 16:02:05.117 V/WindowManagerShell( 1093):         {m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{3d9823a showWhenLocked=false})/@0xe08beac sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}
+12-02 16:02:05.117 V/WindowManagerShell( 1093):     ]}
+12-02 16:02:05.119 V/WindowManagerShell( 1093): Playing animation for (#12) android.os.BinderProxy@6297b03@0
+12-02 16:02:05.119 V/ShellRecents( 1093): RecentsTransitionHandler.startAnimation: no controller found
+12-02 16:02:05.126 V/WindowManagerShell( 1093): Transition doesn't have explicit remote, search filters for match for {id=12 t=CLOSE f=0x10 trk=0 r=[0@Point(0, 0)] c=[{m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x92554fe sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=CLOSE f=NONE leash=Surface(name=Task=8)/@0xf3ec45f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{3d9823a showWhenLocked=false})/@0xe08beac sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}]}
+12-02 16:02:05.126 V/WindowManagerShell( 1093):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@5dd64ea windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@aff73db, appThread = android.app.IApplicationThread$Stub$Proxy@a733e78, debugName = overlayBackTransition }}
+12-02 16:02:05.126 V/WindowManagerShell( 1093):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@8ea5951, appThread = android.app.IApplicationThread$Stub$Proxy@8a4e5b6, debugName = LauncherToDream }}
+12-02 16:02:05.126 V/WindowManagerShell( 1093):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@cf772b7, appThread = android.app.IApplicationThread$Stub$Proxy@ad9ca24, debugName = QuickstepLaunchHome }}
+12-02 16:02:05.128 D/RemoteTransitionHandler( 1093): Found filterPair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@cf772b7, appThread = android.app.IApplicationThread$Stub$Proxy@ad9ca24, debugName = QuickstepLaunchHome }}
+12-02 16:02:05.128 V/WindowManagerShell( 1093):  Delegate animation for (#12) to RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@cf772b7, appThread = android.app.IApplicationThread$Stub$Proxy@ad9ca24, debugName = QuickstepLaunchHome }
+12-02 16:02:05.128 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=246: unexpected standardMetadataType=21
+12-02 16:02:05.147 V/WindowManager(  694): Sent Transition (#12) createdAt=12-02 16:02:04.705 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity } baseActivity=ComponentInfo{com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity} topActivity=ComponentInfo{com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity} origActivity=null realActivity=ComponentInfo{com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity} numActivities=1 lastActiveTime=1954218 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{99c5a5f Task{7311fd9 #8 type=standard A=10216:com.zhfahim.anchor.debug}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{f959cac com.zhfahim.anchor.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(276, 696 - 805, 1776) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 16, debugId = 12 }
+12-02 16:02:05.147 V/WindowManager(  694):     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-02 16:02:05.147 V/WindowManager(  694):     info={id=12 t=CLOSE f=0x10 trk=0 r=[0@Point(0, 0)] c=[
+12-02 16:02:05.147 V/WindowManager(  694):         {WCT{RemoteToken{172ea24 Task{afaa707 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x9f7db3d sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+12-02 16:02:05.147 V/WindowManager(  694):         {WCT{RemoteToken{99c5a5f Task{7311fd9 #8 type=standard A=10216:com.zhfahim.anchor.debug}}} m=CLOSE f=NONE leash=Surface(name=Task=8)/@0x6517880 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+12-02 16:02:05.147 V/WindowManager(  694):         {m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{3d9823a showWhenLocked=false})/@0x6331745 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}
+12-02 16:02:05.147 V/WindowManager(  694):     ]}
+12-02 16:02:05.152 V/WindowManagerShell( 1093):  animated by com.android.wm.shell.transition.RemoteTransitionHandler@f425e91
+12-02 16:02:05.153 W/Looper  ( 1093): Slow dispatch took 36ms wmshell.main app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@98c65f1 m=0
+12-02 16:02:05.164 D/StateManager( 1363): createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-02 16:02:05.164 D/StateManager( 1363): 	at com.android.quickstep.util.ScalingWorkspaceRevealAnim.<init>(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:39)
+12-02 16:02:05.164 D/StateManager( 1363): 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:168)
+12-02 16:02:05.164 D/StateManager( 1363): 	at com.android.launcher3.QuickstepTransitionManager$WallpaperOpenLauncherAnimationRunner.onAnimationStart(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:17)
+12-02 16:02:05.170 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.171 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.172 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.181 D/b/311077782( 1363): LauncherAnimationRunner.setAnimation
+12-02 16:02:05.183 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=239: unexpected standardMetadataType=21
+12-02 16:02:05.217 I/s.nexuslauncher( 1363): AssetManager2(0x729cca00ee18) locale list changing from [] to [en-US]
+12-02 16:02:05.241 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=247: unexpected standardMetadataType=21
+12-02 16:02:05.306 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=248: unexpected standardMetadataType=21
+12-02 16:02:05.348 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=249: unexpected standardMetadataType=21
+12-02 16:02:05.378 D/PermissionCache(  558): checking android.permission.WAKEUP_SURFACE_FLINGER for uid=10182 => granted (3803 us)
+12-02 16:02:05.386 I/BpBinder(  558): onLastStrongRef automatically unlinking death recipients: 
+12-02 16:02:05.391 I/ImeTracker(  694): com.google.android.apps.nexuslauncher:bbc0db15: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-02 16:02:05.396 I/GoogleInputMethodService( 1580): GoogleInputMethodService.onFinishInput():2043 
+12-02 16:02:05.398 I/Module  ( 1580): DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-02 16:02:05.399 I/GoogleInputMethodService( 1580): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-02 16:02:05.401 I/Module  ( 1580): DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-02 16:02:05.402 I/ImeTracker(  694): system_server:4fb51bd1: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-02 16:02:05.402 I/ImeTracker(  694): system_server:4fb51bd1: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-02 16:02:05.403 W/PackageConfigPersister(  694): App-specific configuration not found for packageName: com.google.android.apps.nexuslauncher and userId: 0
+12-02 16:02:05.593 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=250: unexpected standardMetadataType=21
+12-02 16:02:05.598 W/ActivityTaskManager(  694): Unable to send transaction to client proc com.zhfahim.anchor.debug: no app thread
+12-02 16:02:05.635 D/InsetsController( 1363): hide(ime(), fromIme=false)
+12-02 16:02:05.635 I/ImeTracker( 1363): com.google.android.apps.nexuslauncher:bbc0db15: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-02 16:02:05.670 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.689 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:05.807 W/System  ( 1422): A resource failed to call close. 
+12-02 16:02:05.926 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=240: unexpected standardMetadataType=21
+12-02 16:02:06.069 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=242: unexpected standardMetadataType=21
+12-02 16:02:06.129 D/WM-DelayedWorkTracker( 1683): Scheduling work c52421bd-bc93-4cc9-a12a-3345432ee2f3
+12-02 16:02:06.148 D/WM-GreedyScheduler( 1683): Starting tracking for c52421bd-bc93-4cc9-a12a-3345432ee2f3
+12-02 16:02:06.171 D/WM-ConstraintTracker( 1683): BatteryNotLowTracker: initial state = true
+12-02 16:02:06.171 D/WM-BrdcstRcvrCnstrntTrc( 1683): BatteryNotLowTracker: registering receiver
+12-02 16:02:06.175 D/WM-GreedyScheduler( 1683): Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=c52421bd-bc93-4cc9-a12a-3345432ee2f3, generation=0)
+12-02 16:02:06.179 D/WM-Processor( 1683): Processor: processing WorkGenerationalId(workSpecId=c52421bd-bc93-4cc9-a12a-3345432ee2f3, generation=0)
+12-02 16:02:06.196 D/WM-WorkerWrapper( 1683): Starting work for com.android.providers.media.photopicker.sync.ProactiveSyncWorker
+12-02 16:02:06.214 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=246: unexpected standardMetadataType=21
+12-02 16:02:06.221 W/FuseDaemon( 1683): Suspending all threads took: 25.180ms
+12-02 16:02:06.259 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=239: unexpected standardMetadataType=21
+12-02 16:02:06.269 I/PSyncWorker( 1683): Starting proactive picker sync from sync source: 1
+12-02 16:02:06.272 I/PickerSyncTracker( 1683): Created new sync future java.util.concurrent.CompletableFuture@7eb78e5[Not completed, 1 dependents]. Future map: {c52421bd-bc93-4cc9-a12a-3345432ee2f3=java.util.concurrent.CompletableFuture@7eb78e5[Not completed, 1 dependents]}
+12-02 16:02:06.280 D/PickerSyncController( 1683): syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+12-02 16:02:06.281 D/PickerSyncController( 1683): getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+12-02 16:02:06.295 D/ScalingWorkspaceRevealAnim( 1363): alpha of workspace at the end of animation: 1.0
+12-02 16:02:06.298 V/WindowManagerShell( 1093): Transition animation finished (aborted=false), notifying core (#12) android.os.BinderProxy@6297b03@0
+12-02 16:02:06.299 D/WM-SystemJobService( 1683): onStartJob for WorkGenerationalId(workSpecId=c52421bd-bc93-4cc9-a12a-3345432ee2f3, generation=0)
+12-02 16:02:06.301 D/WM-Processor( 1683): Work WorkGenerationalId(workSpecId=c52421bd-bc93-4cc9-a12a-3345432ee2f3, generation=0) is already enqueued for processing
+12-02 16:02:06.343 I/binder  (    0): 1843:694 cannot find target node
+12-02 16:02:06.344 I/binder  (    0): 694:1843 transaction async to 0:0 failed 522949/29189/-22, size 64-0 line 3348
+12-02 16:02:06.306 E/IPCThreadState(  694): Binder transaction failure. id: 522949, BR_*: 29189, error: -22 (Invalid argument)
+12-02 16:02:06.318 W/ActivityManager(  694): pid 694 system sent binder code 7 with flags 1 to frozen apps and got error -32
+12-02 16:02:06.324 D/CompatChangeReporter(  694): Compat change id reported: 343977174; UID 10190; state: ENABLED
+12-02 16:02:06.324 V/WindowManager(  694): Finish Transition (#12): created at 12-02 16:02:04.705 collect-started=0.95ms request-sent=3.527ms started=19.13ms ready=186.815ms sent=314.23ms commit=152.591ms finished=1593.455ms
+12-02 16:02:06.336 W/WindowManager(  694): Exception thrown during dispatchAppVisibility Window{f9725d8 u0 com.zhfahim.anchor.debug/com.zhfahim.anchor.MainActivity EXITING}
+12-02 16:02:06.336 W/WindowManager(  694): android.os.DeadObjectException
+12-02 16:02:06.336 W/WindowManager(  694): 	at android.os.BinderProxy.transactNative(Native Method)
+12-02 16:02:06.336 W/WindowManager(  694): 	at android.os.BinderProxy.transact(BinderProxy.java:592)
+12-02 16:02:06.336 W/WindowManager(  694): 	at android.view.IWindow$Stub$Proxy.dispatchAppVisibility(IWindow.java:557)
+12-02 16:02:06.336 W/WindowManager(  694): 	at com.android.server.wm.WindowState.sendAppVisibilityToClients(WindowState.java:3151)
+12-02 16:02:06.336 W/WindowManager(  694): 	at com.android.server.wm.WindowContainer.sendAppVisibilityToClients(WindowContainer.java:1311)
+12-02 16:02:06.336 W/WindowManager(  694): 	at com.android.server.wm.WindowToken.setClientVisible(WindowToken.java:389)
+12-02 16:02:06.336 W/WindowManager(  694): 	at com.android.server.wm.ActivityRecord.setClientVisible(ActivityRecord.java:6650)
+12-02 16:02:06.336 W/WindowManager(  694): 	at com.android.server.wm.ActivityRecord.commitVisibility(ActivityRecord.java:5561)
+12-02 16:02:06.336 W/WindowManager(  694): 	at com.android.server.wm.Transition.finishTransition(Transition.java:1391)
+12-02 16:02:06.336 W/WindowManager(  694): 	at com.android.server.wm.TransitionController.finishTransition(TransitionController.java:1029)
+12-02 16:02:06.336 W/WindowManager(  694): 	at com.android.server.wm.WindowOrganizerController.finishTransition(WindowOrganizerController.java:496)
+12-02 16:02:06.336 W/WindowManager(  694): 	at android.window.IWindowOrganizerController$Stub.onTransact(IWindowOrganizerController.java:261)
+12-02 16:02:06.336 W/WindowManager(  694): 	at com.android.server.wm.WindowOrganizerController.onTransact(WindowOrganizerController.java:223)
+12-02 16:02:06.336 W/WindowManager(  694): 	at android.os.Binder.execTransactInternal(Binder.java:1426)
+12-02 16:02:06.336 W/WindowManager(  694): 	at android.os.Binder.execTransact(Binder.java:1365)
+12-02 16:02:06.336 W/Process (  694): Unable to open /proc/7077/status
+12-02 16:02:06.345 V/WindowManagerShell( 1093): Track 0 became idle
+12-02 16:02:06.350 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=247: unexpected standardMetadataType=21
+12-02 16:02:06.353 D/PickerSyncController( 1683):    Latest ID/Gen=d42b09cca9e1f392:external_primary/11
+12-02 16:02:06.353 D/PickerSyncController( 1683):    Cached ID/Gen=null/-1
+12-02 16:02:06.354 D/PickerSyncController( 1683):    RESULT=SyncRequestParams{type=MEDIA_FULL_WITH_RESET, gen=0, latest=Bundle[{last_media_sync_generation=11, media_collection_id=d42b09cca9e1f392:external_primary}], pageSize=1000}
+12-02 16:02:06.354 I/PickerSyncController( 1683): Executing SyncReset. isLocal: true. authority: com.android.providers.media.photopicker
+12-02 16:02:06.362 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=248: unexpected standardMetadataType=21
+12-02 16:02:06.378 I/DisplayManager(  694): Choreographer implicitly registered for the refresh rate.
+12-02 16:02:06.390 E/BpTransactionCompletedListener(  558): Failed to transact (-32)
+12-02 16:02:06.391 E/BpTransactionCompletedListener(  558): Failed to transact (-32)
+12-02 16:02:06.397 V/PickerDatabaseHelper( 1683): onConfigure() for picker.db
+12-02 16:02:06.397 I/EGL_emulation(  694): Opening libGLESv1_CM_emulation.so
+12-02 16:02:06.414 D/RecentsView( 1363): onTaskRemoved: 8, not handling task stack changes
+12-02 16:02:06.415 D/RecentsView( 1363): onTaskRemoved: 8, not handling task stack changes
+12-02 16:02:06.415 V/WindowManagerShell( 1093): All active transition animations finished
+12-02 16:02:06.415 W/Looper  ( 1093): Slow dispatch took 117ms wmshell.main app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=com.android.wm.shell.transition.RemoteTransitionHandler$1$$ExternalSyntheticLambda0@f0702d m=0
+12-02 16:02:06.415 W/Looper  ( 1093): Slow delivery took 76ms wmshell.main app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=android.window.TaskOrganizer$1$$ExternalSyntheticLambda4@85ba962 m=0
+12-02 16:02:06.434 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=249: unexpected standardMetadataType=21
+12-02 16:02:06.439 V/PickerDatabaseHelper( 1683): onCreate() for picker.db
+12-02 16:02:06.454 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=250: unexpected standardMetadataType=21
+12-02 16:02:06.518 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=251: unexpected standardMetadataType=21
+12-02 16:02:06.523 I/EGL_emulation(  694): Opening libGLESv2_emulation.so
+12-02 16:02:06.539 D/PickerNotificationSender( 1683): Sending a notification for media update
+12-02 16:02:06.550 W/Looper  ( 1093): Slow dispatch took 135ms wmshell.main app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=android.window.TaskOrganizer$1$$ExternalSyntheticLambda0@6f2af3 m=0
+12-02 16:02:06.575 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=252: unexpected standardMetadataType=21
+12-02 16:02:06.609 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=253: unexpected standardMetadataType=21
+12-02 16:02:06.624 D/PickerNotificationSender( 1683): Sending a notification for merged album media update Favorites
+12-02 16:02:06.624 D/PickerNotificationSender( 1683): Sending a notification for album media update Favorites
+12-02 16:02:06.627 W/HWUI    (  694): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-02 16:02:06.636 D/PickerNotificationSender( 1683): Sending a notification for merged album media update Videos
+12-02 16:02:06.636 D/PickerNotificationSender( 1683): Sending a notification for album media update Videos
+12-02 16:02:06.637 I/PickerSyncController( 1683): SyncReset. isLocal:true. authority: com.android.providers.media.photopicker. result count: 0
+12-02 16:02:06.638 I/PickerSyncController( 1683): Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+12-02 16:02:06.638 D/PickerSyncLockManager( 1683): Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@44d004b[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = [] with timeout.
+12-02 16:02:06.638 D/CloseableReentrantLock( 1683): Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@44d004b[Locked by thread pool-4-thread-1]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-02 16:02:06.638 D/CloseableReentrantLock( 1683): Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@44d004b[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-02 16:02:06.638 D/ExternalDbFacade( 1683): Token received for queryMedia = null
+12-02 16:02:06.641 D/PickerSyncLockManager( 1683): Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@44d004b[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = [] with timeout.
+12-02 16:02:06.641 D/CloseableReentrantLock( 1683): Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@44d004b[Locked by thread pool-4-thread-1]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-02 16:02:06.641 D/PickerSyncController( 1683): Clearing next page token for key: local_provider:media_add:resume
+12-02 16:02:06.642 D/CloseableReentrantLock( 1683): Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@44d004b[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-02 16:02:06.642 D/PickerNotificationSender( 1683): Sending a notification for media update
+12-02 16:02:06.642 D/PickerNotificationSender( 1683): Sending a notification for merged album media update Favorites
+12-02 16:02:06.642 D/PickerNotificationSender( 1683): Sending a notification for album media update Favorites
+12-02 16:02:06.643 D/PickerNotificationSender( 1683): Sending a notification for merged album media update Videos
+12-02 16:02:06.643 D/PickerNotificationSender( 1683): Sending a notification for album media update Videos
+12-02 16:02:06.643 I/PickerSyncController( 1683): Paged sync successful. QueryArgs: Bundle[{android.provider.extra.PAGE_SIZE=1000}] Total Rows: 0
+12-02 16:02:06.643 I/PickerSyncTracker( 1683): Marked sync future complete for work id: c52421bd-bc93-4cc9-a12a-3345432ee2f3. Future map: {}
+12-02 16:02:06.643 I/PSyncWorker( 1683): Completed picker proactive sync complete from local provider.
+12-02 16:02:06.644 I/WM-WorkerWrapper( 1683): Worker result SUCCESS for Work [ id=c52421bd-bc93-4cc9-a12a-3345432ee2f3, tags={ com.android.providers.media.photopicker.sync.ProactiveSyncWorker } ]
+12-02 16:02:06.645 D/WM-Processor( 1683): Processor c52421bd-bc93-4cc9-a12a-3345432ee2f3 executed; reschedule = false
+12-02 16:02:06.646 D/WM-GreedyScheduler( 1683): Stopping tracking for WorkGenerationalId(workSpecId=c52421bd-bc93-4cc9-a12a-3345432ee2f3, generation=0)
+12-02 16:02:06.650 D/WM-SystemJobService( 1683): c52421bd-bc93-4cc9-a12a-3345432ee2f3 executed on JobScheduler
+12-02 16:02:06.680 D/WM-GreedyScheduler( 1683): Cancelling work ID c52421bd-bc93-4cc9-a12a-3345432ee2f3
+12-02 16:02:06.681 D/WM-GreedyScheduler( 1683): Ignoring {WorkSpec: 442520f5-5aff-4259-97f4-a5fee2a0c074}. Requires device idle.
+12-02 16:02:06.681 D/WM-GreedyScheduler( 1683): Ignoring {WorkSpec: bf5b88a4-3dc5-4a77-b23b-d0dbd5e9cecb}. Requires device idle.
+12-02 16:02:06.681 D/WM-BrdcstRcvrCnstrntTrc( 1683): BatteryNotLowTracker: unregistering receiver
+12-02 16:02:06.694 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=240: unexpected standardMetadataType=21
+12-02 16:02:06.724 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=254: unexpected standardMetadataType=21
+12-02 16:02:06.793 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=242: unexpected standardMetadataType=21
+12-02 16:02:06.809 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:06.826 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=255: unexpected standardMetadataType=21
+12-02 16:02:06.913 D/WifiClientModeImpl[29003:wlan0](  694): updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-02 16:02:06.914 D/WifiDataStall(  694): tx tput in kbps: 11000
+12-02 16:02:06.914 D/WifiDataStall(  694): rx tput in kbps: 11000
+12-02 16:02:06.914 V/WifiConfigManager(  694): Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 16:02:06.915 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:06.915 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:06.915 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:06.915 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:06.916 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:06.916 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:06.916 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:06.916 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:06.916 D/WifiScoreCard(  694): BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 16:02:06.917 D/WifiScoreCard(  694): txRate: 2 txSpeed: 1
+12-02 16:02:06.917 D/WifiScoreCard(  694): network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed -1
+12-02 16:02:06.917 D/WifiClientModeImpl[29003:wlan0](  694):  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=1.0, 0.0, 0.0 rx=1.0 bcn=0 [on:0 tx:0 rx:0 period:3007] from screen [on:0 period:952597189] score=60
+12-02 16:02:09.322 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 16:02:09.322 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 16:02:09.322 D/InetDiagMessage(  694): Destroyed live tcp sockets for uids={10193} in 1ms
+12-02 16:02:09.322 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 16:02:09.323 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 16:02:09.323 D/InetDiagMessage(  694): Destroyed live tcp sockets for uids={20193} in 0ms
+12-02 16:02:09.342 E/TaskPersister(  694): File error accessing recents directory (directory doesn't exist?).
+12-02 16:02:09.468 D/BufferPoolAccessor2.0(  694): evictor expired: 6, evicted: 0
+12-02 16:02:09.468 D/BufferPoolAccessor2.0( 1093): evictor expired: 3, evicted: 0
+12-02 16:02:09.922 D/WifiClientModeImpl[29003:wlan0](  694): updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-02 16:02:09.922 D/WifiDataStall(  694): tx tput in kbps: 11000
+12-02 16:02:09.922 D/WifiDataStall(  694): rx tput in kbps: 11000
+12-02 16:02:09.922 V/WifiConfigManager(  694): Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 16:02:09.922 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:09.922 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:09.922 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:09.922 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:09.922 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:09.922 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:09.922 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:09.923 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:09.923 D/WifiScoreCard(  694): BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 16:02:09.923 D/WifiScoreCard(  694): txRate: 1 txSpeed: 1
+12-02 16:02:09.923 D/WifiScoreCard(  694): network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed -1
+12-02 16:02:09.924 D/WifiClientModeImpl[29003:wlan0](  694):  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.3, 0.0, 0.0 rx=0.3 bcn=0 [on:0 tx:0 rx:0 period:3007] from screen [on:0 period:952600196] score=60
+12-02 16:02:09.946 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 16:02:09.947 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 16:02:09.947 D/InetDiagMessage(  694): Destroyed live tcp sockets for uids={10160} in 2ms
+12-02 16:02:09.948 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 16:02:09.948 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 16:02:09.948 D/InetDiagMessage(  694): Destroyed live tcp sockets for uids={20160} in 1ms
+12-02 16:02:12.431 D/SatelliteController( 1249): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-02 16:02:12.460 D/BufferPoolAccessor2.0(  639): bufferpool2 0x76552d85a348 : 1(3888000 size) total buffers - 0(0 size) used buffers - 25/26 (recycle/alloc) - 1/26 (fetch/transfer)
+12-02 16:02:12.460 D/BufferPoolAccessor2.0(  639): evictor expired: 1, evicted: 1
+12-02 16:02:12.486 E/mapper.ranchu( 7506): getStandardMetadataImpl:886 failure: UNSUPPORTED: id=246: unexpected standardMetadataType=21
+12-02 16:02:12.928 D/WifiClientModeImpl[29003:wlan0](  694): updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+12-02 16:02:12.928 D/WifiDataStall(  694): tx tput in kbps: 11000
+12-02 16:02:12.928 D/WifiDataStall(  694): rx tput in kbps: 11000
+12-02 16:02:12.928 V/WifiConfigManager(  694): Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 16:02:12.928 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:12.928 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:12.928 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:12.929 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:12.929 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:12.929 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:12.929 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:12.929 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:12.930 D/WifiScoreCard(  694): BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 16:02:12.930 D/WifiScoreCard(  694): txRate: 1 txSpeed: 1
+12-02 16:02:12.930 D/WifiScoreCard(  694): network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed -1
+12-02 16:02:12.930 D/WifiClientModeImpl[29003:wlan0](  694):  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.1, 0.0, 0.0 rx=0.1 bcn=0 [on:0 tx:0 rx:0 period:3006] from screen [on:0 period:952603202] score=60
+12-02 16:02:14.238 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:14.328 D/ActivityManager(  694): freezing 1651 com.google.android.gms
+12-02 16:02:14.331 D/ActivityManager(  694): freezing 4018 com.google.android.adservices.api
+12-02 16:02:14.366 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 16:02:14.366 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 16:02:14.366 D/InetDiagMessage(  694): Destroyed live tcp sockets for uids={10193} in 0ms
+12-02 16:02:14.542 W/IPCThreadState(  694): Sending oneway calls to frozen process.
+12-02 16:02:14.555 D/ActivityManager(  694): sync unfroze 6598 com.google.android.apps.photos for 6
+12-02 16:02:14.563 W/ProcessStats(  694): Tracking association SourceState{e0f6411 system/1000 ImpBg #6178} whose proc state 6 is better than process ProcessState{d1c9500 com.google.android.apps.photos/10161 pkg=com.google.android.apps.photos} proc state 14 (1 skipped)
+12-02 16:02:14.577 W/JobScheduler(  694): Job didn't exist in JobStore: f2a48be #u0a161/1034 com.google.android.apps.photos/com.google.android.libraries.social.mediamonitor.MediaMonitorJobSchedulerService
+12-02 16:02:14.583 I/netd    (  483): tetherGetStats() -> {[]} <0.97ms>
+12-02 16:02:14.585 W/UriGrantsManagerService(  694): No permission grants found for com.google.android.apps.photos
+12-02 16:02:14.585 W/UriGrantsManagerService(  694): No permission grants found for com.google.android.apps.photos
+12-02 16:02:14.599 W/oid.apps.photos( 6598): Reducing the number of considered missed Gc histogram windows from 186 to 100
+12-02 16:02:14.604 W/UriGrantsManagerService(  694): No permission grants found for com.google.android.apps.photos
+12-02 16:02:14.604 W/UriGrantsManagerService(  694): No permission grants found for com.google.android.apps.photos
+12-02 16:02:14.616 W/UriGrantsManagerService(  694): No permission grants found for com.google.android.apps.photos
+12-02 16:02:14.616 W/UriGrantsManagerService(  694): No permission grants found for com.google.android.apps.photos
+12-02 16:02:14.807 D/WifiNetworkSelector(  694): Current connected network: 0
+12-02 16:02:14.809 V/WifiConnectivityManager(  694): No full band scan because current network is sufficient
+12-02 16:02:14.819 V/WifiConnectivityManager(  694): schedulePeriodicScanTimer intervalMs 160000
+12-02 16:02:14.819 I/WifiScanningService(  694): Registering listener= com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@bced80a uid=1000 packageName=null workSource=WorkSource{1000}
+12-02 16:02:14.820 I/WifiScanningService(  694): start scan: ClientInfo[uid=1000, package=null, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@bced80a] package null AttributionTag null
+12-02 16:02:14.821 I/WifiScanningService(  694): addSingleScanRequest: ClientInfo[uid=1000, package=null, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@bced80a],WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 rnrSetting:2 6GhzPscOnlyEnabled:false channels:[ 2447  ]  } 
+12-02 16:02:14.830 D/WifiScanningService(  694): replySucceeded onSuccess
+12-02 16:02:14.841 D/wpa_supplicant( 1337): nl80211: Drv Event 33 (NL80211_CMD_TRIGGER_SCAN) received for wlan0
+12-02 16:02:14.842 D/wpa_supplicant( 1337): wlan0: nl80211: Scan trigger
+12-02 16:02:14.843 D/wpa_supplicant( 1337): wlan0: Event SCAN_STARTED (47) received
+12-02 16:02:14.843 D/wpa_supplicant( 1337): wlan0: External program started a scan
+12-02 16:02:14.889 D/wpa_supplicant( 1337): nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan0
+12-02 16:02:14.889 D/wpa_supplicant( 1337): wlan0: nl80211: New scan results available
+12-02 16:02:14.889 D/wpa_supplicant( 1337): nl80211: Scan probed for SSID ''
+12-02 16:02:14.890 D/wpa_supplicant( 1337): nl80211: Scan included frequencies: 2447
+12-02 16:02:14.890 D/wpa_supplicant( 1337): wlan0: Event SCAN_RESULTS (3) received
+12-02 16:02:14.890 D/WifiNl80211Manager(  694): Scan result ready event
+12-02 16:02:14.890 D/WifiNative(  694): Scan result ready event
+12-02 16:02:14.891 D/wpa_supplicant( 1337): nl80211: Received scan results (1 BSSes)
+12-02 16:02:14.891 D/wpa_supplicant( 1337): nl80211: Scan results indicate BSS status with 00:13:10:85:fe:01 as associated
+12-02 16:02:14.892 D/WifiNl80211Manager(  694): get 1 scan results from wificond
+12-02 16:02:14.892 D/wpa_supplicant( 1337): wlan0: BSS: Start scan result update 21
+12-02 16:02:14.893 D/wpa_supplicant( 1337): BSS: last_scan_res_used=1/32
+12-02 16:02:14.893 D/wpa_supplicant( 1337): wlan0: New scan results available (own=0 ext=1)
+12-02 16:02:14.893 D/wpa_supplicant( 1337): wlan0: Do not use results from externally requested scan operation for network selection
+12-02 16:02:14.893 D/wpa_supplicant( 1337): p2p-dev-wlan0: Updating scan results from sibling
+12-02 16:02:14.893 D/wpa_supplicant( 1337): nl80211: Received scan results (1 BSSes)
+12-02 16:02:14.893 D/wpa_supplicant( 1337): p2p-dev-wlan0: BSS: Start scan result update 21
+12-02 16:02:14.893 D/wpa_supplicant( 1337): BSS: last_scan_res_used=1/32
+12-02 16:02:14.893 D/wpa_supplicant( 1337): p2p-dev-wlan0: New scan results available (own=0 ext=1)
+12-02 16:02:14.893 D/wpa_supplicant( 1337): p2p-dev-wlan0: Do not use results from externally requested scan operation for network selection
+12-02 16:02:14.897 D/WifiNative(  694): get 1 scan results from wificond
+12-02 16:02:14.898 I/WifiScanningService(  694): singleScanResults: ClientInfo[uid=1000, package=null, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@bced80a],results=1
+12-02 16:02:14.898 I/WifiScanner( 1422): onFullResults
+12-02 16:02:14.898 I/WifiScanningService(  694): singleScanResults listener: ClientInfo[uid=1000, package=android, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@5012cd6],results=1
+12-02 16:02:14.898 I/WifiScanningService(  694): singleScanResults listener: ClientInfo[uid=1000, package=android, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@1351627],results=1
+12-02 16:02:14.898 I/WifiScanningService(  694): singleScanResults listener: ClientInfo[uid=1000, package=android, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@17cf3aa],results=1
+12-02 16:02:14.898 I/WifiScanningService(  694): singleScanResults listener: ClientInfo[uid=10146, package=com.google.android.gms, attributionTag=network_location_provider, android.net.wifi.IWifiScannerListener$Stub$Proxy@ffb0e04],results=1
+12-02 16:02:14.898 I/WifiScanningService(  694): Unregistering listener= com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@bced80a uid=1000 packageName=null workSource=WorkSource{1000}
+12-02 16:02:14.899 D/WifiScanRequestProxy(  694): Scan results received
+12-02 16:02:14.899 D/WifiScanRequestProxy(  694): Received 1 scan results
+12-02 16:02:14.900 D/ActivityManager(  694): freezing 2945 com.android.chrome
+12-02 16:02:14.902 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 16:02:14.903 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 16:02:14.903 D/InetDiagMessage(  694): Destroyed live tcp sockets for uids={10160} in 1ms
+12-02 16:02:14.910 I/HalDevMgr(  694): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-02 16:02:14.910 V/WifiConnectivityManager(  694): AllSingleScanListener onResults: start network selection
+12-02 16:02:14.910 V/WifiConfigManager(  694): getSavedNetworkFromScanResult Found "AndroidWifi"NONE for AndroidWifi[[ESS]]
+12-02 16:02:14.912 D/WifiNetworkSelector(  694): Current connected network: 0
+12-02 16:02:14.912 D/WifiNetworkSelector(  694): wlan0: Current connected network already sufficient. Skip network selection.
+12-02 16:02:14.912 V/WifiLastResortWatchdog(  694): updateAvailableNetworks: size = 0
+12-02 16:02:14.912 V/WifiLastResortWatchdog(  694): mWatchdogFeatureEnabled: true
+12-02 16:02:14.912 V/WifiLastResortWatchdog(  694): mWatchdogAllowedToTrigger: true
+12-02 16:02:14.912 V/WifiLastResortWatchdog(  694): mRecentAvailableNetworks: 0
+12-02 16:02:14.912 V/WifiLastResortWatchdog(  694): mSsidFailureCount:
+12-02 16:02:14.912 V/WifiConnectivityManager(  694): AllSingleScanListener:  No candidates
+12-02 16:02:15.566 W/healthd (    0): battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+12-02 16:02:15.932 D/WifiClientModeImpl[29003:wlan0](  694): updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2447 RxLinkSpeed=2
+12-02 16:02:15.933 D/WifiDataStall(  694): tx tput in kbps: 11000
+12-02 16:02:15.933 D/WifiDataStall(  694): rx tput in kbps: 11000
+12-02 16:02:15.933 V/WifiConfigManager(  694): Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 16:02:15.933 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:15.933 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:15.933 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:15.933 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:15.933 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:15.933 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:15.933 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:15.933 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:15.934 D/WifiScoreCard(  694): BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 16:02:15.934 D/WifiScoreCard(  694): txRate: 1 txSpeed: 2
+12-02 16:02:15.934 D/WifiScoreCard(  694): network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed -1
+12-02 16:02:15.934 D/WifiClientModeImpl[29003:wlan0](  694):  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=2 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3004] from screen [on:0 period:952606206] score=60
+12-02 16:02:16.609 W/screencap( 7637): Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-02 16:02:16.609 W/BpBinder( 7637): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-02 16:02:16.610 W/ProcessState( 7637): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-02 16:02:16.611 E/HwcComposer(  558): getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+12-02 16:02:16.611 E/HWComposer(  558): getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+12-02 16:02:16.666 I/servicemanager(    0): Caller(pid=7637,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 16:02:16.667 I/servicemanager(    0): Caller(pid=7637,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 16:02:16.668 I/servicemanager(    0): Caller(pid=7637,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+12-02 16:02:18.462 D/BufferPoolAccessor2.0(  639): bufferpool2 0x76552d85a348 : 1(3888000 size) total buffers - 0(0 size) used buffers - 25/27 (recycle/alloc) - 2/27 (fetch/transfer)
+12-02 16:02:18.462 D/BufferPoolAccessor2.0(  639): evictor expired: 1, evicted: 1
+12-02 16:02:18.942 D/WifiClientModeImpl[29003:wlan0](  694): updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2447 RxLinkSpeed=2
+12-02 16:02:18.943 D/WifiDataStall(  694): tx tput in kbps: 11000
+12-02 16:02:18.944 D/WifiDataStall(  694): rx tput in kbps: 11000
+12-02 16:02:18.944 V/WifiConfigManager(  694): Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 16:02:18.944 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:18.944 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:18.944 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:18.944 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:18.945 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:18.946 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:18.946 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:18.946 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:18.947 D/WifiScoreCard(  694): BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 16:02:18.948 D/WifiScoreCard(  694): txRate: 1 txSpeed: 2
+12-02 16:02:18.948 D/WifiScoreCard(  694): network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed -1
+12-02 16:02:18.948 D/WifiClientModeImpl[29003:wlan0](  694):  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=2 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3014] from screen [on:0 period:952609220] score=60
+12-02 16:02:19.583 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 16:02:19.584 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 16:02:19.584 D/InetDiagMessage(  694): Destroyed live tcp sockets for uids={10161} in 2ms
+12-02 16:02:19.585 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 16:02:19.585 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 16:02:19.585 D/InetDiagMessage(  694): Destroyed live tcp sockets for uids={20161} in 1ms
+12-02 16:02:21.951 D/WifiClientModeImpl[29003:wlan0](  694): updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2447 RxLinkSpeed=2
+12-02 16:02:21.952 D/WifiDataStall(  694): tx tput in kbps: 11000
+12-02 16:02:21.952 D/WifiDataStall(  694): rx tput in kbps: 11000
+12-02 16:02:21.952 V/WifiConfigManager(  694): Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 16:02:21.952 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:21.952 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:21.952 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:21.952 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:21.952 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:21.952 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:21.952 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:21.952 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:21.953 D/WifiScoreCard(  694): BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 16:02:21.953 D/WifiScoreCard(  694): txRate: 1 txSpeed: 2
+12-02 16:02:21.953 D/WifiScoreCard(  694): network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed -1
+12-02 16:02:21.954 D/WifiClientModeImpl[29003:wlan0](  694):  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=2 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3005] from screen [on:0 period:952612225] score=60
+12-02 16:02:22.430 D/SatelliteController( 1249): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-02 16:02:24.278 D/ActivityManager(  694): sync unfroze 1651 com.google.android.gms for 6
+12-02 16:02:24.281 D/ActivityManager(  694): sync unfroze 4018 com.google.android.adservices.api for 6
+12-02 16:02:24.290 I/NetworkScheduler.Stats( 1422): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 2121 [CONTEXT service_id=218 ]
+12-02 16:02:24.294 I/NetworkScheduler.Stats( 1422): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 42 uptime_millis: 42 exec_start_elapsed_seconds: 2121 [CONTEXT service_id=218 ]
+12-02 16:02:24.311 I/netd    (  483): tetherGetStats() -> {[]} <1.19ms>
+12-02 16:02:24.579 D/ActivityManager(  694): freezing 6598 com.google.android.apps.photos
+12-02 16:02:24.580 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-02 16:02:24.580 D/InetDiagMessage(  694): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-02 16:02:24.580 D/InetDiagMessage(  694): Destroyed live tcp sockets for uids={10161} in 1ms
+12-02 16:02:24.956 D/WifiClientModeImpl[29003:wlan0](  694): updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2447 RxLinkSpeed=2
+12-02 16:02:24.956 D/WifiDataStall(  694): tx tput in kbps: 11000
+12-02 16:02:24.956 D/WifiDataStall(  694): rx tput in kbps: 11000
+12-02 16:02:24.956 V/WifiConfigManager(  694): Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+12-02 16:02:24.956 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:24.956 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:24.956 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:24.956 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:24.956 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:24.957 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:24.957 D/WifiThroughputPredictor(  694):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-02 16:02:24.957 D/WifiThroughputPredictor(  694):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+12-02 16:02:24.957 D/WifiScoreCard(  694): BSSID update SIGNAL_POLL ID: 484405648 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-02 16:02:24.957 D/WifiScoreCard(  694): txRate: 1 txSpeed: 2
+12-02 16:02:24.957 D/WifiScoreCard(  694): network update SIGNAL_POLL "AndroidWifi" ID: 860944065 RSSI -50 txSpeed -1
+12-02 16:02:24.958 D/WifiClientModeImpl[29003:wlan0](  694):  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=2 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3004] from screen [on:0 period:952615230] score=60
+12-02 16:02:25.514 W/screencap( 7644): Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-02 16:02:25.515 W/BpBinder( 7644): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-02 16:02:25.515 W/ProcessState( 7644): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-02 16:02:25.517 E/HwcComposer(  558): getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+12-02 16:02:25.517 E/HWComposer(  558): getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+12-02 16:02:25.566 I/servicemanager(    0): Caller(pid=7644,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 16:02:25.567 I/servicemanager(    0): Caller(pid=7644,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+12-02 16:02:25.568 I/servicemanager(    0): Caller(pid=7644,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.

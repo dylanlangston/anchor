@@ -1,0 +1,98 @@
+=== GET /.well-known/oauth-authorization-server (RFC 8414 discovery) ===
+{
+    "issuer": "http://127.0.0.1:3001",
+    "authorization_endpoint": "http://127.0.0.1:3001/api/oauth/authorize",
+    "token_endpoint": "http://127.0.0.1:3001/api/oauth/token",
+    "jwks_uri": "http://127.0.0.1:3001/.well-known/jwks.json",
+    "registration_endpoint": "http://127.0.0.1:3001/api/oauth/register",
+    "revocation_endpoint": "http://127.0.0.1:3001/api/oauth/revoke",
+    "response_types_supported": [
+        "code"
+    ],
+    "grant_types_supported": [
+        "authorization_code",
+        "refresh_token"
+    ],
+    "token_endpoint_auth_methods_supported": [
+        "client_secret_post",
+        "none"
+    ],
+    "code_challenge_methods_supported": [
+        "S256"
+    ],
+    "scopes_supported": [
+        "read-only",
+        "read-write"
+    ],
+    "require_pkce": true
+}
+
+=== GET /.well-known/oauth-protected-resource (RFC 9728) ===
+{
+    "resource": "http://127.0.0.1:3001",
+    "authorization_servers": [
+        "http://127.0.0.1:3001"
+    ],
+    "bearer_methods_supported": [
+        "header"
+    ],
+    "scopes_supported": [
+        "read-only",
+        "read-write"
+    ]
+}
+
+=== GET /.well-known/jwks.json (RS256 public keys) ===
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "kid": "8taxine58dupq8ZyNfh8GBmg2OigkleplYbdtnhoYxU",
+      "alg": "RS256",
+      "use": "sig"
+    }
+  ]
+}
+
+=== POST /api/oauth/register (RFC 7591 dynamic client registration) ===
+{
+    "client_id": "anchor-oauth_Rzmp7Yr_2A4BF3qQCiEsWHFi0Ml9yK_nzMYDWBbedL4",
+    "client_secret": "sec_ET9NxXDlkePlBUhH-qS7B-YO5ehU5V_jQdVW61VTnsI",
+    "redirect_uris": [
+        "https://client.example/cb"
+    ],
+    "token_endpoint_auth_method": "client_secret_post",
+    "scope": "read-write",
+    "client_name": "Evidence CLI"
+}
+
+=== sign in over HTTP to get the browser session cookie ===
+login: 200
+
+=== GET /api/oauth/authorize (the consent screen, served with the session cookie) ===
+consent page: 200
+<title>Authorize Evidence CLI</title>
+
+=== POST /api/oauth/authorize (the user approves; 302 back to the client with the code) ===
+consent_id from the consent screen: 6872jJcbSPZJPymo3vHuvDQd6HVoOPMkILvLpE1FA-A
+HTTP/1.1 302 Found
+Location: https://client.example/cb?code=4XT4wz2fnbHh4eJV2OLfJ73y26aTR4Yef7OMWCJlbDY&state=Gj607gR7ANoNx8GL
+authorization code received: 4XT4wz2fnbHh4eJV2OLfJ73y26aTR4Yef7OMWCJlbDY
+
+=== POST /api/oauth/token (authorization_code + PKCE) ===
+{
+  "access_token": "eyJhbGciOiJSUzI1NiIsInR5...",
+  "token_type": "Bearer",
+  "scope": "read-write",
+  "expires_in": 900
+}
+
+=== an MCP call with the OAuth access token (protocol initialize over /mcp) ===
+MCP initialize with OAuth token: 200
+server answered: anchor-mcp-server
+
+=== POST /api/oauth/revoke with the refresh token (RFC 7009; access tokens are short-lived JWTs that age out) ===
+revoke: 200
+
+=== the refresh grant after revocation (invalid_grant expected) ===
+{"error":"invalid_grant","error_description":"Invalid refresh token","statusCode":400,"timestamp":"2026-12-08T19:38:10.016Z","path":"/api/oauth/token"}

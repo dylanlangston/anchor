@@ -1,0 +1,81 @@
+
+=== tools/list — the ten registered tools ===
+list_notes, note_attachments, note_create, note_edit, note_get, note_history, note_reminders, note_render, note_search, tag_manage
+
+=== note_create — a checklist note with a tag ===
+{
+  "id": "9f9c45a9-d119-4f30-a165-6cd66e9448b8",
+  "title": "Launch checklist"
+}
+Created note Launch checklist (id: 9f9c45a9-d119-4f30-a165-6cd66e9448b8).
+
+=== tag_manage create — the tag note_create skipped ===
+A tag with this name already exists
+
+=== note_search — find it back ===
+{
+  "notes": [
+    {
+      "id": "9f9c45a9-d119-4f30-a165-6cd66e9448b8",
+      "title": "Launch checklist",
+      "isArchived": false,
+      "state": "active",
+      "updatedAt": "2026-12-08T19:42:20.189Z"
+    }
+  ]
+}
+Found 1 note(s):
+- Launch checklist  (id: 9f9c45a9-d119-4f30-a165-6cd66e9448b8)
+
+=== note_get — what got stored ===
+{
+  "id": "9f9c45a9-d119-4f30-a165-6cd66e9448b8",
+  "title": "Launch checklist",
+  "content": "{\"ops\":[{\"insert\":\"Ship the MCP release\\n\"},{\"insert\":\"\\n\"},{\"insert\":\"write the changelog\\n\",\"attributes\":{\"list\":\"unchecked\"}},{\"insert\":\"cut the release branch\\n\",\"attributes\":{\"list\":\"checked\"}}]}"
+}
+Launch checklist
+
+{"ops":[{"insert":"Ship the MCP release\n"},{"insert":"\n"},{"insert":"write the changelog\n","attributes":{"list":"unchecked"}},{"insert":"cut the release branch\n","attributes":{"list":"checked"}}]}
+
+=== note_edit — a targeted line op (no full rewrite) ===
+{
+  "id": "9f9c45a9-d119-4f30-a165-6cd66e9448b8",
+  "title": "Launch checklist"
+}
+Updated note Launch checklist (id: 9f9c45a9-d119-4f30-a165-6cd66e9448b8).
+
+=== note_edit — tick a checklist item in place (the line model) ===
+{
+  "id": "9f9c45a9-d119-4f30-a165-6cd66e9448b8",
+  "title": "Launch checklist"
+}
+Updated note Launch checklist (id: 9f9c45a9-d119-4f30-a165-6cd66e9448b8).
+
+=== note_attachments — inline base64 upload through the protocol ===
+{
+  "id": "e54570ba-5273-456f-9716-cbca39dba44c",
+  "filename": "pixel.png",
+  "size": 72
+}
+Uploaded pixel.png (72 bytes) to note 9f9c45a9-d119-4f30-a165-6cd66e9448b8.
+
+=== note_attachments list — the note now holds the file ===
+{
+  "attachments": [
+    {
+      "id": "e54570ba-5273-456f-9716-cbca39dba44c",
+      "filename": "pixel.png",
+      "type": "image",
+      "size": 72,
+      "createdAt": "2026-12-08T19:42:20.265Z"
+    }
+  ]
+}
+- pixel.png (image, 72 bytes, id: e54570ba-5273-456f-9716-cbca39dba44c)
+
+=== read-only API token — reads pass, writes are refused ===
+note_search with the read-only token: isError=undefined
+note_create with the read-only token: isError=true
+Refused: your API token is read-only. Use a read-write token to run this note_create action.
+
+=== session complete ===

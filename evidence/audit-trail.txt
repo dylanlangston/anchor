@@ -1,0 +1,15 @@
+2026-12-08T19:36:55  apiToken  readWrite note_edit         ok             note=6e66607f
+2026-12-08T19:36:55  apiToken  readWrite note_attachments  ok             note=6e66607f
+2026-12-08T19:36:55  apiToken  readWrite note_attachments  ok             note=6e66607f
+2026-12-08T19:36:55  apiToken  readOnly  note_search       ok             note=-
+2026-12-08T19:36:55  apiToken  readOnly  note_create       refused        note=-
+2026-12-08T19:42:20  apiToken  readWrite note_create       ok             note=-
+2026-12-08T19:42:20  apiToken  readWrite tag_manage        error          note=-
+2026-12-08T19:42:20  apiToken  readWrite note_search       ok             note=-
+2026-12-08T19:42:20  apiToken  readWrite note_get          ok             note=9f9c45a9
+2026-12-08T19:42:20  apiToken  readWrite note_edit         ok             note=9f9c45a9
+2026-12-08T19:42:20  apiToken  readWrite note_edit         ok             note=9f9c45a9
+2026-12-08T19:42:20  apiToken  readWrite note_attachments  ok             note=9f9c45a9
+2026-12-08T19:42:20  apiToken  readWrite note_attachments  ok             note=9f9c45a9
+2026-12-08T19:42:20  apiToken  readOnly  note_search       ok             note=-
+2026-12-08T19:42:20  apiToken  readOnly  note_create       refused        note=-

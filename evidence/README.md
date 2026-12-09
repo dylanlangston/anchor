@@ -36,16 +36,28 @@ Users, tokens, and notes are throwaway demo data created for the capture.
 
 - `notes-created-by-mcp.png` — the web app's note list with the note the
   MCP session created: real checkboxes ("All 2 done"), the appended
-  paragraph, and the `release` tag attached by name.
+  paragraph, the `release` tag attached by name, and the attached image
+  as the card's preview.
 - `note-with-inline-attachment.png` — that note opened in the app: the
-  title, the tag, and `pixel.png` — the file the session attached by
-  passing its bytes through the protocol.
-- `admin-mcp-settings.png` — the admin Sign-in tab: the MCP section with
-  the enable switch, shown in its env-locked state ("Set by
-  `MCP_ENABLED` on the server. Remove it there to change this here.").
+  title, the tag, and `release-banner.png` in the attachment row.
+- `attachment-opened-in-viewer.png` — the attached image opened in the
+  app's viewer, rendered whole: the bytes survived the inline upload.
+- `admin-mcp-settings.png` — the admin Sign-in tab with the MCP section:
+  an admin turns "Enable MCP server" on and the app confirms "MCP
+  settings updated". The switch is interactive because this server runs
+  without the `MCP_ENABLED` override.
+- `admin-mcp-settings-env-locked.png` — the same section on a server
+  started with `MCP_ENABLED=true`: the switch is on and locked, with the
+  note "Set by `MCP_ENABLED` on the server. Remove it there to change it
+  here."
 - `oauth-consent-screen.png` — the consent screen the authorization
   endpoint serves to the signed-in browser: the client name and the
   requested access, with Approve/Deny.
+
+The session transcript attaches a 72-byte test pixel; for the
+screenshots that pixel was replaced with `release-banner-fixture.png`
+(6 KB) through the same `note_attachments` upload action, so the
+thumbnails show a real picture.
 
 ## Reproducing
 
